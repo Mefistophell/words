@@ -34,7 +34,7 @@ The downloads are unsigned. If your system blocks the executable, you can build 
 With [Rust](https://rustup.rs/) 1.89 or newer and Git installed, run
 
 ```sh
-cargo install --locked --git https://github.com/Mefistophell/words.git --tag v0.1.0 words
+cargo install --locked --git https://github.com/Mefistophell/words.git --tag v0.1.1 words
 words sv --limit 5
 ```
 
