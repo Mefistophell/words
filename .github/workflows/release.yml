@@ -17,13 +17,13 @@ jobs:
         include:
           - os: ubuntu-24.04
             platform: linux-x86_64
-          - os: macos-15
+          - os: macos-15-intel
             platform: macos-universal
           - os: windows-2022
             platform: windows-x86_64
     runs-on: ${{ matrix.os }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
       - run: cargo test --locked
       - run: cargo build --release --locked
       - name: Package Linux
@@ -40,7 +40,7 @@ jobs:
       - name: Package Windows
         if: runner.os == 'Windows'
         run: Compress-Archive -Path target/release/words.exe, README.md -DestinationPath words-windows-x86_64.zip
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v6
         with:
           name: words-${{ matrix.platform }}
           path: words-${{ matrix.platform }}.*
@@ -53,8 +53,8 @@ jobs:
     permissions:
       contents: write
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/download-artifact@v4
+      - uses: actions/checkout@v6
+      - uses: actions/download-artifact@v7
         with:
           merge-multiple: true
           path: dist
