@@ -6,6 +6,7 @@ pub struct Item {
     pub context: String,
     pub translation: String,
     pub frequency: i8,
+    pub learned: i8,
 }
 
 impl Item {
@@ -15,29 +16,24 @@ impl Item {
             translation: translation.to_string(),
             context: context.to_string(),
             frequency: 0,
+            learned: 0,
         }
     }
 
-    pub fn learn(&mut self) -> () {
-        self.frequency = self.frequency + 1;
+    pub fn learn(&mut self) {
+        self.frequency += 1;
 
         if self.frequency >= LEARNED {
-            let word = self.word.clone();
-            self.word = self.translation.clone();
-            self.translation = word;
+            std::mem::swap(&mut self.word, &mut self.translation);
 
             self.frequency = 0;
         }
     }
-}
 
-// impl Deref for Item {
-//     type Target = String;
-//
-//     fn deref(&self) -> &Self::Target {
-//         &self.word
-//     }
-// }
+    pub fn mark_as_learned(&mut self) {
+        self.learned = 1;
+    }
+}
 
 #[cfg(test)]
 mod tests {
@@ -55,6 +51,7 @@ mod tests {
         assert_eq!(item.context, context);
         assert_eq!(item.translation, translation);
         assert_eq!(item.frequency, 0);
+        assert_eq!(item.learned, 0);
     }
 
     #[test]

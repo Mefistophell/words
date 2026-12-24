@@ -1,3 +1,7 @@
 /target
 .DS_Store
 .idea
+
+/progress/
+/dict/sv-legacy.csv
+/dict/swedish_lexemes_2179_better_examples_v2.csv
