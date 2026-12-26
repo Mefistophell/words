@@ -1,14 +1,14 @@
 [package]
 name = "words"
-version = "0.1.4"
+version = "0.2.0"
 authors = ["Yevhen Blotskyi"]
 edition = "2018"
 
 rust-version = "1.89"
-description = "Offline spaced-repetition flashcards for the terminal, with a Swedish–English starter deck"
+description = "Offline vocabulary practice with spaced repetition and custom CSV dictionaries"
 repository = "https://github.com/Mefistophell/words"
 license-file = "LICENSE"
-include = ["LICENSE", "NOTICE.txt", "src/**", "dict/sv.csv", "README.md", "Cargo.toml", "Cargo.lock", "tests/**"]
+include = ["LICENSE", "NOTICE.txt", "src/**", "dict/sv.csv", "dict/en.csv", "README.md", "Cargo.toml", "Cargo.lock", "tests/**"]
 
 [dependencies]
 rand = "0.8.3"

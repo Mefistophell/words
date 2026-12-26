@@ -49,7 +49,7 @@ fn parse_item(line: &str) -> Option<Item> {
 pub fn parse(content: &str) -> io::Result<Vec<Card>> {
     let mut cards = Vec::new();
     let mut occurrences = HashMap::new();
-    for (index, line) in content.lines().enumerate() {
+    for (index, line) in content.trim_start_matches('\u{feff}').lines().enumerate() {
         if line.trim().is_empty() || matches!(line, "=====" | "***Driver***") {
             continue;
         }

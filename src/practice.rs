@@ -101,54 +101,69 @@ pub fn grade(
 }
 
 pub struct Prompt {
+    pub dict: usize,
     pub index: usize,
     pub side: usize,
     pub retry: bool,
 }
 
-pub fn session(
-    cards: &[Card],
-    history: &History,
-    options: &Config,
-    today: NaiveDate,
-) -> Vec<Prompt> {
+pub fn session(dicts: &[crate::dict::Dict], options: &Config, today: NaiveDate) -> Vec<Prompt> {
     let mut queue = Vec::new();
     let empty = Progress::default();
-    for (index, card) in cards.iter().enumerate() {
-        let progress = history.cards.get(&card.id).unwrap_or(&empty);
-        if card.item.translation.is_empty() || progress.retired {
-            continue;
+    for (dict, source) in dicts.iter().enumerate() {
+        let history = &source.history;
+        for (index, card) in source.cards.iter().enumerate() {
+            let progress = history.cards.get(&card.id).unwrap_or(&empty);
+            if card.item.translation.is_empty() || progress.retired {
+                continue;
+            }
+            let side = if options.reverse {
+                1
+            } else if options.hard {
+                progress.hardest()
+            } else if let Some(side) = progress.next_side(today) {
+                side
+            } else {
+                continue;
+            };
+            let state = &progress.sides[side];
+            if options.new
+                && (state.started() || (!options.reverse && history.cards.contains_key(&card.id)))
+                || options.hard && state.difficulty() == 0
+            {
+                continue;
+            }
+            let priority = if options.hard { state.difficulty() } else { 0 };
+            queue.push((
+                (Reverse(priority), !state.started(), state.due),
+                Prompt {
+                    dict,
+                    index,
+                    side,
+                    retry: false,
+                },
+            ));
         }
-        let side = if options.reverse {
-            1
-        } else if options.hard {
-            progress.hardest()
-        } else if let Some(side) = progress.next_side(today) {
-            side
-        } else {
-            continue;
-        };
-        let state = &progress.sides[side];
-        if options.new
-            && (state.started() || (!options.reverse && history.cards.contains_key(&card.id)))
-            || options.hard && state.difficulty() == 0
-        {
-            continue;
-        }
-        let priority = if options.hard { state.difficulty() } else { 0 };
-        queue.push((
-            (Reverse(priority), !state.started(), state.due),
-            Prompt {
-                index,
-                side,
-                retry: false,
-            },
-        ));
     }
     queue.shuffle(&mut rand::thread_rng());
+    // Interleave equally ranked cards so small personal dictionaries get practice too.
+    let mut ranks = std::collections::HashMap::new();
+    let mut queue: Vec<_> = queue
+        .into_iter()
+        .map(|(key, prompt)| {
+            let rank = ranks.entry((key, prompt.dict)).or_insert(0usize);
+            *rank += 1;
+            ((key, *rank), prompt)
+        })
+        .collect();
+
     queue.sort_by_key(|(key, _)| *key);
+    let mut seen = std::collections::HashSet::new();
     queue
         .into_iter()
+        .filter(|(_, prompt)| {
+            dicts.len() == 1 || seen.insert(&dicts[prompt.dict].cards[prompt.index].id)
+        })
         .take(options.limit)
         .map(|(_, prompt)| prompt)
         .collect()
@@ -301,8 +316,13 @@ mod tests {
             limit: 20,
             ..Config::default()
         };
-        assert_eq!(session(&cards, &history, &options, day).len(), 1);
-        let queue = session(&cards, &history, &options, day + Days::new(1));
+        let dicts = [crate::dict::Dict {
+            cards,
+            history,
+            ..Default::default()
+        }];
+        assert_eq!(session(&dicts, &options, day).len(), 1);
+        let queue = session(&dicts, &options, day + Days::new(1));
         assert_eq!(queue.len(), 2);
         assert_eq!(queue[0].index, 1);
     }

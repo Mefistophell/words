@@ -4,8 +4,7 @@ use crossterm::{
     event::{self, Event, KeyCode, KeyEventKind, KeyModifiers},
     terminal,
 };
-use db::History;
-use driver::Card;
+use dict::Dict;
 use practice::Grade;
 use std::{
     env, fs,
@@ -15,6 +14,7 @@ use std::{
 
 mod config;
 mod db;
+mod dict;
 mod driver;
 mod practice;
 
@@ -31,11 +31,24 @@ fn run() -> Result<(), Box<dyn std::error::Error>> {
         return Ok(());
     }
     if env::args().len() == 1 || env::args().any(|arg| matches!(arg.as_str(), "-h" | "--help")) {
-        println!("Words · Offline vocabulary practice\n\nTry: words sv --limit 5\n\nwords <dictionary> [get] [--limit N] [--new | --hard] [--reverse]\nwords <dictionary> stats | add | find [word]\n\nUse WORDS_HOME to choose a data directory.");
+        println!(
+            "Words · Offline vocabulary practice
+
+Built in: sv (Swedish → English), en (English → Russian)
+Start with one dictionary: words sv --limit 5
+Create your own: words sv_mine add
+Mix dictionaries: words sv,sv_mine,sv_new2
+
+words <dictionary[,dictionary...]> [get] [--limit N] [--new | --hard] [--reverse]
+words <dictionary[,dictionary...]> stats | find [word]
+words <dictionary> add
+
+Use WORDS_HOME to choose a data directory."
+        );
         return Ok(());
     }
     let options = Config::parse(env::args().skip(1))?;
-    // Keep existing project decks usable while sharing installed progress across directories.
+    // Keep existing project dictionaries usable while sharing installed progress across directories.
     if let Some(home) = env::var_os("WORDS_HOME")
         .map(std::path::PathBuf::from)
         .or_else(|| {
@@ -49,59 +62,15 @@ fn run() -> Result<(), Box<dyn std::error::Error>> {
         fs::create_dir_all(&home)?;
         env::set_current_dir(home)?;
     }
-    let filename = format!("dict/{}.csv", options.language);
-    let path = format!("progress/{}.json", options.language);
-    let _lock = if matches!(options.action.as_str(), "stats" | "find") {
-        None
-    } else {
-        fs::create_dir_all("progress")?;
-        let file = fs::File::create(format!("{}.lock", path))?;
-        file.try_lock()
-            .map_err(|_| "Dictionary is busy. Close the other session first.")?;
-        Some(file)
-    };
     if options.action == "add" {
-        fs::create_dir_all("dict")?;
+        return add(&options.dictionaries[0]);
     }
-    let mut source = match fs::read_to_string(&filename) {
-        Ok(source) => source,
-        Err(e) if options.language == "sv" && e.kind() == io::ErrorKind::NotFound => {
-            include_str!("../dict/sv.csv").to_owned()
-        }
-        Err(e) if options.action == "add" && e.kind() == io::ErrorKind::NotFound => String::new(),
-        Err(e) => return Err(format!("{}: {}", filename, e).into()),
-    };
-    let cards = driver::parse(&source)?;
+    let mut dicts = options
+        .dictionaries
+        .iter()
+        .map(|name| Dict::open(name, &options.action))
+        .collect::<Result<Vec<_>, _>>()?;
     match options.action.as_str() {
-        "add" => {
-            println!("word,translation,context");
-            let Some(line) = line()? else { return Ok(()) };
-            let (word, translation, context) = driver::fields(&line)
-                .filter(|(_, t, _)| !t.is_empty())
-                .ok_or("Expected word,translation,context")?;
-            if cards
-                .iter()
-                .any(|c| c.item.word.to_lowercase() == word.to_lowercase())
-            {
-                return Err("Word exists".into());
-            }
-            if !source.is_empty() && !source.ends_with('\n') {
-                source.push('\n');
-            }
-            let example = if context.contains([',', '"']) {
-                format!("\"{}\"", context.replace('"', "\"\""))
-            } else {
-                context.to_owned()
-            };
-            source.push_str(&format!(
-                "{},{},{}\n",
-                word.to_lowercase(),
-                translation.to_lowercase(),
-                example
-            ));
-            driver::save(&filename, source.as_bytes())?;
-            println!("Added {}", word);
-        }
         "find" => {
             let query = match options.query {
                 Some(q) => q,
@@ -112,28 +81,71 @@ fn run() -> Result<(), Box<dyn std::error::Error>> {
                 }
             };
             let mut found = false;
-            for card in &cards {
-                if card.item.word.to_lowercase() == query.to_lowercase() {
-                    println!(
-                        "{} — {} [{}]",
-                        card.item.word, card.item.translation, card.item.context
-                    );
-                    found = true;
+            let query_lower = query.to_lowercase();
+            for dict in &dicts {
+                for card in &dict.cards {
+                    let item = &card.item;
+                    if item.word.to_lowercase() == query_lower {
+                        if dicts.len() > 1 {
+                            print!("[{}] ", dict.name);
+                        }
+                        print!("{} — {}", item.word, item.translation);
+                        if !item.context.is_empty() {
+                            print!(" [{}]", item.context);
+                        }
+                        println!();
+                        found = true;
+                    }
                 }
             }
             if !found {
                 println!("The word '{}' does not exist", query);
             }
         }
-        _ => {
-            let mut history = History::load(&path, &cards)?;
-            if options.action == "stats" {
-                practice::stats(&cards, &history, Local::now().date_naive());
-            } else {
-                study(&options, &cards, &mut history, &path)?;
+        "stats" => {
+            let today = Local::now().date_naive();
+            for dict in &dicts {
+                if dicts.len() > 1 {
+                    println!("[{}]", dict.name);
+                }
+                practice::stats(&dict.cards, &dict.history, today);
             }
         }
+        _ => study(&options, &mut dicts)?,
     }
+    Ok(())
+}
+
+fn add(name: &str) -> Result<(), Box<dyn std::error::Error>> {
+    let _lock = dict::lock(name)?;
+    let mut source = dict::source(name, true)?;
+    let cards = dict::parse(name, &source)?;
+    let filename = format!("dict/{name}.csv");
+    println!("word,translation,context");
+    let Some(line) = line()? else { return Ok(()) };
+    let (word, translation, context) = driver::fields(&line)
+        .filter(|(_, t, _)| !t.is_empty())
+        .ok_or("Expected word,translation,context")?;
+    if cards
+        .iter()
+        .any(|c| c.item.word.to_lowercase() == word.to_lowercase())
+    {
+        return Err("Word exists".into());
+    }
+    if !source.is_empty() && !source.ends_with('\n') {
+        source.push('\n');
+    }
+    let example = if context.len() >= 2 && context.starts_with('"') && context.ends_with('"') {
+        context.to_owned()
+    } else if context.contains([',', '"']) {
+        format!("\"{}\"", context.replace('"', "\"\""))
+    } else {
+        context.to_owned()
+    };
+    source.push_str(&format!("{},{},{}\n", word, translation, example));
+    fs::create_dir_all("dict")?;
+    driver::save(&filename, source.as_bytes())?;
+    println!("Added {}", word);
     Ok(())
 }
 
@@ -177,17 +189,18 @@ fn key(interactive: bool) -> io::Result<String> {
     }
 }
 
-fn study(options: &Config, cards: &[Card], history: &mut History, path: &str) -> io::Result<()> {
-    let mut prompts = practice::session(cards, history, options, Local::now().date_naive());
+fn study(options: &Config, dicts: &mut [Dict]) -> io::Result<()> {
+    let mut prompts = practice::session(dicts, options, Local::now().date_naive());
     let interactive = io::stdin().is_terminal() && io::stdout().is_terminal();
     if prompts.is_empty() {
-        println!("No cards available for this session.");
+        println!("No words available for this session.");
     }
     let mut completed = 0;
     let mut correct = 0;
     'session: while completed < prompts.len() {
         let prompt = &prompts[completed];
-        let card = &cards[prompt.index];
+        let dict = &mut dicts[prompt.dict];
+        let card = &dict.cards[prompt.index];
         let item = &card.item;
         let (question, answer) = if prompt.side == 0 {
             (&item.word, &item.translation)
@@ -205,7 +218,7 @@ fn study(options: &Config, cards: &[Card], history: &mut History, path: &str) ->
         let label = if prompt.retry { "retry" } else { "word" };
         println!(
             "{}   {}/{}\n\n  {}: {}\n\n[Space] Reveal   [Enter] Forgot   [q] Quit",
-            options.language,
+            dict.name,
             completed + 1,
             prompts.len(),
             label,
@@ -240,14 +253,14 @@ fn study(options: &Config, cards: &[Card], history: &mut History, path: &str) ->
             Grade::Forgot
         };
         practice::grade(
-            history,
+            &mut dict.history,
             &card.id,
             prompt.side,
             grade,
             prompt.retry,
             Local::now().date_naive(),
         );
-        history.save(path)?;
+        dict.history.save(&dict.progress)?;
         completed += 1;
         if matches!(grade, Grade::Hard | Grade::Good | Grade::Easy) {
             correct += 1;
@@ -256,9 +269,8 @@ fn study(options: &Config, cards: &[Card], history: &mut History, path: &str) ->
             prompts.insert(
                 (completed + 3).min(prompts.len()),
                 practice::Prompt {
-                    index: prompt.index,
-                    side: prompt.side,
                     retry: true,
+                    ..*prompt
                 },
             );
         }

@@ -3,5 +3,7 @@
 .idea
 
 /progress/
-/dict/sv-legacy.csv
-/dict/swedish_lexemes_2179_better_examples_v2.csv
+# Personal dictionaries stay local.
+/dict/*.csv
+!/dict/en.csv
+!/dict/sv.csv

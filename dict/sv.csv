@@ -1,2179 +1,2330 @@
-grattis,congratulations,Grattis på födelsedagen! / Happy birthday!
-helgdag,holiday / public holiday,I dag är det helgdag. / Today is a public holiday.
-champagne,champagne,Vi dricker champagne i kväll. / We are drinking champagne tonight.
-nyår,new year / New Year's Eve,Vi firar nyår i kväll. / We are celebrating New Year's Eve tonight.
-nationaldag,national day,Nationaldagen firas den 6 juni. / The national day is celebrated on June 6.
-smörgåsbord,smorgasbord / smorgasbords,De serverade ett stort smörgåsbord. / They served a large smorgasbord.
-kräftskiva,crayfish party,Vi ska ha kräftskiva i augusti. / We are having a crayfish party in August.
-påsk,Easter,Vi åker till familjen över påsk. / We visit the family over Easter.
-snaps,schnapps / snaps,Han tog en snaps till sillen. / He had a schnapps with the herring.
-fira,celebrate,Vi firar hennes examen i helgen. / We are celebrating her graduation this weekend.
-inbjudan,invitation / the invitation,Jag fick en inbjudan till festen. / I received an invitation to the party.
-godis,candy,Barnen vill ha godis på lördag. / The children want candy on Saturday.
-present,present / gifts,Hon köpte en present till honom. / She bought him a present.
-födelsedag,birthday,Han fyller år på sin födelsedag i maj. / His birthday is in May.
-kalas,party,Vi ordnar kalas för barnen. / We are organizing a party for the kids.
-läsk,soft drink / soda / soft drinks,Jag dricker helst läsk utan socker. / I prefer soft drinks without sugar.
-kontant,cash / in cash,Jag betalade kontant. / I paid in cash.
-konkurs,bankruptcy,Företaget gick i konkurs. / The company went bankrupt.
-lön,salary,Hon fick högre lön i år. / She got a higher salary this year.
-vinst,profit / gain,Företaget gjorde stor vinst. / The company made a big profit.
-förlust,loss,De gjorde en stor förlust förra året. / They made a big loss last year.
-kontrakt,contract,Vi skrev på kontraktet i går. / We signed the contract yesterday.
-möte,meeting,Vi har möte klockan tio. / We have a meeting at ten.
-kund,customer / client,Kunden var mycket nöjd. / The customer was very satisfied.
-global,global,Det är ett globalt företag. / It is a global company.
-minska,decrease,Vi måste minska kostnaderna. / We need to reduce the costs.
-reklam,commercial / commercials,Det är mycket reklam på tv. / There are many commercials on TV.
-öre,ore / öre / cent / cents,Det kostar femtio öre. / It costs fifty öre.
-kostnad,cost,Den totala kostnaden är hög. / The total cost is high.
-valuta,currency,De använder en annan valuta där. / They use a different currency there.
-organisation,organisation / organization,Hon jobbar i en internationell organisation. / She works in an international organization.
-befordra,promote,Han blev befordrad till chef. / He was promoted to manager.
-avtal,deal / agreement,Vi har ett avtal med leverantören. / We have an agreement with the supplier.
-varumärke,brand,Det är ett känt varumärke. / It is a well-known brand.
-handel,trade,Internationell handel är viktig. / International trade is important.
-kreditkort,credit card,Jag betalade med kreditkort. / I paid by credit card.
-produkt,product,Det är en ny produkt på marknaden. / It is a new product on the market.
-konkurrens,competition,Konkurrensen är hård i branschen. / Competition is tough in the industry.
-rea,sale,Butiken har rea i dag. / The store has a sale today.
-budget,budget,Vi måste hålla oss till budgeten. / We must stick to the budget.
-erbjudande,offer,De gav oss ett bra erbjudande. / They gave us a good offer.
-förmögenhet,fortune,Han byggde upp en stor förmögenhet. / He built a large fortune.
-ekonomi,economy,Sveriges ekonomi är stabil. / Sweden's economy is stable.
-industri,industry,Bilindustrin förändras snabbt. / The car industry is changing fast.
-investering,investment,Det var en långsiktig investering. / It was a long-term investment.
-guld,gold,Guld används som investering. / Gold is used as an investment.
-risk,risk,Det finns alltid en risk. / There is always a risk.
-företag,company / companies,Hon startade eget företag. / She started her own company.
-försäkring,insurance / insurance policy,Jag har en bra försäkring. / I have good insurance.
-styrelse,board,Styrelsen fattade beslutet. / The board made the decision.
-procent,percent,Räntan höjdes med två procent. / The interest rate was raised by two percent.
-ränta,interest,Räntan är fortfarande låg. / The interest rate is still low.
-skatt,tax / taxes,Hon betalar skatt i Sverige. / She pays taxes in Sweden.
-skuld,debt,Han har stora skulder. / He has large debts.
-tryckt,printed,Boken är tryckt i Sverige. / The book is printed in Sweden.
-älskad,loved / beloved,Han var älskad av alla. / He was loved by everyone.
-tillverkad,produced / manufactured / made,Den är tillverkad i Tyskland. / It is made in Germany.
-skadad,injured / damaged,Bilen blev svårt skadad. / The car was badly damaged.
-ritad,drawn,Kartan är ritad för hand. / The map is drawn by hand.
-stoppad,stopped,Tåget blev stoppat av snön. / The train was stopped by the snow.
-förhörd,questioned / interrogated,Han blev förhörd av polisen. / He was questioned by the police.
-behandlad,treated,Patienten är väl behandlad. / The patient is well treated.
-överkörd,run over,Hunden blev överkörd. / The dog was run over.
-rånad,robbed,Hon blev rånad på väg hem. / She was robbed on the way home.
-bakad,baked,Brödet är nybakat. / The bread is freshly baked.
-bars,was carried / was worn,Hon bars in i salen. / She was carried into the hall.
-byggdes,was built,Huset byggdes på 1920-talet. / The house was built in the 1920s.
-kritiserades,was criticized,Förslaget kritiserades hårt. / The proposal was heavily criticized.
-stoppas,be stopped / is stopped,Projektet kan stoppas. / The project can be stopped.
-tryckas,be printed,Affischerna ska tryckas i morgon. / The posters will be printed tomorrow.
-ses,meet / be seen,Vi ses i morgon. / See you tomorrow.
-höjs,is increased / is raised,Skatten höjs nästa år. / The tax will be increased next year.
-flyttas,be moved,Mötet flyttas till fredag. / The meeting is moved to Friday.
-byggs,is being built,En ny skola byggs här. / A new school is being built here.
-kritiseras,is being criticized,Beslutet kritiseras i media. / The decision is being criticized in the media.
-älskas,is loved,Hunden älskas av barnen. / The dog is loved by the children.
-höjas,be raised / be increased,Räntan kan höjas igen. / The interest rate may be raised again.
-väljs,is elected / are elected,En ny ordförande väljs i dag. / A new chairperson is elected today.
-påve,pope,Påven talade till folket. / The pope spoke to the people.
-öde,destiny,Han trodde på sitt öde. / He believed in his destiny.
-häxa,witch,Häxan finns i sagan. / The witch appears in the fairy tale.
-grav,grave / tomb,De besökte hans grav. / They visited his grave.
-trollkarl,wizard,Trollkarlen gjorde ett trick. / The wizard performed a trick.
-moské,mosque,Moskén ligger i centrum. / The mosque is in the city center.
-helig,holy,Det är en helig plats. / It is a holy place.
-nåd,mercy,Han bad om nåd. / He asked for mercy.
-själ,soul,Hon tror på själens kraft. / She believes in the power of the soul.
-osynlig,invisible,Gas kan vara osynlig. / Gas can be invisible.
-bön,prayer,Hon läste en bön. / She said a prayer.
-ängel,angel,Ängeln skyddar barnet. / The angel protects the child.
-troll,troll / trolls,Trollen bor i skogen i sagan. / The trolls live in the forest in the fairy tale.
-gud,God,Han tror på Gud. / He believes in God.
-religion,religion,Religion spelar stor roll. / Religion plays a big role.
-gudinna,goddess,Hon dyrkades som en gudinna. / She was worshipped as a goddess.
-andlig,spiritual,Han söker andlig ro. / He seeks spiritual peace.
-spöke,ghost,Det sägs att ett spöke finns här. / It is said that a ghost is here.
-tomte,gnome / Santa,Tomten kommer på julafton. / Santa comes on Christmas Eve.
-då,then,Jag bodde där då. / I lived there then.
-vore,would be / were,Det vore bra om du kom. / It would be good if you came.
-ändrat,changed,Planen har ändrats. / The plan has changed.
-skulle,would / were going to / was going to / should,Jag trodde att det skulle regna i dag. / I thought it would rain today.
-forska,research,Hon forskar om klimatet. / She researches the climate.
-akademi,academy,Han arbetar vid Kungliga Akademien. / He works at the Royal Academy.
-forskare,researchers,Forskarna hittade ett nytt samband. / The researchers found a new connection.
-dra,draw / pull / leave,Dra inte i sladden. / Don’t pull the cable.
-upptäcka,discover,Jag upptäckte ett fel i rapporten. / I discovered a mistake in the report.
-slutsats,conclusion,Min slutsats är att vi måste vänta. / My conclusion is that we have to wait.
-prick,spot / dot / speck,Jag har en röd prick på armen. / I have a red spot on my arm.
+absolut,absolutely / definitely / absolute,Jag vill absolut följa med.
+acceptera,accept,Jag måste acceptera ditt beslut.
+adress,address,Vad är din nya adress?
+advokat,lawyer,Jag är student och vill bli advokat.
+affär,store / shop,Har de öppnat sin nya affär?
+affärsresa,business trip,En affärsresa till Tyskland.
+akademi,academy,Hon vill forska vid en akademi i Rom.
+aktivitet,activity,Välj en aktivitet för varje grupp.
+aldrig,never,Det regnar aldrig / It never rains.
 alkohol,alcohol,Det finns ingen alkohol i den här drycken. / There is no alcohol in this drink.
-kemi,chemistry,Jag läser kemi på kvällskurs. / I’m studying chemistry in an evening class.
-mäta,measure,Kan du mäta bordet? / Can you measure the table?
-begrepp,concept,Det är ett svårt begrepp att förklara. / It’s a difficult concept to explain.
-geografi,geography,Vi hade geografi i skolan i dag. / We had geography at school today.
-höjd,height,Flygplanet flög på låg höjd. / The plane flew at a low altitude.
-filosofi,philosophy,Han studerar filosofi på universitetet. / He studies philosophy at the university.
-formel,formula,Jag har glömt formeln för arean. / I’ve forgotten the formula for the area.
-fysik,physics,Fysik var mitt favoritämne. / Physics was my favorite subject.
-laboratorium,laboratory,Proverna skickas till ett laboratorium. / The samples are sent to a laboratory.
-teknik,technology / technique,Hon jobbar med teknik och innovation. / She works with technology and innovation.
-mått,measurements / dimensions,Kan du ge mig måtten på fönstret? / Can you give me the window measurements?
-kilo,kilo / kilos,Jag behöver två kilo potatis. / I need two kilos of potatoes.
-temperatur,temperature,Temperaturen sjönk i natt. / The temperature dropped last night.
-uppgift,task / assignment,Jag har en uppgift till i morgon. / I have an assignment due tomorrow.
-massa,mass / a lot / loads,Det var massa folk där. / There were loads of people there.
-yta,surface / area,Den här ytan är lätt att rengöra. / This surface is easy to clean.
-skala,scale / peel,Skala potatisen först. / Peel the potatoes first.
-centimeter,centimeter,Bordet är åttio centimeter brett. / The table is eighty centimeters wide.
-avstånd,distance,Håll avstånd i kön. / Keep your distance in the queue.
-definition,definition,Kan du ge en enkel definition? / Can you give a simple definition?
-hastighet,speed / velocity,Han körde i hög hastighet. / He was driving at high speed.
-volym,volume,"Sänk volymen, tack. / Turn the volume down, please."
-eluttag,power outlet,Det finns ett eluttag bakom soffan. / There is a power outlet behind the sofa.
-metod,method,Vi testar en ny metod. / We are testing a new method.
-vikt,weight,Kontrollera vikt och mått innan du skickar paketet. / Check the weight and dimensions before you ship the parcel.
-vetenskap,science,"Det handlar om vetenskap, inte tyckande. / It’s about science, not opinions."
-energi,energy,Jag har inte mycket energi i dag. / I don’t have much energy today.
-linje,line,Stå i kö på en rak linje. / Stand in a straight line.
-el,electricity,El är dyrt just nu. / Electricity is expensive right now.
-detalj,detail,Jag gillar den lilla detaljen i designen. / I like the small detail in the design.
+allmän,general / public,En allmän fråga om resor.
+allmänhet,general public,Mötet är öppet för allmänhet och press.
+allmänna,general / public,Följ våra allmänna råd.
+allra,of all / very,Allra bäst är det på våren.
+alls,at all,Det var inte alls vad kungen sa / That was not at all what the king said.
+allt,everything / all,Skriv en lista över allt du behöver.
+alltid,always,Jag har alltid vetat det.
+allting,everything,Vi har packat allting.
+alltså,so / therefore,"Det regnar, alltså stannar vi inne."
+allvarlig,serious,Det var en allvarlig olycka.
+allé,alley,En allé leder fram till ett slott.
+alternativ,alternative / option / alternatives,Jag vill diskutera ett annat alternativ.
+ambulans,ambulance,Hon åkte med ambulans till sjukhus.
+Amerika,America,Vi flög till Amerika.
+amerikansk,American,En amerikansk turist på en internationell konferens.
 analys,analysis,Vi behöver en snabb analys av läget. / We need a quick analysis of the situation.
-storlek,size,Har ni den i en annan storlek? / Do you have it in another size?
-forskning,research,Ny forskning visar samma sak. / New research shows the same thing.
-artikel,article,Jag läste en artikel om AI. / I read an article about AI.
-teknologi,technology,Modern teknologi gör jobbet enklare. / Modern technology makes the job easier.
-lärt,learned,Jag har lärt mig mycket på jobbet. / I’ve learned a lot at work.
-bestämt,decided / definite,Jag har bestämt mig för att börja nu. / I’ve decided to start now.
-fungerande,working,Vi behöver en fungerande plan. / We need a workable plan.
-passande,suitable / appropriate,Det där är inte passande på ett möte. / That isn’t appropriate in a meeting.
-talande,revealing / telling,Det är ganska talande att ingen svarade. / It’s quite telling that nobody replied.
-levande,alive / living,Staden känns levande på sommaren. / The city feels alive in the summer.
-kommande,upcoming / coming,Det här gäller för kommande vecka. / This applies for the coming week.
-sittande,sitting,Jag har ett sittande jobb. / I have a sedentary job.
-lekande,playing,Barnen kom lekande över gården. / The kids came running and playing across the yard.
-liggande,lying,Jag har en liggande order hos er. / I have a pending order with you.
-hängande,hanging,Jag har en hängande lampa i köket. / I have a hanging lamp in the kitchen.
-blivande,future / soon-to-be,Hon är blivande mamma. / She is an expectant mother.
-springande,running,Han kom springande till bussen. / He came running to the bus.
-flygande,flying,Jag såg en flygande mås över hamnen. / I saw a flying seagull over the harbor.
-sovande,sleeping,Barnet låg sovande i vagnen. / The child was sleeping in the stroller.
-irriterande,annoying / irritating,Det är irriterande när internet går ner. / It’s annoying when the internet goes down.
-döende,dying,"Hans mobil dog, så batteriet var döende. / His phone died, so the battery was dying."
-gående,walking / pedestrian,Det är tio minuter gående härifrån. / It’s a ten-minute walk from here.
-simmande,swimming,En simmande säl dök upp nära stranden. / A swimming seal showed up near the beach.
-överraskande,surprising / surprisingly,Det var överraskande lätt att fixa. / It was surprisingly easy to fix.
-överraskad,surprised,Jag blev överraskad av hur snabbt det gick. / I was surprised by how fast it went.
-inbjuden,invited,Jag är inbjuden till en middag på fredag. / I’m invited to a dinner on Friday.
-stängd,closed,Butiken är stängd på söndagar. / The store is closed on Sundays.
-uppäten,eaten,Kakan var redan uppäten när jag kom. / The cake was already eaten when I arrived.
-stulen,stolen,Min cykel blev stulen utanför stationen. / My bike was stolen outside the station.
-öppnad,opened,Flaskan var redan öppnad. / The bottle was already opened.
-misslyckad,failed / unsuccessful,"Det var ett misslyckat försök, men vi lärde oss mycket. / It was a failed attempt, but we learned a lot."
-irriterad,irritated / annoyed,Han blev irriterad nar jag avbrot honom. / He got irritated when I interrupted him.
-lösenord,password,Jag har glomt mitt lösenord. / I’ve forgotten my password.
-bokstav,letter,Ordet har sju bokstaver. / The word has seven letters.
-läsare,reader / readers,Artikeln fick manga läsare. / The article got many readers.
-mening,meaning / sentence,Jag forstar inte meningen med det här. / I don’t understand the point of this.
-underskrift,signature,Jag behöver din underskrift på blanketten. / I need your signature on the form.
+analysera,analyzing / analyze,Försök att analysera och förklara resultatet.
+andas,breathe / breathing,Försök att andas långsamt.
+ande,ghost / spirit / genie,En skrämmande historia om en ande.
+andlig,spiritual,Han söker andlig ro. / He seeks spiritual peace.
+andra,other / second / others,Det är andra gången i dag.
+angår,concerns / concern,Det angår bara oss.
+anka,duck,En anka vilar på bryggan.
+ankan,the duck,Ankan simmar mot land.
+ankomst,arrival,Kan du bekräfta din ankomst?
+ankor,ducks,Jag räknar fyra ankor och två sköldpaddor.
+ankorna,the ducks,Sköldpaddorna och ankorna simmar i dammen.
+anledning,reason / cause,Det finns ingen anledning till oro.
+annan,another / different / other,En helt annan värld.
+annars,otherwise,"Skynda dig, annars missar vi tåget!"
+annat,other / different,Har du något annat förslag?
+annorlunda,different kind of / different / peculiar,Allt verkar annorlunda nu.
+anser,think / consider,Vad anser ni om förslagen?
+ansikte,face,Jag minns hans ansikte.
+anslutna,connected,Tre datorer är anslutna.
+ansvar,responsibility,Vem tar ansvar för barnen?
+ansökan,application,Sista dag för ansökan är på fredag.
+antagit,assumed,Vår styrelse har antagit en ny budget.
+antal,number,Ett mindre antal platser är kvar.
+antar,suppose / assume / assumes,Jag antar att du har rätt.
+anteckning,note,Jag gjorde en anteckning i min kalender.
+antog,assumed / supposed,Jag antog att du visste det.
+använd,use (imperative),Använd den andra dörren.
+använda,use,Får jag använda din dator?
 användarnamn,username,Jag minns inte mitt användarnamn. / I don’t remember my username.
-frimärke,stamp,Jag maste kopa ett frimarke. / I need to buy a stamp.
-nätet,the internet / online,Jag hittade det pa natet. / I found it online.
-internet,internet,Internet ar segt i dag. / The internet is slow today.
-journalist,journalist,Hon ar journalist och skriver om politik. / She’s a journalist and writes about politics.
-kommunikation,communication,Vi maste förbättra kommunikationen i teamet. / We need to improve communication in the team.
-tillgång,access,Jag har inte tillgang till systemet. / I don’t have access to the system.
-berättelse,story,Kan du beratta en kort berättelse? / Can you tell a short story?
-program,program,Jag laddade ner ett nytt program. / I downloaded a new program.
-vykort,postcard,Jag skickade ett vykort fran Spanien. / I sent a postcard from Spain.
-språk,language,Svenska ar ett svart sprak. / Swedish is a difficult language.
-nyheter,news,Har du sett nyheterna i dag? / Have you seen the news today?
-kanal,channel,"Byt kanal, det ar reklam. / Change the channel, it’s commercials."
-kommentar,comment,Jag fick en kommentar pa min text. / I got a comment on my text.
-nätverk,network,Wifi-natverket funkar inte. / The Wi-Fi network isn’t working.
-information,information,Kan du skicka mer information? / Can you send more information?
-press,press,Journalister stod och vantade pa pressen. / Reporters were waiting for the press.
-överens,in agreement,Vi ar overens om planen. / We agree on the plan.
-ägare,owner,Jag maste kontakta agaren av huset. / I need to contact the owner of the house.
-invånare,inhabitant / residents,"Staden har cirka 30 000 invanare. / The town has about 30,000 inhabitants."
-döda,kill,"Bli inte radd, jag skojar bara—jag ska inte doda nagot. / Don’t worry, I’m joking—I’m not going to kill anything."
-framsteg,progress,Vi har gjort stora framsteg den har veckan. / We’ve made big progress this week.
-vapen,weapon,Polisen hittade ett vapen i bilen. / The police found a weapon in the car.
-pistol,pistol,Han hade en pistol i holstret. / He had a pistol in the holster.
-äga,own,Jag vill aga mitt eget hus. / I want to own my own house.
-borgmästare,mayor,Borgmastaren invigde den nya bron. / The mayor inaugurated the new bridge.
-hot,threat,Det kom ett hot via mejl. / A threat came via email.
-strejk,strike,Tagen stod stilla pa grund av en strejk. / The trains were stopped because of a strike.
-råd,advice,Kan jag fa ett rad? / Can I get some advice?
-tal,speech,Hon holl ett kort tal pa festen. / She gave a short speech at the party.
-kandidat,candidate,Han ar kandidat till jobbet. / He is a candidate for the job.
-konflikt,conflict,De vill undvika konflikt pa jobbet. / They want to avoid conflict at work.
-flotta,navy / fleet,Sverige har en liten flotta jamfort med stora lander. / Sweden has a small navy compared to big countries.
-ledamot,member (of Parliament) / member,
-kris,crisis,
-anledning,reason / cause,
-sameting,Sami Parliament / Sami Parliaments,
-ordförande,chairperson,
-våld,violence,
-ledare,leader / leaders,
-riksdag,Riksdag / Swedish Parliament,
-längd,length / height (about people),
-brott,crime / crimes,
-bredd,width,
-fatta,grasp / make (a decision) / understand,
-begå,commit,
-politik,politics,
-fred,peace,
-frihet,freedom,
-stjäla,steal,
-kräva,demand,
-tjuv,thief,
-demokrati,democracy,
-president,president,
-strategi,strategy,
-parti,party,
-rösta,vote,
-sammanträde,meeting / session / assembly,
-samhälle,society,
-säkerhet,security / safety,
-makt,power,
-politiker,politicians / politician,
-statsminister,Prime Minister,
-regering,government,
-krig,war / wars,
-nagel,(finger)nail,
-gravid,pregnant,
-kind,cheek,
-förkyld,cold,
-mage,stomach / belly,
-svettas,sweat / sweating,
-andas,breathe / breathing,
-sjuksköterska,nurse,
-läpp,lip,
-näsa,nose,
-nysa,sneeze,
-tå,toe,
-rygg,back,
-finger,finger,
-öra,ear,
-blunda,close the eyes,
-hosta,cough / coughing,
-bröst,chest,
-tand,tooth,
-tunga,tongue,
-hals,throat / neck,
-olycka,accident,
-arm,arm,
-hjärna,brain,
-mun,mouth,
-sår,wound / wounds / sow / (a) sore / sore,
-ben,legs / bone / bones / leg / ben,
-samling,collection,
-dansa,dance,
-trumma,drum,
-band,band,
-rund,round,
-scen,stage,
-tävling,contest,
-konsert,concert,
-poesi,poetry,
-publik,audience,
-tavla,painting / board,
-novell,short story,
-konstnär,artist,
-dans,dance,
-teckning,drawing,
-instrument,instrument / instruments,
-litteratur,literature,
-mode,fashion,
-teater,theater,
-konst,art,
-stil,style,
-sång,song,
-fotografi,photography / photograph,
-ljud,sound,
-hjälte,hero,
-flöjt,flute,
-fiol,violin,
-kamera,camera,
-saga,fairytale / fairy tale,
-film,movie,
-virus,virus,
-blick,look / glance / gaze,
-smärta,pain / ache,
-fot,foot,
-syn,sight / vision,
-ont,pain / evil / ache,
-sjukhus,hospital,
-sjukdom,disease,
-blod,blood,
-ambulans,ambulance,
-hud,skin,
-ansikte,face,
-behandling,treatment,
-cancer,cancer,
-medicin,medicine,
-nödfall,emergency / emergencies,
-glasögon,(eye)glasses,
-hår,hair,
-kropp,body,
-vård,care,
-hjärta,heart,
-sjuk,sick / ill,
-huvud,head,
-öga,eye,
-hand,hand,
-hälsa,health,
-inom,within / in / inside,
-ihop,together,
-omkring,around / about,
-mitten,middle / the middle,
-inne,inside / in,
-nere,down,
-ute,outside / out,
-framme,there / at the goal,
-uppe,up,
-uppför,up / uphill,
-in,in,
-hoppade,jumped,
-förbi,past,
-upp,up,
-fram,forward,
-klättra,climb,
-ned,down,
-ishockey,ice hockey,
-kasta,throw,
-klubba,stick / club,
-lopp,race / run,
-klara,clear / ready,
-turnering,tournament,
-idrott,physical education / PE / sports / sport / pe.,
-innebandy,floorball,
-golf,golf,
-gym,gym,
-match,match / game,
-volleyboll,volleyball,
-racket,racket,
-tennis,tennis,
-sparka,kick,
-tränare,coach / trainer,
-basket,basketball,
-spel,play / game / gambling,
-poäng,point / points,
-steg,step,
-lag,team / teams,
-promenad,walk,
-spelare,player / players,
-boll,ball,
-sport,sport / sports,
-spela,play / playing,
-ingång,entrance,
-skugga,shadow,
-ära,honor,
-minne,memory,
-glädje,joy / happiness,
-fara,danger,
-personlighet,personality / character,
-tjänst,favor / service / duty,
-misstag,mistake / mistakes,
-fras,phrase,
-mord,murder / murders,
-attityd,attitude,
-trend,trend,
-trovärdighet,credibility,
-tradition,tradition,
-nöje,pleasure,
-överraskning,surprise,
-stöld,theft,
-relation,relation / relationship,
-tillstånd,permit / permission,
-humor,humor / sense of humour,
-rädsla,fear,
-form,shape,
-läge,position / situation / location / site,
-cirkel,circle,
-beteende,behavior,
-styrka,strength,
-utgång,exit,
-symbol,symbol,
-undantag,exception / exceptions,
-försök,tries / try / attempts,
-erfarenhet,experience,
-brist,lack / shortage,
-signal,signal,
-hemlighet,secret,
-upplevelse,experience / impression,
-verklighet,reality,
-ursprung,origin,
-framtid,future,
-sanning,truth,
-tillåtelse,permission,
-intresse,interest,
-misslyckande,failure,
-projekt,project / projects,
-hänsyn,consideration,
-uppmärksamhet,attention,
-situation,situation,
-effektivitet,efficacy,
-nackdel,drawback,
-fördel,advantage,
-teori,theory,
-respekt,respect,
-ständigt,constantly / all the time / always,
-igenom,through,
-samtidigt,at the same time / simultaneously,
-knappast,hardly / scarcely,
-genast,immediately / at once,
-någonsin,ever,
-dryg,slightly more than,
-hittills,up to now / till now / hitherto / so far / thus far,
-däremot,however / on the other hand,
-väl,well,
-alltså,so / then / therefore / consequently / hence / thus,
-allra,of all / very,
-plötsligt,suddenly / sudden,
-fort,fast / quickly,
-även,even / also,
-nog,probably / enough,
-annars,otherwise / or,
-i stället,instead,
-alls,at all,Det var inte alls vad kungen sa / That was not at all what the king said
-gärna,would love to / would like to / with pleasure,
-dessutom,moreover / furthermore,
-ju,the,
-desto,the,
-upptagen,busy / taken,
-värre,worse,
-tjock,fat / thick,
-flest,the largest number of / the most,
-tidig,early,
-smal,thin / slim / narrow,
-tung,heavy,
-blöt,wet,
-annorlunda,different kind of / different / peculiar,
-enda,only / only one,
-vaken,awake,
-självklar,obvious / natural,
-illa,bad / nauseated / badly,
-hög,high / loud,
-gift,married,
-dum,stupid,
-mörk,dark,
-blyg,shy,
-torr,dry,
-sönder,broken / torn / in pieces,
-rak,straight,
-lagom,not too much and not too little / just right / in moderation,
-mjuk,soft,Kudden är så mjuk / The pillow is so soft
-död,dead / death,
-jobbig,tiresome / tough,
-intresserad,interested,
-farlig,dangerous,Att vara soldat är ett farligt yrke / Being a soldier is a dangerous profession
-hård,hard,
-vattenfall,waterfall / waterfalls,
-frost,frost,
-regnbåge,rainbow,
-åska,thunder,
-snöa,to snow,
-metall,metal,
-blixt,bolt of lightning / lightning bolt,
-norrsken,northern lights,
-växt,plant,
-gas,gas,
-material,material,
-damm,dust,
-sand,sand,
-snö,snow,
-universum,the universe,
-moln,cloud,
-landskap,scenery / landscape / landscapes,
-ros,rose,
-vind,wind,
-rök,smoke,
-löv,leaf / leaves,
-klimat,climate,
-växa,grow,
-jord,soil / Earth,
-gran,spruce,
-sten,stone,
-äng,meadow,
-våg,scale / wave,
-planet,the plane / planet,
-trä,wood,
-natur,natural scenery / nature,
-flod,river,
-berg,mountains / mountain,
-väder,weather,
-miljö,environment,
-vulkan,volcano,
-is,ice,
-regn,rain,
-eld,fire,
-värld,world,
-luft,air,
-stjärna,star,
-blomma,flower,
-träd,tree / trees,
-sol,sun,
-måne,moon,
-gräs,grass,
-himmel,sky,
-hav,sea / ocean,
-älska,love / make love,
-analysera,analyzing / analyze,
-hata,hate,
-hämta,fetch / get,
-bada,swim / take a bath / bathe,
-förklara,explain,
-importera,import / importing,
-presentera,introduce,
-förutsätta,assume,
-flytta,move,När flyttar du ut? / When do you move?
-varna,warn,
-lida,suffer,
-byta,change / switch,
-förlora,lose,
-fylla,fill / turn,
-blanda,mix,
-lägga,put / put to bed,
-torka,dry / wipe,
-avsluta,finish,
-försvinna,disappear,
-diskutera,discuss,
-innehålla,contain,
-respektera,respect,
-slå,beat / hit,
-ställa,put,
-möta,meet,
-kunna,know / know how to / be able,
-definiera,define,
-acceptera,accept,
-undvika,avoid,
-dö,die,
-tillverka,produce,
-tvinga,force / make,
-uppskatta,appreciate,
-bära,carry,
-vars,whose (singular) / whose (informal plural),
-levt,lived,
-glömt,forgotten,
-funnits,been / existed,
-upptäckt,discovered / discovery,
-vetat,known,
-skurit,cut,
-dött,died / dead,
-förlorat,lost,
-hittat,found,
-räkna,count,
-utveckla,develop,
-repetera,rehearse / repeat (do something again),
-upprepa,repeat (say something again),Jag ska äta nu. / I will eat now.
-passa,fit / pass / suit,
-stå,stand,
-väcka,wake (somebody) up,
-hoppa,jump / jumping,
-förstå,understand,
-sitta,sit,
-stötta,support,
-förbättra,improve / improving,
-stoppa,stop,
-gråta,crying / cry / weep,
-finnas,be / exist,
-skära,cut / pink,
-vinna,win,
-spara,save / keep,
-tillämpa,apply,
-tillåta,allow,vädret tillåter inga utflykter / the weather does not permit excursions
-skada,hurt / damage,försäkringsbolaget ersätter skadan / the insurance company compensates the damage
-lämna,leave,
-flyga,fly,
-bygga,build / building,
-måla,paint,
-öka,increase,
-låna,borrow / lend,
-välja,choose / elect,
-prata,talk / speak,
-känna,feel / know,
-träffa,meet / see,
-leva,live,
-täcka,cover,
-starta,begin / start,
-hindra,prevent,
-fungera,work,
-hända,happen,
-påverka,affect,
-sakna,miss,
-glömma,forget,
-ordna sig,work out / be OK,
-uppnå,achieve,
-tappa,drop / lose,
-gifta,married,
-hänga,hang,
-undervisa,teach,
-kommer att,am/are/is going to / will,
-vila,rest,Jag vilar
-boka,book,
-leta,look / search,
-dricka,drink / drinking,Jag ska dricka vatten. / I will drink water.
-låta,let,
-sluta,quit / stop / end,
-lägg,put,
-möt,meet,
-vänta,wait,
-ring,call,
-ställ,put / set,
-se upp,watch out / careful,
-fortsätt,keep / continue,
-följ,follow,
-håll,direction / keep / hold / directions,
-spring,run,
-sjung,sing,
-skriv,write,
-åk,go / travel,
-sälj,sell,
-tänk,think,
-läs,read,
-ät,eat,
-borde,should / ought to,
-kan,can / know,
-måste,have to / must,
-ska,will / should / (am/are/is) going to / shall,
-tvungen,obliged / forced,
-groda,frog,
-fjäril,butterfly,
-ödla,lizard,
-tiger,tiger,
-orm,snake,
-vinge,wing,
-gris,pig,
-insekt,insect,
-mygga,mosquito,
-svans,tail,
-fluga,fly,
-räv,fox,
-ko,cow,
-uggla,owl,
-apa,monkey,
-kanin,rabbit,
-lamm,lambs / lamb,
-igelkott,hedgehog,
-stängt,closed,
-slutat,stopped / quit,
-stått,stood,
-tvättat,washed,
-presenterat,presented / introduced,
-antagit,assumed,
-druckit,drunk / been drinking,
-köpt,bought,
-känt,known,
-sålt,sold,
-stannat,stopped / stayed,
-saknat,missed,
-berättat,told,
-öppnat,opened,
-vunnit,won / gained,
-beställt,ordered,
-bott,lived,
-tvingat,forced,
-sjungit,sung,
-följt,followed,
-hoppat,jumped,
-valt,chosen,
-simmat,swum,
-försökt,tried,
-arbetat,worked,
-sovit,slept,
-åkt,left / gone,
-tänkt,thought,
-träffat,met,
-frågat,asked,
-fått,received / got / gotten,
-tappat,lost,
-tagit,taken,mina föräldrar har tagit min säng / my parents have taken my bed
-skickat,sent,
-utvecklat,developed,
-lagt,put / laid,
-skrivit,written,
-förut,before / previously,Har du varit här förut? / Have you been here before?
-gett,given,
-gjort,made / done,
-ringt,called,
-betalat,paid,
-sett,seen,
-lämnat,left,
-blivit,become / turned,
-sedan,since,
-sagt,said,
-velat,wanted,
-ätit,eaten,
-länge,long / a long time,
-kommit,come / arrived,
-lekt,played,
-hört,heard,
-pratat,spoken / talked,
-gått,gone / walked,
-regnat,rained,
-läst,read / studied,
-haft,had,
-varit,been,
-lagat mat,cooked,
-störst,biggest,
-äldst,oldest / eldest,
-svag,weak,
-yngst,youngest,
-färdig,done / ready / completed,
-sämst,worst,
-ensam,alone / lonely,
-vackrast,most beautiful / prettiest,
-minst,smallest,
-viktigast,most important,
-vass,sharp,
-rättvis,fair,
-underbar,wonderful,
-varmast,warmest,
-djup,deep / depth,
-fattig,poor,
-kortast,shortest,
-kallast,coldest,
-längst,tallest / longest,
-bäst,best / the best,
-enkel,simple,
-sann,true,
-snabb,fast,Spring snabbare
-trevlig,nice,Trevlig sommar!
-säker,sure / safe / certain,
-oftare,more often,
-oftast,usually / most often,
-gratis,free,
-mest,most / the most,
-ledig,free / vacant,
-stark,strong / spicy,
-fri,free,
-sömn,sleep,
-ställe,spot / place,
-mörker,darkness,
-ljus,candles / bright / light / candle,
-betyg,grade / grades,
-framgång,success,
-ämne,subject / topic,
-union,union,
-röst,voice,
-möjlighet,possibility / opportunity,
-roll,part / role,
-syfte,purpose,
-bevis,evidence,
-dröm,dream,
-önskan,wish,
-tanke,thought,
-hopp,hope,
-beslut,decision,
-effekt,effect,
-ansvar,responsibility,
-överenskommelse,agreement,
-alternativ,alternative / option / alternatives,
-lösning,solution,
-början,the beginning,
-tur,turn,
-problem,problem / problems,
-val,option / selection / whale / choice / choices / election,
-resultat,result / results,
-utrustning,equipment,
-aktivitet,activity,
-förslag,suggestion / suggestions,
-lite,a little / a bit / some,
-svårare,more difficult / harder,
-finare,nicer,
-vanligare,more common,
-långsam,slow,
-kort,pictures / picture / card / short / photo / cards,
-rikare,richer,
-sämre,worse,
-nyare,newer / more recent,
-intressantare,more interesting,
-längre,longer / anymore / taller / further,
-bättre,better,
-lika,as / alike,
-äldre,older,
-större,bigger / larger,
-vackrare,prettier / more beautiful,
-yngre,younger,
-ännu,even / yet,
-billigare,cheaper,
-varmare,warmer,
-kallare,colder,
-dyrare,more expensive,
-viktigare,more important,
-tröttare,more tired,
-version,version,
-bild,image / picture,
-konto,account,
-värde,value,
-innehåll,content,
-beskrivning,description,
-kategori,category,
-förändring,change,
-kontroll,control,
-nivå,level,
-fall,case / fall,
-samtal,conversation / call / calls,
-profil,profile,
-medlem,member,
-sätt,ways / way / put,
-sort,kind,
-design,design,
-utsikt,view,
-order,order / orders,
-typ,type,
-grupp,group,
-namn,name / names,
-liv,lives / life,
-åsikt,opinion,
-lista,list,
-del,part,Jag bot i den östra delen av staden
-service,service,
-system,system,
-mysig,cozy,
-kul,fun,
-nöjd,satisfied,Varför blir hon aldrig nöjd? / Why she's never satisfied?
-tår,toes / tear,
-galen,crazy,
-kär,dear / in love,
-sambo,cohabitant / common law spouse,
-hemsk,terrible,
-fridfull,peaceful,
-nervös,nervous,
-gilla,like,
-oroa sig,worry,
-sur,mad / grumpy / sour,
-leende,smile,
-frid,peace,
-förlåta,forgive,Han förlåter mig aldrig / He will never forgive me
-le,smile,
-kärlek,love,
-våga,dare,Jag vågar inte berätta för henne att jag älskar henne / I do not dare to tell her that I love her
-sorg,sorrow,
-ilska,anger,
-arg,mad / angry,
-känslig,sensitive,
-känsla,feeling,
-lycklig,happy,
-glad,happy,
-sorglig,sad,
-tråkig,boring,
-lycka,joy / happiness,
-skratt,laughter,
-morot,carrot,
-lök,onion / onions,
-lax,salmon,
-rödvin,red wine,
-vitlök,garlic,
-törstig,thirsty,
-surströmming,fermented herring,
-osthyvel,cheese slicer,
-korv,sausage,
-smör,butter,
-bär,berries / berry,
-sås,sauce,
-hallon,raspberry / raspberries,
-senap,mustard,
-köttbulle,meatball,
-grädde,cream,
-kräfta,crayfish / Cancer (astrology sign),
-bagare,baker,
-potatis,potato / potatoes,
-sill,herring,
-knäckebröd,crispbread,
-baka,bake,
-kaka,cookie,
-fika,coffee / tea / fika / cup of coffee,
-kanel,cinnamon,
-flög,flew,
-föll,fell,
-bjöd,invited / treated … to,
-sjöng,sang,
-hoppades,hoped,
-sjuttiotalet,the seventies,
-nittiotalet,the nineties,
-hette,was called / … name was,
-kändes,felt,
-hamnade,ended up,
-mindes,remembered,
-lät,let,
-körde,drove,
-blev,was / became / were / got / turned,
-brukade,used to / usually,
-hängde,hanging / hung,
-levde,lived,
-glömde,forgot,Han glömde allt / He forgot everything
-hyrde,rented,
-kunde,could / knew / was able to,
-torkade,dried,
-liknade,resembled / looked like / were alike,
-valde,chose,Jag valde att studera svenska / I chose to study Swedish
-läste,read,
-följde,followed,
-använde,used,
-låg,were / low / lay,
-hjälpte,helped,
-satt,was sitting / sat,
-lärde,learned / taught,
-behövde,needed,
-försökte,tried,
-förstod,understood,Ingen förstod något / No one understood anything
-antog,assumed / supposed,
-började,started / began,
-bestämde,decided,Hon bestämde sig för att arbeta mer / She decided to work more
-räckte,was enough / sufficed,
-slutade,stopped / quit,
-stod,was / were / stood,
-storbritannien,Great Britain,
-rysk,Russian,
-brasilien,Brazil,
-ryssland,Russia,
-nederländerna,the Netherlands / netherlands,
-österrike,Austria,
-rom,Rome,
-polen,Poland,
-same,Sámi,
-samisk,Sámi,
-frankrike,France,
-öster,east,
-spanien,Spain,
-grekland,Greece,
-fransk,French,
-italien,Italy,
-helsingfors,Helsinki,
-östersjön,Baltic Sea / the Baltic Sea,
-köpenhamn,Copenhagen,
-åland,Åland / the Åland Islands / Aland / the Aland Islands / Ahvenanmaa,
-sälja,sell,
-försöka,try,
-läsa,reading / read,
-fortsätta,continue,
-svara,answer / answering,
-be,beg / ask / pray,
-bo,live,
-börja,start / begin,
-studera,study,
-titta,look / watch,
-komma,come / coming,
-ge,give,
-lära sig,learn,
-hålla med,agree,
-tänka,think,
-visa,show,
-fånga,seize / catch,
-tro,faith / believe / belief,
-ringa,call / calling,
-köpa,buy / to buy,Jag ska köpa en biljett. / I will buy a ticket.
-arbeta,(to) work / working,
-veta,know,
-behöva,have to / need / needing,
-sjunga,sing,
-ta,take,
-berätta,tell / telling,
-träna,train / exercise / work out,
-få,get,
-hitta,find / finding,
-stanna,stay / stop / remaining,
-minnas,remember,Minns du? / Do you remember?
-hjälpa,help,
-regna,raining / rain / rains,
-lyssna,listen,
-stänga,close,Vi behöver stänga dörren / We need to close the door
-höra,hear,
-hyra,rent,
-säga,say,
-äta,eat,Jag ska äta nu. / I will eat now.
-tala,speak,
-rita,draw,
-använda,use,
-bestämma,decide,
-åka,go (by means of transportation) / go,Jag ska gå hem nu. / I will go home now.
-tycka om,like,
-betala,pay,
-laga mat,cook,
-sova,sleep,
-vilja,want,
-springa,run,
-simma,swim,
-brukar,usually occur happen / usually (verb),
-se,see / seeing,
-bli,become / get / be,
-skriva,write / writing,Jag ska skriva ett brev. / I will write a letter.
-gå,go / walk / goes,
-vara,be / being,
-litade,trusted,
-sov,slept,
-väntade,waited,
-vilade,rested,
-bodde,lived / stayed,
-stannade,stopped / stayed,
-i morse,this morning,
-förklarade,explained,
-frågade,asked,
-svarade,answered,
-öppnade,opened,
-verkade,seemed,
-fanns,was / were,
-dök upp,appeared / showed up,
-presenterade,introduced,
-innehöll,contained,
-köpte,bought,
-betalade,paid,
-vann,won,
-hände,happened,
-visade,showed,
-visste,knew,
-kände,felt / knew,
-tittade,looked / looked at / watched,
-behöll,kept,
-tillbaka,back,Jag kommer tillbaka snart. / I will come back soon.
-höll,held,
-letade,looked / searched,
-dog,died,
-svängde,turned,
-fick,got / was allowed to / received,
-gav,gave,
-sålde,sold,
-sprang,ran,
-stöttade,supported,
-förlorade,lost / lose,
-tog,took,
-stängde,closed,
-tänkte,thought,
-trodde,thought / believed,
-ringde,called / rang,
-skrev,wrote,
-lämnade,left,
-lade,put,
-hittade,found,
-tackade,thanked,
-ställde,put,
-berättade,told,
-gjorde,did / made,
-lyssnade,listened,
-nyligen,recently,
-lekte,played,
-hörde,heard,
-hade,had,
-arbetade,worked,
-sade,said / did say,
-lagade mat,cooked,
-simmade,was swimming / swam,
-älskade,loved,
-kom,came / come,
-såg,saw,
-regnade,rained,
-tappade,dropped / lose / lost,
-tyckte om,liked,
-ville ha,wanted,
-drack,drank,
-talade,spoke,
-åkte,did go / went,
-pratade,spoke / talked,
-gick,left / went (by foot) / walked / went / did go,
-i går,yesterday,Jag kom hem i går. / I came home yesterday.
-mål,objective / goal / objectives / goals,
-betyder,mean / means,
-rapport,report,
-undervisning,education / training / teaching,
-dokument,document / documents,
-historia,history / story,
-sida,page / side,
-föreläsning,lecture,
-högskola,college,
-förklaring,explanation,
-svårighet,difficulty,Du förstår utan svårighet / You understand without difficulty
-presentation,presentation,
-läxa,homework,
-professor,professor,
-trots,despite,
-ord,word / words,
-idé,idea,
-övning,exercise / practice,
-kapitel,chapter / chapters,
-klass,a class / class,
-kunskap,knowledge,
-uppsats,essay / paper,
-exempel,example / examples,
-studie,study,
-kurs,course / class,
-prov,test / exam / exams / tests,
-svår,difficult / hard / bad,
-ansökning,application,Jag skriver en ansökning
-elev,pupil / a pupil / a student / student,
-rast,break,
-lektion,lesson,
-anteckning,note,
-skola,school,
-utbildning,training / education,
-penna,pen / pencil,
-känns,feels,
-bryr sig om,cares about,
-angår,concerns / concern,
-delar med sig,shares / share,
-tar på sig,puts on,
-överraskar,surprises / surprise / is surprising,
-tar med sig,brings / bring,
-skyndar sig,hurries / hurry / hurrying,
-känner sig,feels / feel,
-lär sig,learning,
-förbereder sig,prepares / is preparing,
-har med sig,brings,
-gifter sig,marry / get married / marrying,
-lyckas,succeed / succeeds / manages,
-fattas,is missing,
-misslyckas,fail / fails,
-hoppas,hope / hoping / hopes,
-trivs,like / enjoy,
-träffas,meet / meeting,
-förlorar,loses / lose,
-skriver under,signs / sign / signing,Jag skriver under kontraktet. / I am signing the contract.
-håller med,agree / agrees,
-äter upp,finish / eat / eats all of,
-dyker upp,appear / appears,
-kommer fram,arrive / get there,
-lägger till,adds / add,
-serverar,serves / serving,
-stänger,closing / close / closes / shutting,
-besöker,visits / visit / visiting,
-passar,fit / fits,
-ber,are praying / ask / pray / begging / is praying / asks / prays / asking,
-skär,cutting / cut / cuts,
-vinner,wins / win / winning,
-antar,suppose / assume / assumes,
-delar,share / are sharing,
-undervisar,teaches / teach,
-tillhör,belongs to / belong to,
-skickar,sends / send / sending,
-hatar,hate / hates,
-förklarar,explains / explaining,
-fungerar,is working / work / function / works / are working,
-hänger,hangs / hang / hanging,
-bygger,builds / build / building,
-väntar,waits / wait / am/are/is waiting,
-tillbringar,spend / spends,
-lämnar,leaving / leave / leaves / are leaving,
-importerar,import,
-berättar,am telling / is telling / tell / tells / are telling,
-anser,think / consider,
-missa,miss,
-torkar,dry / is drying / dries / drying,
-fortsätter,continuing / continues / continue / is continuing,
-tillverkar,produces / produce,
-bokar,book / books,
-blandar,mix / mixes / mixing,
-saknar,missing / lacks / lack / miss / misses,
-hyr,rent / rents,
-tappar,loses / lose / drops,
-liknar,looks like / resemble / resembles,
-lägger,puts / put / laying / lay / are adding,
-fyller,fill / fills / am filling,
-klipper,cutting / cuts,
-respekterar,respect,
-innehåller,contains / contain,
-räknar,counting / counts / count,
-möter,are meeting / is meeting / meet / am meeting,
-blir,becomes / getting / will be / gets / are becoming,
-ställer,put / puts / sets / putting,
-tusentals,thousands / thousands of,
-nionde,ninth,
-åttonde,eighth,
-sjunde,seventh,
-sammanlagt,a total of / in total,Det kostar sammanlagt 1000 kr. / It costs a total of 1000 SEK.
-nittonhundratalet,the twentieth century / the 1900s / the 20th century,
-sjätte,sixth,
-femte,fifth,
-plus,plus,
-majoritet,majority,
-hälften,the half / half,
-fjärde,fourth,
-tjugofem,twenty-five,
-tjugofyra,twenty-four,
-meter,meters / meter / metres,
-värd,worth,
-tjugoett,twenty one,
-hundra,hundred,
-tusen,thousand / a thousand,
-åttio,eighty,
-nittio,ninety,
-per,per,
-krona,krona / crown,
-sextio,sixty,
-fyrtio,forty,
-tjugo,twenty,
-sjuttio,seventy,
-femtio,fifty,
-trettio,thirty,
-halv,half,
-förrförra,the … before last,Jag har sett det här förut. / I have seen this before.
-förra,previous / last,
-själv,myself / himself / herself / self,
-annat,other / else / different / another,
-båda,both,
-annan,another / different / other,
-varandra,each other,Här håller vi såklart avstånd till varandra
-sådan,such,
-vem som helst,anybody / anyone,
-varje,every,
-någonting,something / anything,
-utom,except,Alla utom han vill gå till kyrkan / Everyone except him wants to go to church
-ingenting,nothing / anything / not anything,
-allting,everything,
-den där,that,
-allt,everything / all,
-någon,any / somebody / anybody / anyone / someone,
-dessa,these,
-några,some / any / a few,
-detta,this,
-något,something / anything / any / an,
-denna,this,
-den här,this,
-runt,around,
-svänger,turns / turning / turn,
-europeisk,European,
-kinesisk,Chinese,
-amerikansk,American,
-internationell,international,
-utomlands,abroad,
-europa,Europe,
-söder,south,
-kina,China,
-norsk,Norwegian,
-finländsk,Finnish,
-hållplats,stop (e.g. bus stop),
-dansk,Danish / dane,
-tysk,German,
-tunnelbana,subway,
-tyskland,Germany,
-amerika,America,
-turist,tourist,
-island,Iceland,
-plan,plane / planes / plan,
-skandinavien,Scandinavia,
-danmark,Denmark,
-resa,trip,
-äventyr,adventure / adventures,
-bro,bridge,
-norge,Norway,
-engelsk,English,
-skepp,ship,
-finsk,Finnish,
-fordon,vehicle,
-norden,the North / the Nordic countries / the north,
-karta,map,
-kör,driving / am driving / are driving / drive / drives / is driving,
-svensk,Swedish / Swede,
-båt,boat,
-flygplan,airplanes / airplane / aeroplane / aeroplanes,
-besök,visit,
-guide,guide,
-ryggsäck,backpack,
-reser,travel / travelling / travels,
-buss,bus,
-tåg,train / trains,
-motorcykel,motorcycle,
-resväska,suitcase,
-nitton,nineteen,
-sexton,sixteen,
-sjutton,seventeen / darn,
-arton,eighteen,
-tretton,thirteen,
-summa,sum,
-tolv,twelve,
-elva,eleven,
-femton,fifteen,
-fjorton,fourteen,
-siffra,digit / figure,
-antal,number,
-mindre,smaller / less,
-tredje,third,
-miljon,million,
-andra,other / second / others,
-mängd,amount,
-första,first,
-fler,more,
-nio,nine,
-tio,ten,
-sex,six,
-åtta,eight,
-sju,seven,
-gång,time / walk,
-fem,five,
-fyra,four,
-två,two,
-tre,three,
-telefonnummer,phone number,
-nummer,number,
-drottning,queen,
-prinsessa,princess,
-prins,prince,
-viking,Viking,
-kung,king,
-kronprinsessa,crown princess,
-vuxen,adult,
-by,village,
-förhållande,relationship / relation,
-par,pairs / couple / pair,
-dam,lady,
-folk,people,
-offer,victim,
-medborgare,citizen / citizens,
-kultur,culture,
-kille,boy / guy / boyfriend,
-tjej,girl / girlfriend,
-människa,person,Jag tror att du har skickat fel brev till fel människa / I think you sent the wrong letter to the wrong person
-befolkning,population,
-kommitté,committee,
-konferens,conference,
-ungdom,youth,
-person,person,
-spädbarn,baby,
-fiende,enemy,
-pojkvän,boyfriend,
-gäst,guest,
-flickvän,girlfriend,
-kastrull,saucepan,
-garderob,closet / wardrobe,
-matta,rug / carpet / mat,
-tandborste,toothbrush,
-skål,bowl / cheers,
-korg,basket,
-gardin,curtain,
-tyg,fabric / cloth,
-handduk,towel,
-kam,comb,
-roman,novel,
-kedja,chain,
-pulver,powder,
-duk,tablecloth,
-maskin,machine,
-föremål,object / objects,
-snöre,string,
-bit,piece,
-motor,engine,
-hylla,shelf,
-sax,(pair of) scissors / scissors,
-kudde,pillow,
-papper,paper / a sheet of paper / a piece of paper,
-pool,pool,
-täcke,blanket,
-tak,roofs / roof / ceiling / ceilings,
-skåp,cabinet / cupboard,
-nyckel,key,
-telefon,telephone / phone,
-hjul,wheel / wheels,
-nöjesfält,amusement park,
-västkust,west coast,
-norr,north / the north,
-väster,west,
-bondgård,farm,
-fängelse,prison / jail,
-höger,right,
-torg,square / squares,
-huvudstad,capital,
-palats,palace,
-fabrik,factory,
-hamn,port / harbor,
-affär,store / shop,
-hörn,corner,
-bio,movie theater,
-egendom,property,
-allé,alley,
-torn,tower / towers,
-byggnad,building,
-kust,coast,
-skog,forest,
-dal,valley,
-region,region,
-bank,bank,
-bastu,sauna,
-bar,bar,
-sjö,lake,
-adress,address,
-avdelning,department,
-område,area,
-kontor,offices / office,
-längs,along,
-länder,countries,
-slott,castle,
-gata,street / road,
-trädgård,garden / yard,
-städer,towns / cities,
-hem,home / home (direction),
-väg,way / road,
-finland,Finland,
-land,country / land,
-plats,place / spot,
-badrum,bathroom / bathrooms,
-strand,beach,
-kök,kitchen / kitchens,
-stränder,beaches,
-sverige,Sweden,
-golv,floor / floors,
-tandkräm,toothpaste,
-paraply,umbrella,
-sak,thing,
-våning,floor,
-leksak,toy,
-skärm,screen,
-låda,box,
-plånbok,wallet,
-rakhyvel,razor,
-vägg,wall,
-lakan,sheets / sheet,
-batteri,battery,
-lampa,lamp,
-soffa,sofa / couch,
-flagga,flag,
-tvål,soap,
-klocka,watch / clock,
-radio,radio,
-spegel,mirror,
-stol,chair,
-möbel,(piece of) furniture,
-fönster,window / windows,
-flaska,bottle,
-absolut,absolutely / definitely / absolute,
-heller,either,
-nödvändigtvis,necessarily,
-varken,neither,
-troligtvis,probably,
-långsamt,slowly / slow,
-definitivt,definitely,
-möjligtvis,possibly,
-tydligt,clearly / clear,
-precis,just / exactly,
-nära,close / close to / near,
-ungefär,approximately / about,
-var som helst,anywhere,
-helt,completely / entirely / whole / absolutely / entire,
-nästan,almost,Den är nästan röd / It's almost red
-faktiskt,actually,Det är faktiskt min son du pratar om / It's actually my son you're talking about
-särskilt,especially,Det är viktigt särskilt för mamma
-äntligen,finally,Äntligen är det helg / Finally it's the weekend
-i allmänhet,generally,
-vanligtvis,usually / normally,
-tillräckligt,enough,Han har tillräckligt med böcker / He has enough books
-slut,over / end / ending / finished,
-snart,soon,Jag kommer snart. / I will come soon.
-för närvarande,currently,
-redan,already,Tolken är redan här / The interpreter is already herevarandra
-egentligen,actually / really,
-än,than / yet,
-åtminstone,at least,Åtminstone tror jag det / At least I think so
-hit,here (direction),
-borta,gone,Jag ska gå hem nu. / I will go home now.
-bort,away,
-ändå,anyway / still,
-verkligen,really,Jag tycker verkligen om min chef / I really like my boss
-både,both,
-till och med,even,Han talar till och med svenska / He even speaks Swedish
-bara,only / just,
-sällan,rarely / seldom,
-ganska,pretty / fairly,Malmö är en ganska stor stad i södra Sverige / Malmö is a fairly large city in southern Sweden
-vanligt,usual / common / ordinary,
-igen,again,Vi försöker igen / We try again
-fortfarande,still,Han ser fortfarande inte gammal ut / He still does not look old
-långt,long / far / tall,
-också,also / too,
-nu,now,Jag gör det nu. / I am doing it now.
-sent,late,Nu är det för sent / Now it is too late
-senare,later,Sekreteraren kommer senare / The secretary will come later
-säger,say / saying / is saying / are saying / says / does say,
-vilar,resting / rest / rests,
-börjar,starts / begins / start / begin,
-litar,trust,Jag litar på att du ger mig ett svar imorgon / I trust you will give me an answer tomorrow
-stannar,stay / stops / stop / remain / remains / staying,
-undrar,wonder,Jag undrar varför
-hjälper,helps / help / helping,
-räcker,is enough / are enough / suffice / suffices,
-tackar,thank,
-kramar,hugs / hug,
-verkar,seem / seems,
-fryser,(am/are/is) cold / am freezing / freeze / will freeze / freezing,
-följer,following / follow / follows,
-letar,searching / look / looks / search / searches,
-kysser,kiss / kissing / kisses,
-orkar,have enough energy,
-passerar,passing / passes / pass,
-tror,believe / believes / think,
-önskar,wish / wishes,
-känner,know / feel / knows,
-lär,learn / teaches / teach / teaching,
-slutar,stop / finish / stops / finishes / quit / quits,
-ligger,is / is situated / is located / am/are/is lying / lie/lies / lie down / lying down / are / there is,
-stämmer,is correct / are correct,
-håller,holding / keep / hold / holds,
-tittar,is looking at / look at / are looking at / am looking at / look / looks at / watch / watching,
-presenterar,presents / present / introduces / introduce,
-försöker,tries / try,
-hinner,make it in time / have enough time,
-bjuder,offer / offers,
-lever,live / lives / living,
-räddar,saves / rescues / saving / save,
-ger,gives / give / giving,
-öppnar,opens / opening / open,
-ringer,calls / ringing / call / is calling,
-studerar,studies / study / studying,
-ut,out,
-rädd,afraid / scared,
+använde,used,Vilken färg använde du?
+använder,uses,Jag använder min mobil som kamera.
+apa,monkey,Vi såg en apa på zoo.
+apelsin,orange,Skala en apelsin.
+apelsinen,the orange,Skala ägget och apelsinen.
+apotek,pharmacy,Det finns ett apotek och ett bibliotek här.
+april,April,Hon har arbetat här sedan april.
+arbeta,work,Var vill du arbeta?
+arbetade,worked,Hon arbetade på ett hotell.
+arbetar,works,Vi arbetar på samma avdelning.
+arbetare,worker / workers,En fabrik med hundra arbetare.
+arbetat,worked,Hon har arbetat här sedan april.
+arbete,work / job,Han berättade om sitt arbete.
+arg,mad / angry,Är du arg på mig?
+arkitekt,architect,Min morbror är arkitekt.
+arm,arm,Han bröt en arm i en olycka.
+armé,army,En armé av myror.
+artikel,article,Jag läste en artikel om AI. / I read an article about AI.
+artist,artist,En norsk artist och en finländsk skådespelare.
+arton,eighteen,Hon fyller arton i morgon.
+att,to / that,Vi bestämde oss för att sälja bilen.
+attityd,attitude,En positiv attityd smittar.
+augusti,August,Här är det vackrast i augusti.
+av,of / by,Bordet är gjort av trä.
+avdelning,department,Vi arbetar på samma avdelning.
+avresa,departure,Vi ses före avresa.
+avsluta,finish,Vi kan avsluta vårt möte nu.
+avstånd,distance,Håll avstånd i kön. / Keep your distance in the queue.
+avtal,deal / agreement,Vi har ett avtal med leverantören. / We have an agreement with the supplier.
+bada,swim / take a bath / bathe,Vi brukar bada i en sjö.
+badrum,bathroom / bathrooms,Vi har ett litet badrum.
+bagare,baker,Min morfar var bagare.
+bageri,bakery,Ett bageri nära vår busshållplats.
+baka,bake,Ska vi baka en kaka med kanel?
+bakad,baked,Kakan är bakad med smör.
+bakar,bakes / is baking / bake,Pappa bakar bröd.
+bakom,behind,Min halsduk hänger bakom dörren.
+band,band,Jag spelar trumma i ett band.
+bank,bank,Min bank har ett kontor i centrum.
+bankomat,ATM,Var hittar jag en bankomat?
+bar,bar,En bar vid hotellets pool.
+bara,only / just,Det angår bara oss.
+barn,child / children,Ett barn väntar på bussen.
+barnbarn,grandchildren / grandchild,Min farmor har åtta barnbarn.
+barnen,the children / the kids,Kan du hämta barnen efter skolan?
+barnet,the child,Barnet lär sig att gå.
+barr,pine needle,Granen tappar barr.
+bars,was carried / was worn,Hon bars in i salen. / She was carried into the hall.
+basket,basketball,Vår tränare spelade basket i USA.
+bastu,sauna,Vi badar bastu.
+batteri,battery,Min klocka behöver ett nytt batteri.
+be,beg / ask / pray,Kan jag be dig om en tjänst?
+befolkning,population,Stadens befolkning ökar.
+befordra,promote,De vill befordra henne till chef.
+begrepp,concept,En enkel formel för ett svårt begrepp.
+begå,commit,Att stjäla är att begå ett brott.
+behandlad,treated,Patienten är väl behandlad. / The patient is well treated.
+behandling,treatment,Hon fick behandling för cancer.
+behöll,kept,Jag behöll kvittot.
+behöva,have to / need / needing,Ingen ska behöva lida.
+behövde,needed,Hon hjälpte mig när jag behövde det.
+behöver,needs,Jag behöver en kniv och en gaffel.
+bekräfta,confirm,Kan du bekräfta din ankomst?
 bekväm,comfortable,Är din kostym bekväm?
-ovanlig,rare / unusual,
-värdefull,valuable / precious,
-tvåspråkig,bilingual,
-vanlig,frequent / normal / ordinary / usual / typical / common,
-omöjlig,impossible,
-traditionell,traditional,
-vegetarisk,vegetarian,
-effektiv,efficient / effective,
-rik,rich,
-särskild,special / particular,
-berömd,famous,
-fel,wrong / the wrong,
-allvarlig,serious,
-religiös,religious,
-snygg,good-looking,
-riktig,real,
-historisk,historical / historic,
-utmärkt,excellent,
-modern,modern,
-vacker,beautiful,
-ful,ugly,
-tom,empty / tom,
-full,full / drunk,
-personlig,personal,
-självständig,independent,
-dålig,bad,
-konstig,strange / weird,
-sist,last,
-privat,private,
-ledsen,sad / sorry,
-nödvändig,necessary,
-lik,alike,
-hel,whole / entire,
-perfekt,perfect / perfectly,
-officiell,official,
-nästa,next,
-samma,same / the same,
-fin,nice / beautiful / pretty,
-viktig,important,
-möjlig,possible,
-öppna,open,
-gamla,old / ancient,
-populär,popular,
-vänster,left,
-smutsig,dirty,
-gammalt,old,
-små,small / little,
-öppen,open,
-litet,small / little,
-lilla,small / little,
-trött,tired,
-egen,own,
-soldat,soldier,
-arkitekt,architect,
-präst,priest,
-yrke,profession,
-vakt,guard,
-professionell,professional,
-skådespelerska,actress,
-brandman,fireman / firefighter,
-domare,judge,
-tolk,interpreter,
-polis,police / police officer,
-karriär,career,
-artist,artist,
-arbetare,worker / workers,
-sekreterare,secretary / secretaries,
-arbete,work / job,
-modell,model,
-personal,staff,
-författare,authors / writer / author / writers,
-moster,aunt (maternal) / aunt,
-döttrar,daughters,
-morbror,uncle (maternal) / uncle,
-barnbarn,grandchildren / grandchild,
-söner,sons,
-tvilling,twin,
-morfar,grandfather,
-farmor,grandmother,
-farfar,(paternal) grandfather / grandfather,
-kusin,cousin,
-mormor,(maternal) grandmother / grandmother,
-bröllop,wedding / weddings,
-farbror,uncle (paternal) / uncle,
-faster,aunt (paternal) / aunt,
-syskon,sibling / siblings,
-förälder,parent,
-systrar,sisters,
-bröder,brothers,
-mamma,mom / mum / mother,
-pappa,dad / father,
-förrän,until,
-tills,until,
-fest,party,
-kvart,quarter,
-generation,generation,
-sekund,second,
-period,period,
-århundrade,century,
-stund,while,
-ögonblick,moment,
-årtionde,decade,
-född,born,
-sommar,summer,
-höst,fall / autumn,
-midsommar,Midsummer,
-vinter,winter,
-årstid,season,
-minut,minute,
-december,December,
-augusti,August,
-vardag,working day / work day / workday,
-oktober,October,
-juli,July,
-november,November,
-september,September,
-januari,January,
-februari,February,
-april,April,
-maj,May,
-juni,June,
-mars,March,
-vecka,week,
-helg,weekend,
-år,year / years,
-ålder,age,
-månad,month,
-datum,date,
-torsdag,Thursday,
-tisdag,Tuesday,
-fredag,Friday,
-kalender,calendar,
-lördag,Saturday,
-söndag,Sunday,
-onsdag,Wednesday,
-morgon,morning,
-tid,time / appointment,
-eftermiddag,afternoon,
-timme,hour,
-kväll,evening,
-måndag,Monday,
-dag,day,
-innan,before,Jag har sett det här förut. / I have seen this before.
-att,to / that,
-eftersom,since / because,
-som,as / like / who / that / which,
-helst,rather / would rather / would prefer / prefer,
-framåt,forward / ahead,
-mot,against / toward / towards,
-bakom,behind,
-före,before,Jag har sett det här förut. / I have seen this before.
-åt,ate / for / at / to,
-hos,at / with / at ... place,
-efter,after / for,
-under,under / during / underneath,
-framför,in front of,
-bredvid,next to / beside,
-över,over / across / of,
-utanför,outside,
-utan,without / but,
-genom,through / across,
-enligt,according to,
-till,to / for / into / more,
-mellan,between,
-vid,by / at / on / wide,
-av,of / by / in / from / off,
-om,for / about / if / of / in / on,
-vilket,which / what / what a ... !,
-tycker,think / thinks / do think,
-vet,know / knows,
-vilken,which / what / What a ... !,
-svarar,answer / answers / answering,
-frågar,asks / ask,
-vilka,which / what / who,
-gör,doing / are doing / do / does / makes / making / make / is doing,
-inga,no / any,Nej inte nu. / No not now.
-inget,no / nothing / anything,Nej inte nu. / No not now.
-ingen,no / nobody / anybody,Nej inte nu. / No not now.
-när,when,
-svar,answer / answers,
-fråga,ask / question (n.sing) / asking / issue,
-hur,how,
-vem,who / whom,
-vems,whose,
-vart,where / where to,
-många,many,
-varför,why,
-vad,what / that / how,
-lila,purple / violet,
-gyllene,golden,
-färgglad,colorful,
-grön,green,
-brun,brown,
-grå,gray / grey,
-gula,yellow,
-orange,orange,
-färg,color / paint,
-gul,yellow,
-blå,blue,
-röd,red,
-vit,white,
-vitt,white,
-vita,white,
-svart,black,
-svarta,black,
-rosa,pink,
-flyger,fly / flies / (am are is) flying,
-står,is / stand / is standing / stands / are standing / am standing / standing / are,
-stöttar,supports / support / is supporting,
-pratar,speaks / am talking / are talking / speak / does ... speak / talking / talks / are speaking / is speaking / talk / am speaking / is talking / do ... speak / speaking,
-sitter,sitting / are sitting / is sitting / am sitting / sit / is / sits / are sitting there,
-finns,there is / are / exist / exists,
-tar,takes / take / is taking / am taking / are taking,
-leker,play / plays / am playing / is playing / are playing / playing,
-använder,use / uses / am using / are using / is using,
-tvättar,do...wash / is washing / wash / are washing / washes / am washing / washing,
-visar,shows / is showing / am showing / show / are showing,
-lyssnar,is listening / listen / are listening / listens / am listening,
-gråter,crying / is crying / cry / am crying / are crying / cries,
-skrattar,laugh / are laughing / laughs / am laughing / is laughing,
-vill,want / want to / do ... want / wants / wants to / does ... want,
-hittar,find / finds,
-köper,am buying / buy / is buying / buys / are buying / buying,
-ha,wants / have,
-ritar,draws / draw / is drawing / am drawing / are drawing,
-betalar,pay / am paying / are paying / is paying / pays,
-hör,hear / do ... hear / hears / are hearing / am hearing / is hearing / does ... hear,
-säljer,is selling / sells / am selling / do ... sell / are selling / sell / selling,
-lagar,repairs / cooks / are repairing / is cooking / cook / am cooking / are cooking / fix / is repairing / laws,
-åker,go / are going / is going / am going / go (by means of transportation) / goes / leave,
-sover,sleep / do ... sleep / sleeping / are sleeping / is sleeping / am sleeping / sleeps / does ... sleep,
-regnar,rains / is raining / rain,
-springer,run / runs / running / am running / are running / is running,
-väljer,chooses / is choosing / are choosing / am choosing / choose,
-hoppar,jump / jumps / am jumping / are jumping / is jumping,
-skriver,write / are writing / is writing / is typing / writes / am writing / do write,
-sjunger,singing / sing / sings / am singing / are singing / is singing,
-går,go / is going / walk / am going / am walking / are going / are walking / go (by foot) / goes / is walking / leave / leaves / walks,
-handske,glove,
-halsduk,scarf,
-rock,coat,
-knapp,button,
-skärp,belt / belts,
-ficka,pocket,
-slips,tie,
-hatt,hat,
-kläder,clothes,
-skjorta,shirt,
-kostym,suit,
-strumpa,sock,
-byxor,trousers / pants,
-sig,her / herself / himself,
-klänning,dress,
-tröja,sweater / sweatshirt,Jag ska äta nu. / I will eat now.
-jacka,jacket,
-sko,shoe,
-kjol,skirt,
-den,it / the / that / the one,
-oss,us,
-dig,you / yourself,
-henne,her,
-mig,me / myself,
-honom,him,
-dem,them / it,
-sitt,his (own) / its (own) / her (own) / their (own),
-sina,his (own) / one's (own) / her (own) / their (own),
-ert,your / yours,
-vårt,our / ours,
-era,your / yours,
-deras,their / theirs,
-våra,our / ours,
-sin,her / his / its /their (own),
-mina,my / mine,
-hans,his / Hans' / Hans's,
-dina,your / yours,
-vår,spring / our / ours,
-hennes,her / hers,
-er,your / yours / you,
-barnen,the children / the kids,
-kockarna,the cooks,
-breven,the letters,
-djuren,the animals,
-böckerna,the books,
-hästarna,the horses,
-sköldpaddorna,the turtles / the tortoises,
-fåglarna,the birds,
-ankorna,the ducks,
-tallrikarna,the plates,
-smörgåsarna,the sandwiches,
-elefanterna,the elephants,
-äpplena,the apples,
-katterna,the cats,
-hundarna,the dogs,
-kockar,cooks,
-kvinnorna,the women / the ladies,
-tidningarna,the newspapers,
-männen,the men,
-ankor,ducks,
-sköldpaddor,turtles / tortoises,
-fåglar,birds,
-smörgåsar,sandwiches,
-tallrikar,plates,
-elefanter,elephants,
-katter,cats,
-böcker,books,
-flera,several,
-hundar,dogs,
-äpplen,apples,
-tidningar,newspapers / magazines / papers,
-hästar,horses,
-glassen,the ice cream,
-tidningen,the newspaper,
-måltiden,the meal,
-brödet,the bread,
-boken,the book,
-oljan,the oil,
-fläskköttet,the pork,
-citronen,the lemon,
-tomaten,the tomato,
-fisken,the fish,
-jordgubben,the strawberry,
-lunchen,the lunch,
-riset,the rice,
-pastan,the pasta,
-frukosten,the breakfast,
-nötköttet,the beef,
-maten,the food,
-sockret,the sugar,
-osten,the cheese,
-kycklingen,the chicken,
-soppan,the soup,
-saltet,the salt,
-ägget,the egg,
-apelsinen,the orange,
-teet,the tea,
-kaffet,the coffee,
-smörgåsen,the sandwich,
-vattnet,the water,
-vinet,the wine,
-frukten,the fruit,
-köttet,the meat,
-ölet,the beer,
-krabban,the crab,
-spindeln,the spider,
-varg,wolf,
-myra,ant,
-mus,mouse,
-sköldpadda,turtle / tortoise,
-spindel,spider,
-sköldpaddan,the turtle / the tortoise,
-krabba,crab,
-ankan,the duck,
-älgen,the moose,
-älg,moose,
-djuret,the animal,
-anka,duck,
-hunden,the dog,
-katten,the cat,
-häst,horse,
-fågeln,the bird,
-fågel,bird,
-hästen,the horse,
-gaffel,fork,
-kock,cook,
-tallrik,plate,
-kopp,cup / cup of,
-kniv,knife,
-juice,juice,
-måltid,meal,
-vegetarian,vegetarian,
-glass,ice cream,
-äpplet,the apple,
-fläskkött,pork,
-citron,lemon,
-olja,oil,
-jordgubbe,strawberry,
-tomat,tomato,
-salt,salt / salty,
-peppar,pepper,
-frukost,breakfast,
-soppa,soup / broth,
-nötkött,beef,
-frukt,fruit,
-pasta,pasta,
-lunch,lunch,
-socker,sugar,
-kyckling,chicken,
-ägg,eggs / egg,
-apelsin,orange,
-middag,dinner / supper,
-dryck,drink / beverage,
-inte,do not / don't / does not / not / n't,Jag kan inte i dag. / I cannot today.
-god,good / tasty,
-natt,night,
+bekväma,comfortable (plural),Skorna är bekväma.
+belopp,amount,Vilket belopp gäller det?
+ben,leg / bone,Spindeln har åtta ben.
+ber,asks / prays,Han ber om hjälp.
+berg,mountains / mountain,Vi vandrar bland höga berg.
+bero på,depend on,Vad kan det bero på?
+beror på,depends on,Det beror på vädret.
+berätta,tell,Kan du berätta mer om resan?
+berättade,told,Han berättade om sitt arbete.
+berättar,tells,Han berättar en rolig historia.
+berättat,told,Vad har du berättat för henne?
+berättelse,story,Kan du berätta en kort berättelse? / Can you tell a short story?
+berömd,famous,En berömd skådespelerska.
+beskrivning,description,En kort beskrivning av bokens innehåll.
+beslut,decision,Jag måste acceptera ditt beslut.
+beställt,ordered,Jag har beställt fisk till middag.
+bestämde,decided,Hon bestämde sig för att arbeta mer / She decided to work more.
+bestämma,decide,Du får bestämma själv.
+bestämt,decided / definite,Jag har bestämt mig för att börja nu. / I’ve decided to start now.
+besök,visit,Vi får besök i morgon.
+besöka,visit,Vi ska besöka våra vänner i helgen.
+besöker,visits / visit / visiting,Vi besöker våra vänner.
+betala,pay,Kan jag betala med kort?
+betalade,paid,Hon köpte en bok och betalade kontant.
+betalar,pays,Jag betalar med kort.
+betalat,paid,Jag har betalat min skuld.
+betalkort,payment card,Tar ni betalkort?
+beteende,behavior,Hans beteende har ändrats.
+betyda,mean,Vad kan det här ordet betyda?
+betyder,mean / means,Vad betyder sista ordet i denna mening?
+betyg,grade / rating,Du kan påverka ditt betyg.
+bevis,evidence,Polisen letar efter bevis.
+bi,bee,Ett bi landar på en blomma.
+bibliotek,library,Det finns ett apotek och ett bibliotek här.
+biet,the bee,Kolla på biet!
+bil,car,Han visade mig sin nya bil.
+bild,image / picture,Välj rätt kategori för varje bild.
+biljett,ticket,"En biljett till Malmö, tack."
+billig,cheap,En billig lunch på ett kafé.
+billigare,cheaper,Den här är nyare och billigare.
+bio,movie theater,Vilken film såg ni på bio?
+bit,piece,Hon klipper en bit tyg.
+bjuda,invite / treat,Vi vill bjuda dig på middag.
+bjuder,offer / offers,Jag bjuder på lunch.
+bjöd,invited / treated … to,Han bjöd på glass.
+björn,bear / Björn,En björn kan springa snabbt.
+björnen,the bear,Björnen sover hela vintern.
+blad,leaf / sheet,Ett gult blad föll till marken.
+blanda,mix,Blanda lite pulver med vatten.
+blandar,mix / mixes / mixing,Han blandar mjöl och ägg.
+blev,was / became / were,Resan blev ett riktigt äventyr.
+bli,become / get / be,Jag vill bli av med min gamla bil.
+bli av med,get rid of,Jag vill bli av med min gamla bil.
+blick,look / glance / gaze,Vi växlade en snabb blick.
+blir,becomes,Jag blir irriterad när bussen är sen.
+blivande,future / soon-to-be,Hon är blivande mamma. / She is an expectant mother.
+blivit,become / turned,Det har blivit en tradition.
+blixt,bolt of lightning / lightning bolt,En blixt lyste upp himlen.
+blod,blood,Jag ger blod två gånger om året.
+blomma,flower,En gul blomma växer vid vägen.
+blunda,close the eyes,Vill du blunda en stund?
+blyg,shy,Jag var blyg som barn.
+blå,blue,Vi lade en blå duk på bordet.
+blöt,wet,Min jacka blev blöt.
+bo,live / reside,Var vill du bo?
+bodde,lived / stayed,På sjuttiotalet bodde vi i Danmark.
+bok,book,Han lägger en bok på bordet.
+boka,book,Jag vill boka en biljett.
+bokar,book / books,Jag bokar ett enkelrum.
+boken,the book,Boken var intressantare än filmen.
+bokstav,letter,Skriv en bokstav i varje ruta.
+boll,ball,Jag har en röd boll.
+bonde,farmer,Min far är bonde.
+bondgård,farm,På vår bondgård bor en gris och en ko.
+bor,lives,Hon bor för närvarande i Berlin.
+bord,table / tables,I mitten av rummet står ett bord.
+borde,should / ought to,Den borde passa dig.
+borgmästare,mayor,Vår borgmästare fick ett anonymt hot.
+bort,away,Vi åker bort några dagar.
+borta,gone,Nyckeln är borta.
+bott,lived,Hur länge har ni bott här?
+bra,good / well,Det går bra för oss.
+brandman,fireman / firefighter,Han vill bli brandman.
+Brasilien,Brazil,Brasilien ligger i Sydamerika.
+bredd,width,Mät bordets längd och bredd.
+bredvid,next to / beside,Ett lamm sover bredvid sin mamma.
+brev,letter / letters,Varje förälder får ett brev.
+breven,the letters,Jag skickar breven i dag.
+brist,lack / shortage,Det är brist på lärare.
+bro,bridge,Har det alltid funnits en bro här?
+bror,brother,Hon kramar sin bror.
+brott,crime / crimes,Att stjäla är att begå ett brott.
+brukade,used to / usually,Hon brukade läsa för mig.
+brukar,usually do,Vi brukar bada i en sjö.
+brun,brown,En lila kjol och en brun tröja.
+bryr sig om,cares about,Hon bryr sig om sina vänner.
+bråttom,in a hurry,Jag har bråttom till tåget.
+bröd,bread,Bröd kan innehålla spår av nötter.
+bröder,brothers,Jag har två systrar men inga bröder.
+brödet,the bread,Kan du skära brödet?
+bröllop,wedding / weddings,Vi ska på bröllop i maj.
+bröst,chest,Barnet sov på mitt bröst.
+budget,budget,Vi får inte överskrida vår budget.
+buss,bus,Vi tog en tidig buss.
+busshållplats,bus stop,Ett bageri nära vår busshållplats.
+by,village,Jag växte upp i en liten by.
+bygga,build / building,Du behöver tillstånd för att bygga här.
+byggdes,was built,Huset byggdes på 1920-talet. / The house was built in the 1920s.
+bygger,builds / build / building,Vi bygger en modell av huset.
+byggnad,building,En hög byggnad med två torn.
+byggs,is being built,En ny skola byggs här. / A new school is being built here.
+byta,change / switch,Vill du byta plats med mig?
+byxor,trousers / pants,Jag köpte ett par nya byxor.
+bär,berries / berry,Färska bär med vispad grädde.
+bära,carry,Hjälp mig att bära hem maten.
+bäst,best / the best,Vilken årstid gillar du bäst?
+bättre,better,Min syn blir bättre med glasögon.
+båda,both,Båda vill ha en sådan bil.
+både,both,Jag talar både svenska och engelska.
+båt,boat,Skulle du vilja äga en båt?
+böcker,books,Har ni läst dessa böcker?
+böckerna,the books,Böckerna står på en hylla.
+bön,prayer,Hon läste en bön. / She said a prayer.
+börja,start / begin,Börja med att blanda mjöl och socker.
+började,started / began,När började du studera?
+början,the beginning,En bra början på dagen.
+börjar,starts / begins / start,Festen börjar klockan sexton.
+cancer,cancer,Hon fick behandling för cancer.
+centimeter,centimeter,Bordet är åttio centimeter brett. / The table is eighty centimeters wide.
+champagne,champagne,Vi dricker champagne i kväll. / We are drinking champagne tonight.
+chans,chance,Han har gett mig en chans.
+chef,boss / manager,De vill befordra min chef.
+cirkel,circle,Bordet har formen av en cirkel.
+citron,lemon,En skiva citron till fisken.
+citronen,the lemon,Citronen är sur.
+cykel,bicycle / bike,Min cykel blev stulen i går.
+dag,day,Det är en fin dag i dag.
+dal,valley,En djup dal.
+dam,lady,En äldre dam väntade utanför.
+damm,dust,Det ligger damm på hyllan.
+Danmark,Denmark,På sjuttiotalet bodde vi i Danmark.
+dans,dance,Vår skola vann en tävling i dans.
+dansa,dance,Vill du dansa med mig?
+dansar,dancing / are dancing / dances,Min flickvän dansar bra.
+dansk,Danish / dane,Jag såg en dansk film på en tysk kanal.
+dator,computer,Min dator har en stor skärm.
+datum,date,Vilket datum är det?
+de,they / the,De gifter sig på fredag.
+december,December,Nästa turnering är i december.
+definiera,define,Jag vill kunna definiera ordet.
+definition,definition,Kan du ge en enkel definition? / Can you give a simple definition?
+definitivt,definitely,Det är definitivt för sent.
+del,part,Min åsikt är en del av svaret.
+delar,share / are sharing,Hon delar med sig av sin lunch.
+delar med sig,shares / share,Hon delar med sig av sin lunch.
+deltid,part-time,En utbildning på deltid passar mig.
+dem,them / it,Hunden följer efter dem.
+demokrati,democracy,I en demokrati får vi rösta.
+den,it / the / that,Den här färgen är på mode.
+den där,that,Har du sett den där filmen?
+den här,this,Vem tillhör den här väskan?
+denna,this,Vad betyder sista ordet i denna mening?
+deras,their / theirs,Vi måste respektera deras val.
+design,design,En ny version med enklare design.
+dessa,these,Har ni läst dessa böcker?
+dessutom,moreover / furthermore,Vi fick dessutom gratis frukost.
+desto,the,Ju mer vi läser desto mer lär vi oss.
+det,it / that,Det är en självklar rättighet.
+det finns,there's / there is / there are,Det finns ingen anledning till oro.
+detalj,detail,En liten men viktig detalj.
+detta,this,Utan internet fungerar inte detta program.
+dig,you / yourself,Det är svårt att hålla med dig.
+din,your / yours,Här behövs din underskrift.
+dina,your / yours,Visa hänsyn till dina grannar.
+diskutera,discuss,Jag vill diskutera ett annat alternativ.
+dit,there (direction) / there,Det är lätt att älska sitt jobb och hata resan dit.
+ditt,your / yours,Har du ändrat ditt lösenord?
+djup,deep / depth,En djup dal.
+djur,animal / animals,En älg är ett stort djur.
+djuren,the animals,Djuren får mat varje dag.
+djuret,the animal,Vad heter djuret?
+dog,died,Min farmor dog i november.
+dokument,document / documents,Spara varje dokument för sig.
+domare,judge,En domare måste vara rättvis.
+dotter,daughter,Jag fick en teckning av min dotter.
+dra,draw / pull / leave,Dra inte i sladden. / Don’t pull the cable.
+drack,drank,Jag drack vatten.
+dricka,drink,Vill du dricka något?
+dricker,drinks,Elefanten dricker vatten.
+drottning,queen,Landet har en kung och en drottning.
+druckit,drunk / been drinking,Har du druckit ditt te?
+dryck,drink / beverage,Vilken dryck vill du ha?
+dryg,slightly more than,Resan tog en dryg timme.
+dröm,dream,Min dröm blev verklighet.
+du,you,Har du en särskild anledning?
+duk,tablecloth,Vi lade en blå duk på bordet.
+dum,stupid,Det var en dum idé.
+duschar,shower / showers,Jag vaknar och duschar.
+dyka upp,show up,Hon kan dyka upp när som helst.
+dyker upp,appear / appears,Vad gör vi om han inte dyker upp?
+dyr,expensive,Min favoritstol är en dyr möbel.
+dyrare,more expensive,Det är dyrare men också bättre.
+dyrt,expensive,Det var faktiskt inte särskilt dyrt.
+där,there / where,Min väska står där.
+där borta,over there,Det står en varg där borta / There's a wolf over there.
+däremot,however / on the other hand,Fisken var däremot utmärkt.
+då,then,Jag bodde där då. / I lived there then.
+dålig,bad,Jag fick en dålig start.
+dåligt,badly / bad,Jag hör dig dåligt.
+dö,die,En växt kan dö utan vatten.
+död,dead / death,En död gren föll ner.
+döda,kill,Frost kan döda en känslig växt.
+döende,dying,En döende stjärna lyser starkt.
+dök upp,appeared / showed up,Hon dök upp efter lunch.
+dött,died / dead,Alla mina blommor har dött.
+döttrar,daughters,Vi har två döttrar och tre söner.
+effekt,effect,Vilken effekt får det?
+effektiv,efficient / effective,En enkel men effektiv lösning.
+effektivitet,efficacy,Vi mäter motorns effektivitet.
+efter,after / for,Jag är törstig efter träningen.
+eftermiddag,afternoon,Det blir åska i eftermiddag.
+efternamn,surname,Vad har du för efternamn?
+eftersom,since / because,Jag stannar eftersom jag är sjuk.
+egen,own,Varje parti har en egen kandidat.
+egendom,property,Det är privat egendom.
+egentligen,actually / really,Vad vill du egentligen?
+ej,not,Ej i trafik.
+ekonomi,economy,Sveriges ekonomi är stabil. / Sweden's economy is stable.
+el,electricity,El är dyrt just nu. / Electricity is expensive right now.
+eld,fire,Vi gör upp eld på stranden.
+elefant,elephant,En elefant har en lång snabel.
+elefanten,the elephant,Elefanten dricker vatten.
+elefanter,elephants,Elefanter har stora öron.
+elefanterna,the elephants,Elefanterna äter äpplena.
+elev,pupil / a pupil / a student,En elev i min klass skrev en uppsats om kunskap.
+eller,or,Visst är det fint här eller hur?
+eller hur,right? / isn't it?,"Visst är det fint här, eller hur?"
+eluttag,power outlet,Det finns ett eluttag bakom soffan. / There is a power outlet behind the sofa.
+elva,eleven,Tretton plus elva är tjugofyra.
+en,a / an / one,Jag har en cykel.
+enda,only / only one,Inte ett enda moln på himlen.
+energi,energy,Jag har inte mycket energi i dag. / I don’t have much energy today.
+engelsk,English,Jag läser en engelsk bok.
+engelska,English,Hon undervisar i engelska.
+enkel,simple / single,Det är en enkel fråga.
+enkelbiljett,single ticket,Jag vill köpa en enkelbiljett till Uppsala.
+enkelt,simple / easily,Han lever ett enkelt liv.
+enligt,according to,Enligt min lärare är det rätt.
+ensam,alone / lonely,Hon bor ensam i en lägenhet.
+er,your / yours / you,Tack för er uppmärksamhet.
+era,your / yours,Vi respekterar era beslut.
+erbjudande,offer,De gav oss ett bra erbjudande. / They gave us a good offer.
+erfarenhet,experience,Har du erfarenhet av vård?
+ert,your / yours,Har ni presenterat ert förslag?
+ett,a / an / one,Vi har ett hus.
+ett ögonblick,one moment,"Vänta ett ögonblick, tack."
+Europa,Europe,Två stora städer i Europa.
+europeisk,European,En europeisk huvudstad.
+exempel,example / examples,Kan du ge ett exempel från din studie?
+fabrik,factory,En fabrik med hundra arbetare.
+faktiskt,actually,Det var faktiskt inte särskilt dyrt.
+fall,case / fall,I så fall ringer jag senare.
+familj,family,Hon stöttar sin familj.
+fanns,was / were,Det verkade som om ingen fanns där.
+far,father,Min far är bonde.
+fara,danger,Det är ingen fara.
+farbror,paternal uncle,Min farbror och min faster är syskon.
+farfar,paternal grandfather,Min farfar är same.
+farlig,dangerous,Vägen är farlig när det är is på den.
+farmor,grandmother,Min farmor har åtta barnbarn.
+faster,paternal aunt,Min farbror och min faster är syskon.
+fatta,understand / make a decision,Du måste fatta ett beslut.
+fattas,is missing,En sida fattas i boken.
+fattig,poor,En fattig familj.
+februari,February,I februari är det som kallast.
+fel,wrong / mistake,Du har fått fel nummer.
+fem,five,Jag slutade klockan fem.
+femte,fifth,Det är femte gången i år.
+femtio,fifty,Boken kostar femtio kronor.
+femton,fifteen,Slå upp sida femton.
+fest,party,Vi ska ha fest i helgen.
+fick,got / was allowed to / received,Hon fick en riktig överraskning.
+ficka,pocket,Lägg den i min ficka.
+fiende,enemy,Han blev min värsta fiende.
+fika,coffee break / have coffee,Ska vi ta en fika? / Shall we take a coffee break?
+fika med,have coffee with,Jag brukar fika med en kollega.
+film,movie,Vilken film såg ni på bio?
+filosofi,philosophy,Han studerar filosofi på universitetet. / He studies philosophy at the university.
+fin,nice / beautiful / pretty,Resan blev en fin upplevelse.
+finare,nicer,Vi fick ett finare rum.
+finger,finger,Han höll ett finger mot mitt öra.
+Finland,Finland,Finland hör till Norden.
+finländsk,Finnish,En norsk artist och en finländsk skådespelare.
+finnas,exist / be available,Det måste finnas ett annat sätt.
+finns,exists / is available,Finns det plats för en till?
+finsk,Finnish,En finsk sång om vintern.
+fiol,violin,Han kan spela både flöjt och fiol.
+fira,celebrate,Vi ska fira Sveriges nationaldag i juni.
+fisk,fish,Jag har beställt fisk till middag.
+fisken,the fish,En skiva citron till fisken.
+fjorton,fourteen,Min dotter är fjorton år.
+fjärde,fourth,Hon bor på fjärde våningen.
+fjäril,butterfly,En fjäril med en skadad vinge.
+flagga,flag,En svensk flagga i trädgården.
+flaska,bottle,En öppnad flaska ska stå kallt.
+fler,more,Vi behöver fler stolar.
+flera,several,Flera tusen lärare gick ut i strejk.
+flest,the largest number of / the most,Vem fick flest röster?
+flicka,girl,En flicka läser ett brev.
+flickan,the girl,Den lilla flickan leker med sin hund.
+flickor,girls,Två flickor och tre pojkar spelar boll.
+flickvän,girlfriend,Min flickvän dansar bra.
+flod,river,En flod rinner genom dalen.
+flodhäst,hippopotamus,En flodhäst badar i floden.
+flodhästen,the hippo,Flodhästen är hungrig.
+flotta,navy / fleet,Sverige har en liten flotta jämfört med stora länder. / Sweden has a small navy compared to big countries.
+fluga,fly,Det sitter en fluga i taket.
+flyga,fly,En pingvin kan inte flyga.
+flygande,flying,Jag såg en flygande mås över hamnen. / I saw a flying seagull over the harbor.
+flyger,flies,Tusentals fåglar flyger söderut.
+flygplan,airplane,Ett flygplan passerar över huset.
+flygplats,airport,Vi landar på en liten flygplats.
+flytta,move,Vi måste flytta innan jul.
+flyttas,be moved,Mötet flyttas till fredag. / The meeting is moved to Friday.
+fläskkött,pork,Vi äter inte fläskkött eller nötkött.
+fläskköttet,the pork,Fläskköttet ligger i kylen.
+flög,flew,Jag flög till Spanien.
+flöjt,flute,Han kan spela både flöjt och fiol.
+folk,people,Det är mycket folk på vårt torg.
+fordon,vehicle,Inga fordon får köra här.
+form,shape,Simning är en form av motion.
+formel,formula,En enkel formel för ett svårt begrepp.
+forska,research,Hon vill forska vid en akademi i Rom.
+forskare,researchers,En ung forskare kan upptäcka något nytt.
+forskning,research,Ny forskning visar samma sak. / New research shows the same thing.
+fort,fast / quickly,Mitt hjärta slår fort.
+fortfarande,still,Han ser fortfarande inte gammal ut / He still does not look old.
+fortsätt,keep / continue,Fortsätt rakt fram.
+fortsätta,continue,Hon sjöng och jag hoppades att hon skulle fortsätta.
+fortsätter,continues,Vi fortsätter på tisdag.
+fot,foot,Jag kände en skarp smärta i min fot.
+fotboll,soccer,En kille och en tjej spelar fotboll.
+fotografi,photography / photograph,Brevet innehöll ett fotografi.
+fram,forward,När väntas tåget komma fram?
+framför,in front of,Håll avstånd till bilen framför.
+framgång,success,Jag önskar er framgång.
+framme,there / at the goal,Är vi framme snart?
+framsteg,progress,Vi har gjort stora framsteg den här veckan. / We’ve made great progress this week.
+framtid,future,Hon har en ljus framtid.
+framåt,forward / ahead,Ta två steg framåt.
+Frankrike,France,Frankrike ligger väster om Italien.
+fransk,French,Jag studerar fransk litteratur.
+fras,phrase,Jag lärde mig en ny fras.
+fred,peace,Vi längtar efter fred och frihet.
+fredag,Friday,Jag fyller tjugofem på fredag.
+fri,free,Äntligen är jag fri.
+frid,peace,Här får vi lugn och frid.
+fridfull,peaceful,En fridfull morgon i parken.
+frihet,freedom,Vi längtar efter fred och frihet.
+frimärke,stamp,Jag behöver ett frimärke till mitt vykort.
+frost,frost,Det blev frost i natt.
+fru,wife,Han kysser sin fru.
+frukost,breakfast,Har ni ätit frukost?
+frukosten,the breakfast,När börjar frukosten?
+frukt,fruit,Jag äter frukt varje dag.
+frukten,the fruit,Lägg frukten i skålen.
+fryser,is cold / freezes,Jag fryser om händerna.
+fråga,question / ask,Det är en personlig fråga.
+frågade,asked,Hon frågade och jag svarade.
+frågar,asks / ask,Han svarar när jag frågar.
+frågat,asked,Hade du stannat om jag hade frågat?
+från,from,Jag behöver ett intyg från skolan.
+ful,ugly,En ful hatt.
+full,full / drunk,Min resväska är full.
+fungera,work,Det verkar fungera nu.
+fungerande,working,Vi behöver en fungerande plan. / We need a workable plan.
+fungerar,works / functions,Hon förklarar hur det fungerar.
+funnits,been / existed,Har det alltid funnits en bro här?
+fylla,fill / turn,Glöm inte att fylla i ditt namn.
+fyller,fill / fills / am filling,Hon fyller arton i morgon.
+fyra,four,Han talar fyra språk.
+fyrtio,forty,Fyrtio minus tjugo är tjugo.
+fysik,physics,Fysik var mitt favoritämne. / Physics was my favorite subject.
+fängelse,prison / jail,Han satt i fängelse i två år.
+färdig,ready / finished,Är du färdig med din läxa?
+färg,color / paint,Vilken färg använde du?
+färgglad,colorful,En färgglad halsduk.
+få,get / be allowed to,Det är en ära att få vara här.
+fågel,bird,En liten fågel flyger förbi.
+fågeln,the bird,Fågeln sjunger i ett träd.
+fåglar,birds,Här kan man påträffa flera arter av fåglar.
+fåglarna,the birds,Jag kan höra fåglarna.
+fånga,seize / catch,Katten försöker fånga en mus.
+får,gets / may / sheep,Får jag låna din penna?
+fåret,the sheep,Fåret har tjock ull.
+fått,received / got / gotten,Vi har fått en inbjudan.
+född,born,Var är du född?
+födelsedag,birthday,Han fyller år på sin födelsedag i maj. / His birthday is in May.
+följ,follow,Följ den här vägen.
+följa,follow,Även min bror vill följa med.
+följde,followed,Hunden följde efter mig.
+följer,following / follow / follows,Hunden följer efter dem.
+följt,followed,Han har följt oss hela vägen.
+föll,fell,En död gren föll ner.
+fönster,window / windows,Har du stängt ditt fönster?
+för,for / too,Laget förbereder sig för matchen.
+för närvarande,currently,Hon bor för närvarande i Berlin.
+förbereder sig,prepares / is preparing,Laget förbereder sig för matchen.
+förbi,past,En liten fågel flyger förbi.
+förbättra,improve / improving,Han vill förbättra sin svenska.
+fördel,advantage,Priset är en nackdel men storleken är en fördel.
+före,before,Bandet måste repetera före konserten.
+förebygga,prevent,Cykelhjälmar kan förebygga skador.
+föregående,previous,Läs föregående kapitel.
+föreläsning,lecture,En professor från vår högskola höll en föreläsning.
+föremål,object / objects,Tunga föremål ska stå längst ner.
+förenkla,simplify,Vi vill förenkla processen.
+företag,company / companies,Hon startade eget företag. / She started her own company.
+författare,authors / writer / author,En rysk författare från Ryssland.
+förhållande,relationship / relation,De har ett långt förhållande bakom sig.
+förhörd,questioned / interrogated,Han blev förhörd av polisen. / He was questioned by the police.
+förklara,explain,Försök att analysera och förklara resultatet.
+förklarade,explained,Han förklarade varför han var sen.
+förklarar,explains / explaining,Hon förklarar hur det fungerar.
+förklaring,explanation,En officiell förklaring.
+förkyld,cold,Jag är förkyld och har ont i halsen.
+förlora,lose,Vi har inget att förlora.
+förlorade,lost / lose,Han stöttade oss när vi förlorade.
+förlorar,loses / lose,Laget förlorar sällan.
+förlorat,lost,Vi har förlorat vår karta.
+förlust,loss,Laget led en tung förlust.
+förlåt,sorry,Förlåt att jag inte såg er / Sorry I did not see you.
+förlåta,forgive,Kan du förlåta mig?
+förmögenhet,fortune,Han byggde upp en stor förmögenhet. / He built a large fortune.
+förnamn,first name,Skriv ditt förnamn här.
+förra,previous / last,Vi sågs förra året.
+förrförra,the … before last,Det hände förrförra veckan.
+förrän,until,Vi går inte förrän du är klar.
+försenad,delayed,Bussen är försenad.
+försening,delay,Vi ber om ursäkt för en liten försening.
+förskola,preschool,Min dotter går på förskola.
+förslag,suggestion / suggestions,Vi läste igenom alla förslag.
+förslagen,the proposals,Vad anser ni om förslagen?
+första,first,Vad hette din första lärare?
+förstod,understood,Ingen förstod något / No one understood anything.
+förstå,understand,Jag försöker förstå vad hon menar.
+förstår,understand / understands,Jag förstår vad du menar.
+försvinna,disappear,Dimman väntas försvinna snart.
+försäkring,insurance / insurance policy,Jag har en bra försäkring. / I have good insurance.
+försök,attempt,Ge mig ett försök till.
+försöka,try,Jag ska försöka svara senare.
+försöker,tries / try,Jag försöker förstå vad hon menar.
+försökt,tried,Jag har försökt ringa dig.
+försökte,tried,Vi försökte men förstod inte.
+förut,before / previously,Har du varit här förut?
+förutsätta,assume,Du kan inte förutsätta att alla vet det.
+förälder,parent,Varje förälder får ett brev.
+förändring,change,Vi behöver en förändring.
+gaffel,fork,Jag behöver en kniv och en gaffel.
+galen,crazy,Är du helt galen?
+gamla,old / ancient,Gamla tidningar kan återvinnas.
+gammal,old,En hals av silver på en gammal vas.
+gammalt,old,Ett gammalt hus vid en å.
+ganska,pretty / fairly,Malmö är en ganska stor stad i södra Sverige / Malmö is a fairly large city in southern Sweden.
+garderob,closet / wardrobe,Jag har en garderob i mitt sovrum.
+gardin,curtain,En vit gardin framför fönstret.
+gas,gas,En gas utan färg.
+gata,street / road,Vår guide känner varje gata.
+gav,gave,Han gav mig en rosa ros.
+ge,give,Kan du ge ett exempel från din studie?
+genast,immediately / at once,Kom hit genast!
+generation,generation,En ny generation tar över.
+genom,through / across,En flod rinner genom dalen.
+genomför,carries out,Skolan genomför en studie.
+geografi,geography,Vi hade geografi i skolan i dag. / We had geography at school today.
+ger,gives / give / giving,Jag ger blod två gånger om året.
+gett,given,Han har gett mig en chans.
+gick,went / walked,Vi gick fram till dörren.
+gift,married / poison,Hon är gift med en läkare.
+gifta,married,De ska gifta sig i juli.
+gifter sig,marry / get married / marrying,De gifter sig på fredag.
+gilla,like,Jag tror du kommer att gilla den.
+giltigt,valid,Har du ett giltigt pass?
+gitarr,guitar,Min lille bror spelar gitarr.
+gjorde,did / made,Vad gjorde du i helgen?
+gjort,made / done,Vad har jag gjort?
+glad,happy,Jag blev glad för din skull.
+glas,glass,Ett glas rödvin till maten.
+glass,ice cream,En jordgubbe på din glass.
+glassen,the ice cream,Glassen smälter.
+glasögon,glasses,Var har jag lagt mina glasögon?
+global,global,En global marknad kräver en tydlig strategi.
+glädje,joy / happiness,Ett fint minne fyller mig med glädje.
+glömde,forgot,Han glömde allt / He forgot everything.
+glömma,forget,Det lär jag aldrig glömma.
+glömt,forgotten,Jag har glömt mitt användarnamn.
+god,good / tasty,God hälsa är viktig för alla.
+god kväll,good evening,"God kväll, vad får det lov att vara?"
+god morgon,good morning,"God morgon, har du sovit gott?"
+god natt,good night,"God natt, sov gott!"
+godis,candy,Barnen vill ha godis på lördag. / The children want candy on Saturday.
+golf,golf,Spelar du innebandy eller golf?
+golv,floor / floors,En grön matta på ett vitt golv.
+gran,spruce,En gran har gröna barr.
+gratis,free of charge,Det är gratis att låna böcker.
+grattis,congratulations,Grattis till ditt nya jobb!
+grav,grave / tomb,De besökte hans grav. / They visited his grave.
+gravid,pregnant,Hon är gravid i sjätte månaden.
+Grekland,Greece,De tillbringar varje sommar i Grekland.
+gris,pig,På vår bondgård bor en gris och en ko.
+groda,frog,En groda hoppade förbi en ödla.
+grupp,group,Välj en aktivitet för varje grupp.
+grädde,cream,Färska bär med vispad grädde.
+gräs,grass,Barnen springer i högt gräs.
+grå,gray / grey,Han tar på sig en grå kostym.
+gråta,crying / cry / weep,Jag höll på att gråta.
+gråter,cries,Barnet gråter men pappan skrattar.
+grön,green,En grön matta på ett vitt golv.
+gud,God,Han tror på Gud. / He believes in God.
+gudinna,goddess,Hon dyrkades som en gudinna. / She was worshipped as a goddess.
+guide,guide,Vår guide känner varje gata.
+gul,yellow,En gul blomma växer vid vägen.
+gula,yellow,Gula löv faller till marken.
+guld,gold,Guld används som investering. / Gold is used as an investment.
+gyllene,golden,En gyllene ring.
+gym,gym,Det finns ett gym nära mitt jobb.
+gärna,gladly / would like to,Jag hjälper gärna till.
+gäst,guest,Varje gäst får ett glas vin.
+gå,go / walk,Vi kan gå hem nu.
+gå i ett,go on without a break,Dagarna verkar gå i ett.
+gående,walking / pedestrian,Vi fick väja för en gående.
+gång,time / walk,En gång i veckan.
+går,walks / goes,Jag går vanligtvis till jobbet.
+gått,gone / walked,Hittills har allt gått bra.
+gör,does / makes,Vi gör stora framsteg.
+göra,do / make,Kan du göra mig en tjänst?
+ha,have,Vill du ha lite mjölk?
+hade,had,Vi hade ett långt samtal.
+haft,had,Vi har haft tur.
+hallon,raspberry / raspberries,Vi gör en sås av hallon.
+hals,throat / neck,Jag har en lång hals.
+halsduk,scarf,En färgglad halsduk.
+halv,half,En halv timme är trettio minuter.
+hamn,port / harbor,En fabrik i en liten hamn.
+hamnade,ended up,Vi hamnade på fel tåg.
+han,he,Han har följt oss hela vägen.
+hand,hand,Ta min hand.
+handduk,towel,Han torkade bordet med en handduk.
+handel,trade,Internationell handel är viktig. / International trade is important.
+handske,glove,Jag har tappat en handske.
+hans,his / Hans' / Hans's,Jag kan inte minnas hans namn.
+har,have / has,Ordet har latinskt ursprung.
+har med sig,brings,Hon har med sig en vattenflaska.
+hastighet,speed / velocity,Han körde i hög hastighet. / He was driving at high speed.
+hata,hate,Det är lätt att älska sitt jobb och hata resan dit.
+hatar,hate / hates,Han hatar att vänta.
+hatt,hat,En ful hatt.
+hav,sea / ocean,En blå himmel över ett stilla hav.
+hej,hi / hello,Hej! Hur mår du? / Hi! How are you?
+hej då,goodbye,"Hej då, vi ses i morgon!"
+hel,whole / entire,Vi väntade en hel dag.
+helg,weekend,Trevlig helg!
+helgdag,holiday / public holiday,I dag är det helgdag. / Today is a public holiday.
+helig,holy,En moské är en helig plats.
+heller,either,Jag kan inte heller komma.
+Helsingfors,Helsinki,Båten går från Helsingfors till Åland.
+helst,preferably,Hon kan dyka upp när som helst.
+helt,completely / entirely,Är du helt galen?
+heltid,full-time,Jag jobbar heltid nu.
+hem,home,Kom ihåg att ringa hem.
+hemlighet,secret,Kan du hålla en hemlighet?
+hemma,at home / home,Jag stannar hemma när jag är sjuk.
+hemsk,terrible,Vilken hemsk natt.
+hemskt,terrible / terribly,Det låter hemskt.
+henne,her,Vad har du berättat för henne?
+hennes,her / hers,Hennes svar överraskar mig.
+hette,was called / … name was,Vad hette din första lärare?
+himmel,sky,En blå himmel över ett stilla hav.
+hindra,prevent,Jag vill inte hindra dig.
+hinner,make it in time / have enough time,Hinner du till tåget?
+historia,history / story,Vi delar ett intresse för historia.
+historisk,historical / historic,En historisk händelse.
+hit,here (direction),Kan du sparka bollen hit?
+hitta,find / finding,Kan du hitta hem?
+hittade,found,Vi hittade en lösning.
+hittar,find / finds,Var hittar jag en bankomat?
+hittat,found,Har du hittat din nyckel?
+hittills,so far,Hittills har allt gått bra.
+hjul,wheel / wheels,En cykel har två hjul.
+hjälp,help,Jag skulle uppskatta din hjälp.
+hjälpa,help,Låt mig hjälpa dig.
+hjälper,helps / help / helping,Jag hjälper gärna till.
+hjälpte,helped,En vänlig granne hjälpte mig.
+hjälte,hero,Ett fotografi av min hjälte.
+hjärna,brain,Vår hjärna behöver sömn.
+hjärta,heart,Mitt hjärta slår fort.
+hon,she,Hon har en stark personlighet.
+honom,him,Vi kan inte tvinga honom att stanna.
+hopp,hope,Det finns fortfarande hopp.
+hoppa,jump / jumping,Vill du hoppa över lunchen?
+hoppade,jumped,Hon hoppade in i en taxi.
+hoppades,hoped,Hon sjöng och jag hoppades att hon skulle fortsätta.
+hoppar,jumps,Hästen hoppar över ett hinder.
+hoppas,hope / hoping / hopes,Jag hoppas att du ska må bättre.
+hoppat,jumped,Hunden har hoppat över staketet.
+hos,at someone's place / with,Vi bor hos min syster.
+hosta,cough / coughing,Jag kan inte sluta hosta.
+hot,threat,Det kom ett hot via mejl. / A threat came via email.
+hotell,hotel / hotels,Hon arbetade på ett hotell.
+hud,skin,Min hud är torr på vintern.
+humor,humor / sense of humour,Hon har humor och vågar skratta åt sig själv.
+hund,dog,Min hund väntar vid dörren.
+hundar,dogs,De vill tillåta hundar på tåget.
+hundarna,the dogs,Katterna gömmer sig för hundarna.
+hunden,the dog,Hunden har hoppat över staketet.
+hundra,hundred,Det kostar hundra kronor.
+hungrig,hungry,Flodhästen är hungrig.
+hur,how,Hur länge har ni bott här?
+hur mycket,how much,Hur mycket kostar det?
+hur många,how many,Hur många språk talar du?
+hur mår du,how are you?,"Hej, hur mår du i dag?"
+hus,house,Vi vill hyra ett hus.
+husdjur,pet,Har ni husdjur?
+husdjuret,the pet,Vem tar hand om husdjuret?
+huvud,head,Hon lade sitt huvud på min axel.
+huvudstad,capital,En europeisk huvudstad.
+hylla,shelf,En hylla för böcker.
+hyr,rent / rents,Vi hyr all utrustning.
+hyra,rent,Vi vill hyra ett hus.
+hyrde,rented,Vi hyrde en stuga i fjällen.
+hyresvärd,landlord,Vi ringde vår hyresvärd om kranen.
+häftigt,cool,Det var häftigt!
+hälften,the half / half,En majoritet är mer än hälften.
+hälsa,health,God hälsa är viktig för alla.
+hämta,fetch / get,Kan du hämta barnen efter skolan?
+hända,happen,Vad kan hända om vi väntar?
+hände,happened,Vad hände i går?
+hänga,hang,Var vill du hänga bilden?
+hängande,hanging,Jag har en hängande lampa i köket. / I have a hanging lamp in the kitchen.
+hängde,hanging / hung,Min rock hängde i hallen.
+hänger,hangs / hang / hanging,Min halsduk hänger bakom dörren.
+hänsyn,consideration,Visa hänsyn till dina grannar.
+här,here,Vi väntar här.
+häst,horse,Kan du rita en häst?
+hästar,horses,Hon älskar hästar.
+hästarna,the horses,Hästarna springer över ängen.
+hästen,the horse,Hästen hoppar över ett hinder.
+häxa,witch,En häxa hjälper en trollkarl i min saga.
+håll,direction / keep / hold,Håll min hand.
+håll avstånd,keep your distance,Håll avstånd till bilen framför.
+hålla med,agree,Det är svårt att hålla med dig.
+håller,holds,Han håller mig i handen.
+håller med,agree / agrees,Jag håller med dig.
+hållplats,stop (public transport),Tåget åkte förbi vår hållplats.
+hår,hair,Mitt hår är fortfarande blött.
+hård,hard,Svensk industri möter hård konkurrens.
+hög,high / loud,Väggen är tre meter hög.
+höger,right,Vi svängde till höger.
+högskola,college,En professor från vår högskola höll en föreläsning.
+höjas,be raised / be increased,Räntan kan höjas igen. / The interest rate may be raised again.
+höjd,height,Flygplanet flög på låg höjd. / The plane flew at a low altitude.
+höjs,is increased / is raised,Skatten höjs nästa år. / The tax will be increased next year.
+höll,held,Jag höll på att gråta.
+hör,hears,Vi hör röster utifrån.
+höra,hear,Jag kan höra fåglarna.
+hörde,heard,Jag hörde en sång på radio.
+hörn,corner,Vi möts vid nästa hörn.
+hört,heard,Har du hört den här låten?
+höst,fall / autumn,Landet väljer en president i höst.
+i,in,Han bröt en arm i en olycka.
+i allmänhet,generally,I allmänhet är det lugnt här.
+i centrum,downtown,Min bank har ett kontor i centrum.
+i dag,today,I dag arbetar jag hemma.
+i går,yesterday,Jag kom hem i går. / I came home yesterday.
 i morgon,tomorrow,Vi ses i morgon. / See you tomorrow.
-mycket,so much / a lot of / very / much / a lot / many,
-varsågod,you're welcome,
-älskar,love / do ... love / are loving / is loving / am loving / loves / does ... love,
-bok,book,
-brev,letter / letters,
-barnet,the child,
-ni,you,
-flickan,the girl,
-barn,children / kid / child / kids,
-pojken,the boy,
-smörgås,sandwich,
-flickor,girls,
-kvinnor,women,
-kvinnan,the woman,
-läser,read / do ... read / does ... read / am reading / reading / is reading / are reading / study / reads / studying / will read,
-mannen,the man,
-pojkar,boys,
-män,men / husbands,
-tidning,newspaper / magazine,
-pojke,boy,
-äpple,apple,
-dricker,drink / do ... drink / are drinking / is drinking / am drinking / drinks / does ... drink,
-äter,eat / do ... eat / are eating / am eating / is eating / eats / does ... eat,
-flicka,girl,
-till vänster,to the left / on the left,
-universitet,university / universities / college / colleges,
-bankomat,ATM,
-station,station,
-bageri,bakery,
-det,the / that / it / there / what / I will do it / it's,
-till höger,to the right / on the right,
-flygplats,airport,
-busshållplats,bus stop,
-marknad,market,
-kyrka,church,
-kyssa,kiss,
-i närheten,nearby,
-museum,museum,
-armé,army,
-billig,cheap,
-kafé,cafe,
-det finns,there's / there is / there are,
-lek,play,
-där borta,over there,Det står en varg där borta / There's a wolf over there
-minns,remember / remembers,
-apotek,pharmacy,
-bibliotek,library,
-hotell,hotel / hotels,
-gammal,old,
-dyr,expensive,
-park,park,
-mataffär,grocery store,
-restaurang,restaurant,
-låt,let,
-från,from,
-okej,okay,
-leka,play / playing,
-kommer,come / do ... come / does ... come / is coming / comes / coming / are coming / am coming / will come,
-vad heter du,What is your name?,
-jag heter,my name is,
-väska,bag,
-förstår,understand / do...understand / understands / does ... understand,
-taxi,taxi,
-följa,follow,Följ inte efter oss / Do not follow us
-norska,Norwegian,
-biljett,ticket,
-hjälp,help,
-svenska,Swedish,
-talar,speak / do ... speak / is speaking / talk / speaking / is talking / am talking / are talking / are speaking / am speaking / speaks / tells / talks / does ... speak,
-engelska,English,
-pass,passport / passports,
-de,they / the,
-affärsresa,business trip,
-på väg,on the way,
-vän,friend,
-på,for / as / at / on / about / to / is wearing / of / during / in / from,
-semester,vacation,
-pengar,money,
-pilot,pilot,
-flodhäst,hippo,
-husdjur,pet,
-skratta,laugh / laughing,
-husdjuret,the pet,
-skrämmande,scary,
-ande,ghost / spirit / genie,
-flodhästen,the hippo,
-rådjur,deer,
-pingvin,penguin,
-djur,animal / animals,
-tyst,quiet,
-pingvinen,the penguin,
-rådjuret,the deer,
-kolla,look,
-biet,the bee,
-bi,bee,
-renen,the reindeer,
-ren,reindeer / clean / pure,
-får,be allowed to / have to / can / may / get / gets / receive / receiving / sheep / receives / beget / are allowed to,
-häftigt,cool,
-lejon,lion / lions,
-sked,spoon,
-lejonet,the lion,
-fåret,the sheep,
-ser,see / do ... see / are seeing / am seeing / sees / does ... see,
-bjuda,invite / treat,
-björn,bear / Björn,
-elefanten,the elephant,
-björnen,the bear,
-elefant,elephant,
-tidigt,early,
-fotboll,soccer,
-lyckligt,happy,
-vaknar,wakes up / wake up,
-duschar,shower / showers,
-bakar,bakes / is baking / bake,
-tittar på,looking / watches,Jag letar efter nyckeln. / I am looking for the key.
-gitarr,guitar,
-barr,needle (on trees) / needles (on trees),
-städar,cleans / clean / cleaning,
-ibland,sometimes,Ibland vet jag inte varför / Sometimes I do not know why
-pluggar,study / studies,
-medan,while,
-alltid,always,
-dansar,dancing / are dancing / dances / dance,
-målar,is painting / paints / paint,
-tränar,work out / works out / practice,
-tältar,go camping / goes camping,
-musik,music,
-tankar,thoughts,
-seglar,go sailing / goes sailing,
-aldrig,never,Det regnar aldrig / It never rains
-ofta,often,
-simmar,swim / is swimming / am swimming / swims / are swimming,
-piano,piano,
-schack,chess,
-spelar,play / does play / are playing / plays / do play,
-i centrum,downtown,
-hemma,at home / home,
-göra,do / make,
-stad,city,
-kylskåp,refrigerator,
-dator,computer,
-eller hur,right,
-vi,we,
-där,there,
-här,here,
-skrivbord,desk,
-säng,bed,
-liten,small,Jag har en liten bok
-ditt,your / yours,
-cykel,bicycle / bike,
-behöver,need / do ... need / needs / does ... need,
-tänker,intend to / plan / thinking / thinks / plans / think / (am are is) planning to,
-äger,own,
-lägenhet,apartment,
-rum,room,
-ny,new,
-stor,big,
-hus,house,
-tv,television / TV,
-bil,car,
-mobil,cell phone,
-tillsammans,together,
-tycker om,like / likes,
-ingenjör,engineer,
-skådespelare,actor,
-chef,boss / manager,
-intressant,interesting,
-lätt,easy,
-chans,chance,
-jobb,work / job / jobs,
-men,but,
-lärare,teacher,
-hon,she,
-servitör,waiter,
-advokat,lawyer,
-mat,food,
-din,your / yours,
-han,he,
-student,student,
-läkare,doctor / doctors,
-lille,small,
-arbetar,work / does ... work / are working / am working / is working / works / do ... work,
-bonde,farmer,
-kall,cold,
-dit,there (direction) / there,
-söt,sweet / cute,
-ursäkta,sorry / I am sorry / pardon me / excuse me / pardon / excuse,
-fisk,fish,
-mer,more,
-meny,menu,
-köp,buy,
-mitt,mine / my / middle,
-kött,meat,
-ris,rice,
-mums,yum,
-varm,warm / hot,
-tårta,cake,
-hungrig,hungry,
-sallad,salad,
-pizza,pizza,
-bord,table / tables,
-ost,cheese,
-med,with,
-ett,one / a / an,
-glas,glass / glasses,
-för,in favor of / with / for / too / about / to / of / in,
-förlåt,sorry,Förlåt att jag inte såg er / Sorry I did not see you
-kanske,maybe,
-nytt,new,
-tack så mycket,thank you very much,
-åh,oh,
-bor,does ... live / live / do ... live / am/is/are living / lives,
-så,as / so / such / sow,
-var,where / were / be / was / every,
-i,for / into / on / of / in / at,
-bra,good,Jag ska gå hem nu. / I will go home now.
-kvinna,woman,
-vi ses,see you,
-du,you,
-katt,cat,
-hund,dog,
-har,do ... have / have / does ... have / having / has / keep,
-ro,row,
-ung,young,
-dotter,daughter,
-lång,tall,
-väldigt,very,
-son,son,
-ur,from,
-familj,family,
-snäll,friendly / kind / nice,
-rolig,fun / funny,
-man,husband,
-fru,wife,
-syster,sister,
-bror,brother,
-min,my / mine,
-smart,smart,
-mor,mother,
-jag,I / me,
-är,am / is / is an / are / is a / will be,
-en,a / an / one,
-far,father,
-eller,or,
-å,river / creek,
-öl,beer,
+i morse,this morning,Bussen stannade här i morse.
+i närheten,nearby,Finns det ett museum i närheten?
+i samband med,in connection with,Vi träffades i samband med en kurs.
+i stället,instead,Ta bussen i stället.
+ibland,sometimes,Ibland vet jag inte varför / Sometimes I do not know why.
+idrott,sports / physical education,Vi har idrott på torsdag.
+idé,idea,Vi vill utveckla vår idé.
+igelkott,hedgehog,En igelkott i vår trädgård.
+igen,again,Vi försöker igen. / We try again.
+igenom,through,Vi läste igenom alla förslag.
+ihop,together,Vi bor ihop sedan i maj.
+illa,bad / nauseated / badly,Hon mår illa på båten.
+ilska,anger,Hon känner både sorg och ilska.
+importera,import / importing,Varför importera mat vi kan odla själva?
+importerar,import,Sverige importerar kaffe.
+in,in / into,Kom in och sätt dig.
+inbjudan,invitation / the invitation,Jag fick en inbjudan till festen. / I received an invitation to the party.
+inbjuden,invited,Jag är inbjuden till en middag på fredag. / I’m invited to a dinner on Friday.
+industri,industry,Svensk industri möter hård konkurrens.
+information,information,Kan du skicka mer information? / Can you send more information?
+inga,no / any,Inga fordon får köra här.
+ingen,no / nobody / anybody,Ingen har tvingat mig.
+ingenjör,engineer,Hon har blivit ingenjör.
+ingenting,nothing / anything / not anything,I totalt mörker syns ingenting.
+inget,no / nothing / anything,Vi har inget att förlora.
+ingång,entrance,Mer information finns vid vår ingång.
+innan,before,Vi måste flytta innan jul.
+inne,inside / in,Det är varmt inne men kallt ute.
+innebandy,floorball,Spelar du innebandy eller golf?
+innehåll,content,En kort beskrivning av bokens innehåll.
+innehålla,contain,Bröd kan innehålla spår av nötter.
+innehåller,contains / contain,Såsen innehåller vitlök.
+innehöll,contained,Brevet innehöll ett fotografi.
+inom,within / in / inside,Vi ses inom en vecka.
+insekt,insect,En mygga är en insekt.
+instrument,instrument / instruments,Vilket instrument vill du spela?
+inte,not,Jag kan inte i dag. / I cannot today.
+internationell,international,En amerikansk turist på en internationell konferens.
+internet,internet,Internet är segt i dag. / The internet is slow today.
+intressant,interesting,Hennes tal var både intressant och viktigt.
+intressantare,more interesting,Boken var intressantare än filmen.
+intresse,interest,Vi delar ett intresse för historia.
+intresserad,interested,Är du intresserad av teknik?
+intyg,certificate,Jag behöver ett intyg från skolan.
+investering,investment,Det var en långsiktig investering. / It was a long-term investment.
+invånare,inhabitant / residents,Hur många invånare har din stad?
+irriterad,irritated / annoyed,Han blev irriterad när jag avbröt honom. / He got irritated when I interrupted him.
+irriterande,annoying / irritating,Ett irriterande ljud höll mig vaken.
+is,ice,Vägen är farlig när det är is på den.
+ishockey,ice hockey,Vi spelar ishockey på sjön.
+Island,Iceland,Island har mer än en vulkan.
+Italien,Italy,De tillverkar skor i Italien.
 ja,yes,Ja det stämmer. / Yes that's right.
-ej,not,
-hej då,goodbye / bye,
-nej,no,Nej inte nu. / No not now.
-bröd,bread,
-vatten,water,
-välkommen,welcome,
-vin,wine,
-te,tea,
-tack,thanks / thank you / please,
-mjölk,milk,
-ö,island,
+jacka,jacket,Min jacka blev blöt.
+jag,I,Jag bor i Sverige.
+jag förstår inte,I don't understand,Jag förstår inte frågan.
+jag heter,my name is,Jag heter Sara och bor i Lund.
+januari,January,En mörk natt i januari.
+javisst,of course,"Javisst, jag hjälper dig gärna."
+jo,yes (contradicting a negative),"Är du inte hungrig? Jo, det är jag."
+jobb,job / work,Hon söker jobb i Malmö.
+jobbig,tiresome / tough,Vilken jobbig dag!
+jord,soil / Earth,Vi behöver mer jord till krukan.
+jordgubbe,strawberry,En jordgubbe på din glass.
+jordgubben,the strawberry,Jordgubben är söt.
+journalist,journalist,Hon är journalist och skriver om politik. / She’s a journalist and writes about politics.
+ju,the,Ju mer vi läser desto mer lär vi oss.
+juice,juice,Hon dricker juice.
+juli,July,De ska gifta sig i juli.
+juni,June,I juni har vi mycket sol.
+jättebra,great,Det gick jättebra!
 kaffe,coffee,Jag vill ha kaffe. / I would like coffee.
-hej,hi,Hej! Hur mår du? / Hi! How are you?
-jo,yes,Jo det stämmer. / Yes that's right.
-och,and,
+kaffekopp,coffee cup,Min kaffekopp står på bordet.
+kaffet,the coffee,Vill du ha mjölk i kaffet?
+kafé,cafe,En billig lunch på ett kafé.
+kaka,cookie / cake,Ska vi baka en kaka med kanel?
+kalas,party,Vi ordnar kalas för barnen. / We are organizing a party for the kids.
+kalender,calendar,Jag gjorde en anteckning i min kalender.
+kall,cold,En kall vind blåser från havet.
+kallare,colder,Det blir varmare på dagen och kallare på natten.
+kallast,coldest,I februari är det som kallast.
+kam,comb,Får jag låna din kam?
+kamera,camera,Jag använder min mobil som kamera.
+kan,can / know,Kan du stänga dörren?
+kanal,channel,"Byt kanal, det är reklam. / Change the channel, the ads are on."
+kandidat,candidate,Han är kandidat till jobbet. / He is a candidate for the job.
+kanel,cinnamon,Ska vi baka en kaka med kanel?
+kanin,rabbit,En räv jagar en kanin.
+kanske,maybe,Kanske kommer hon senare.
+kapitel,chapter / chapters,En övning i varje kapitel.
+karriär,career,Hon började sin karriär som sekreterare.
+karta,map,Vi har förlorat vår karta.
+kassa,checkout,Vi väntar vid kassa tre.
+kasta,throw,Kasta inte din klubba på isen.
+kastrull,saucepan,Koka upp vatten i en kastrull.
+kategori,category,Välj rätt kategori för varje bild.
+katt,cat,Vi letade efter vår katt.
+katten,the cat,Var ska vi leta efter katten?
+katter,cats,Vi har tre katter och en hund.
+katterna,the cats,Katterna gömmer sig för hundarna.
+kedja,chain,En kedja av guld.
+kemi,chemistry,Jag läser kemi på kvällskurs. / I’m studying chemistry in an evening class.
+kille,boy / guy / boyfriend,En kille och en tjej spelar fotboll.
+kilo,kilo / kilos,Jag behöver två kilo potatis. / I need two kilos of potatoes.
+Kina,China,Har du någonsin varit i Kina?
+kind,cheek,En tår föll på min kind.
+kinesisk,Chinese,Vi äter kinesisk mat.
+kjol,skirt,En lila kjol och en brun tröja.
+klar,ready / clear,Är du klar att gå?
+klara,clear / ready,Hon lyckades klara ett svårt lopp.
+klass,class,Hon går i min klass.
+klimat,climate,Ett varmt klimat gör att palmer kan växa här.
+klipper,cutting / cuts,Hon klipper en bit tyg.
+klocka,clock / watch,Min klocka behöver ett nytt batteri.
+klockan,the clock / the time,Hur mycket är klockan?
+klubba,stick / club,Kasta inte din klubba på isen.
+klä av sig,get undressed,Barnet kan klä av sig själv.
+klä på sig,get dressed,Han kan klä på sig själv.
+kläder,clothes,De ska tillverka egna kläder.
+klänning,dress,Hon bär en lång klänning.
+klättra,climb,Barnen vill klättra upp i ett träd.
+knapp,button,En knapp saknas på min rock.
+knappast,hardly / scarcely,Jag kan knappast tro det.
+kniv,knife,Jag har skurit mig på en kniv.
+knäckebröd,crispbread,Vi äter sill och knäckebröd till midsommar.
+ko,cow,På vår bondgård bor en gris och en ko.
+kock,cook,Min bror är kock.
+kockar,cooks,Två kockar lagar middag.
+kockarna,the cooks,Kockarna diskar tallrikarna.
+kolla,look,Kolla på biet!
+kom,came / come,Han kom simmande mot land.
+kom ihåg,remember,Kom ihåg att ringa hem.
+komma,come,Kan du komma nu?
+komma fram,arrive,När väntas tåget komma fram?
+kommande,upcoming / coming,Det här gäller för kommande vecka. / This applies for the coming week.
+kommentar,comment,Jag fick en kommentar på min text. / I got a comment on my text.
+kommer,comes,När kommer du tillbaka?
+kommer att,am/are/is going to / will,Jag tror att du kommer att trivas.
+kommer fram,arrive / get there,Ring när du kommer fram.
+kommit,come / arrived,Alla har kommit utom du.
+kommitté,committee,Hon är ledamot i en kommitté.
+kommunikation,communication,Tydlig kommunikation minskar risken för misstag.
+konferens,conference,En amerikansk turist på en internationell konferens.
+konflikt,conflict,De vill undvika en konflikt på jobbet. / They want to avoid conflict at work.
+konkurrens,competition,Svensk industri möter hård konkurrens.
+konkurs,bankruptcy,Företaget gick i konkurs. / The company went bankrupt.
+konsert,concert,De spelade en konsert inför publik.
+konst,art,Modern konst är inte min stil.
+konstig,strange / weird,Jag har en konstig känsla.
+konstnär,artist,En konstnär visar sin senaste tavla.
+kontant,cash / in cash,Jag betalade kontant. / I paid in cash.
+konto,account,Mitt konto har ett visst värde.
+kontor,offices / office,Min bank har ett kontor i centrum.
+kontrakt,contract,Vårt nya kontrakt ger oss lägre ränta.
+kontroll,control,Tappar du ofta kontroll över tiden?
+kopp,cup / cup of,En stark kopp kaffe.
+koppla,connect,Koppla ur sladden först.
+koppla ur,disconnect,Koppla ur sladden först.
+korg,basket,En korg full av äpplen.
+kort,short / card,Kan jag betala med kort?
+kortast,shortest,Vilken väg är kortast?
+korv,sausage,Vill du ha senap på din korv?
+kostnad,cost,Vad blir vår totala kostnad?
+kostym,suit,Han tar på sig en grå kostym.
+krabba,crab,Jag hittade en krabba vid stranden.
+krabban,the crab,Krabban går i sidled.
+kramar,hugs / hug,Hon kramar sin bror.
+kreditkort,credit card,Jag betalade med kreditkort. / I paid by credit card.
+krig,war / wars,Ett långt krig tog slut.
+kris,crisis,Vid en kris behövs en tydlig ledare.
+kritiserades,was criticized,Förslaget kritiserades hårt. / The proposal was heavily criticized.
+kritiseras,is being criticized,Beslutet kritiseras i media. / The decision is being criticized in the media.
+krona,krona / crown,Det kostar en krona per minut.
+kronprinsessa,crown princess,Victoria är Sveriges kronprinsessa.
+kropp,body,Musik för kropp och själ.
+kräfta,crayfish / Cancer (astrology sign),En röd kräfta på min tallrik.
+kräftskiva,crayfish party,Vi ska ha kräftskiva i augusti. / We are having a crayfish party in August.
+kräva,demand,De kommer att kräva ett svar.
+kudde,pillow,En mjuk kudde.
+kul,fun,Det är kul att dansa.
+kultur,culture,Vi förbereder en presentation om svensk kultur.
+kund,customer / client,Vi fick en order från vår kund.
+kunde,could / knew / was able to,Hon ringde så fort hon kunde.
+kung,king,Landet har en kung och en drottning.
+kunna,know / know how to / be able,Jag vill kunna definiera ordet.
+kunskap,knowledge,En elev i min klass skrev en uppsats om kunskap.
+kurs,course / class,Jag har valt en kurs i filosofi.
+kusin,cousin,Min kusin har en tvilling.
+kust,coast,En lång kust med fina stränder.
+kvart,quarter,Vi väntade en kvart.
+kvinna,woman,En kvinna väntar på bussen.
+kvinnan,the woman,Kvinnan och mannen väntar på bussen.
+kvinnor,women,Både kvinnor och män arbetar här.
+kvinnorna,the women / the ladies,Kvinnorna läser tidningarna.
+kvitto,receipt,Vill du ha ett kvitto?
+kväll,evening,Vi hade en underbar kväll.
+kyckling,chicken,Pasta med kyckling och ost.
+kycklingen,the chicken,Kycklingen är klar.
+kylskåp,refrigerator,Vi behöver ett nytt kylskåp.
+kyrka,church,Vår präst arbetar i en kyrka.
+kyssa,kiss,Får jag kyssa dig?
+kysser,kiss / kissing / kisses,Han kysser sin fru.
+kände,felt / knew,Jag kände en skarp smärta i min fot.
+kändes,felt,Det kändes som en dröm.
+känna,feel / know,Jag vill lära känna er.
+känner,knows / feels,Jag känner mig trött i dag.
+känner sig,feels / feel,Min bror känner sig trött.
+känns,feels,Hur känns det nu?
+känsla,feeling,Jag har en konstig känsla.
+känslig,sensitive,Frost kan döda en känslig växt.
+känt,known,Vi har känt varandra i tio år.
+kär,dear / in love,Jag är kär i dig.
+kärlek,love,Min kärlek till havet.
+kök,kitchen,Vi ska måla om vårt kök.
+kön,gender / sex,Lika lön oavsett kön.
+köp,buy,Köp lite ris och kött.
+köpa,buy,Jag vill köpa en ny cykel.
+Köpenhamn,Copenhagen,Vi tar tåget till Köpenhamn.
+köper,buys,Jag köper mjölk.
+köpt,bought,Jag har köpt nya skor.
+köpte,bought,Hon köpte en bok och betalade kontant.
+kör,drives / choir,Hon kör till jobbet varje morgon.
+körde,drove,Han körde oss till flygplatsen.
+kött,meat,Köp lite ris och kött.
+köttbulle,meatball,Det ligger en köttbulle kvar i skålen.
+köttet,the meat,Köttet är mört.
+laboratorium,laboratory,Proverna skickas till ett laboratorium. / The samples are sent to a laboratory.
+laddare,charger,Har du möjligtvis en laddare?
+lade,put,Jag lade boken på bordet.
+lag,team / law,Vårt lag har en ny spelare.
+laga mat,cook,Hon verkar tycka om att laga mat.
+lagade mat,cooked,Han lagade mat medan det regnade.
+lagar,cooks / repairs,Sveriges riksdag stiftar lagar.
+lagat mat,cooked,Vem har lagat mat?
+lagom,just right,Vattnet är lagom varmt.
+lagt,put / laid,Var har jag lagt mina glasögon?
+lakan,sheets / sheet,Jag har tvättat alla lakan.
+lamm,lambs / lamb,Ett lamm sover bredvid sin mamma.
+lampa,lamp,En lampa bredvid en soffa.
+land,country / land,Han kom simmande mot land.
+landskap,scenery / landscape / landscapes,Ett öppet landskap med vida fält.
+lax,salmon,Vi åt lax med kokt potatis.
+le,smile,Det får mig att le.
+ledamot,member of a council or assembly,Hon är ledamot i en kommitté.
+ledare,leader / leaders,Vid en kris behövs en tydlig ledare.
+ledig,free / available,Är den här stolen ledig?
+lediga lägenheter,vacant apartments,Har ni några lediga lägenheter?
+ledsen,sad / sorry,Jag är ledsen för det.
+leende,smile,Ett leende säger mycket.
+lejon,lion / lions,Ett lejon vilar i skuggan.
+lejonet,the lion,Lejonet ryter.
+lek,play,Kurragömma är en lek.
+leka,play,Barnen vill leka i parken.
+lekande,playing,Barnen kom lekande över gården. / The kids came running and playing across the yard.
+leker,plays,Barnen leker i snö och sand.
+leksak,toy,Han letar efter sin leksak.
+lekt,played,Barnen har lekt ute hela dagen.
+lekte,played,Vi lekte i skogen.
+lektion,lesson,Vilken tråkig lektion.
+leta,look / search,Var ska vi leta efter katten?
+letade,looked / searched,Vi letade efter vår katt.
+letar,looks for,Han letar efter sin leksak.
+leva,live,Ingen kan leva utan vatten.
+levande,alive / living,Staden känns levande på sommaren. / The city feels alive in the summer.
+levde,lived,De levde tillsammans i många år.
+lever,lives,Min farfar lever fortfarande.
+levt,lived,Han har levt ett långt liv.
+lida,suffer,Ingen ska behöva lida.
+liggande,lying,Jag har en liggande order hos er. / I have a pending order with you.
+ligger,lies / is located,Var ligger stationen?
+lik,alike,Är jag lik min pappa?
+lika,as / alike,Hon är lika lång som sin äldre syster.
+liknade,resembled / looked like / were alike,Hon liknade sin mor.
+liknar,looks like / resemble / resembles,Hon liknar sin moster.
+lila,purple / violet,En lila kjol och en brun tröja.
+lilla,small / little,Den lilla flickan leker med sin hund.
+lille,small,Min lille bror spelar gitarr.
+linje,line,Stå i kö på en rak linje. / Stand in a straight line.
+lista,list,Skriv en lista över allt du behöver.
+litade,trusted,Jag litade på henne.
+litar,trust,Jag litar på att du ger mig ett svar imorgon / I trust you will give me an answer tomorrow.
+litar på,trusts,Jag litar på dig.
+lite,a little / a bit / some,Hon lägger till lite salt.
+liten,small,Jag har en liten bok.
+litet,small / little,Vi har ett litet badrum.
+litteratur,literature,Vi läser samisk litteratur.
+liv,life,Han har levt ett långt liv.
+ljud,sound,Ett irriterande ljud höll mig vaken.
+ljus,light / candle / bright,Vi tänder ett ljus i kväll.
+lopp,race / run,Hon lyckades klara ett svårt lopp.
+luft,air,Vi behöver frisk luft.
+lugn,calm,Håll dig lugn.
+lukta,smell,Det börjar lukta bränt.
+lunch,lunch,Min lunch är uppäten.
+lunchen,the lunch,Vill du hoppa över lunchen?
+lycka,happiness / luck,En stund av ren lycka.
+lycka till,good luck,Lycka till på provet!
+lyckas,succeed / succeeds / manages,Ibland lyckas vi och ibland kan vi misslyckas.
+lycklig,happy,Han verkar lycklig här.
+lyckligt,happy,Det slutade lyckligt.
+lyssna,listen,Jag gillar att lyssna på musik.
+lyssnade,listened,Jag lyssnade på radio.
+lyssnar,listens,Han lyssnar på en låt.
+läge,position / situation / location,Hotellet har ett bra läge.
+lägenhet,apartment,De vill ha en större lägenhet.
+lägg,put,Lägg frukten i skålen.
+lägga,put / put to bed,Var ska jag lägga min väska?
+lägger,puts / lays,Hon lägger boken på bordet.
+lägger till,adds / add,Hon lägger till lite salt.
+lägsta,lowest,Det är vårt lägsta pris.
+läkare,doctor / doctors,En vän vars far är läkare.
+lämna,leave,Du kan lämna paketet här.
+lämnade,left,När lämnade ni stan?
+lämnar,leaving / leave / leaves,När lämnar vi hamnen?
+lämnat,left,De har lämnat landet.
+länder,countries,Hur många länder har du besökt?
+längd,length / height,Mät bordets längd och bredd.
+länge,long / a long time,En sköldpadda kan leva länge.
+längre,longer / anymore / taller,Vi kan inte vänta längre.
+längs,along,Vi går längs en strand.
+längst,tallest / longest,Tunga föremål ska stå längst ner.
+läpp,lip,Jag bet mig i min läpp.
+lär,teaches / learns,Han lär oss att simma.
+lär sig,learning,Barnet lär sig att gå.
+lära,teach / learn,Kan du lära mig att simma?
+lära sig,learn,Det tar tid att lära sig norska.
+lärare,teacher,Det är brist på lärare.
+lärde,learned / taught,Jag lärde mig en ny fras.
+lärt,learned,Jag har lärt mig mycket på jobbet. / I’ve learned a lot at work.
+läs,read,Läs första sidan.
+läsa,read / study,Jag tycker om att läsa böcker.
+läsare,reader / readers,Artikeln fick många läsare. / The article attracted many readers.
+läser,reads / studies,Hon läser vid Lunds universitet.
+läsk,soft drink / soda / soft drinks,Jag dricker helst läsk utan socker. / I prefer soft drinks without sugar.
+läst,read / studied,Har du läst boken?
+läste,read,Hon läste en bok.
+lät,let,Jag mindes hur hans röst lät.
+lätt,easy,En slät yta är lätt att torka av.
+läxa,homework,Är du färdig med din läxa?
+låda,box,En låda med gamla brev.
+låg,were / low / lay,En orm låg i gräset.
+låna,borrow / lend,Får jag låna din penna?
+lång,tall / long,En elefant har en lång snabel.
+långe,tall (definite masculine),Den långe mannen är min chef.
+långsam,slow,Bussen är långsam.
+långsamt,slowly / slow,Försök att andas långsamt.
+långt,long / far / tall,De har ett långt förhållande bakom sig.
+låt,let,Låt mig tänka en stund.
+låta,let,Du kan låta dörren stå öppen.
+lök,onion / onions,Skala en morot och en lök.
+lön,salary,Hon fick högre lön i år. / She got a higher salary this year.
+lördag,Saturday,Du kommer väl på lördag?
+lösenord,password,Jag har glömt mitt lösenord. / I’ve forgotten my password.
+lösning,solution,Det är en möjlig lösning.
+löv,leaf / leaves,Gula löv faller till marken.
+mage,stomach / belly,Min mage kurrar.
+maj,May,Vi ska på bröllop i maj.
+majoritet,majority,En majoritet är mer än hälften.
+makt,power,En politiker med stor makt.
+mamma,mom / mum / mother,Ett lamm sover bredvid sin mamma.
+man,husband,Man kan råka ut för en olycka.
+mannen,the man,Den långe mannen är min chef.
+marknad,market,En global marknad kräver en tydlig strategi.
+mars,March,Vårt projekt börjar i mars.
+maskin,machine,En maskin med en stark motor.
+massa,mass / a lot / loads,Det var massa folk där. / There were loads of people there.
+mat,food,Djuren får mat varje dag.
+mataffär,grocery store,Vår mataffär stänger nio.
+mataffären,the grocery store,Vi ses utanför mataffären.
+match,match / game,Vi såg en match i volleyboll.
+maten,the food,Hjälp mig att bära hem maten.
+material,material,Vilket material är stolen gjord av?
+matta,rug / carpet / mat,En grön matta på ett vitt golv.
+med,with,Ett öppet landskap med vida fält.
+medan,while,Han lagade mat medan det regnade.
+medborgare,citizen / citizens,Hon är svensk medborgare.
+medicin,medicine,Glöm inte din medicin.
+medlem,member,Får jag presentera vår nya medlem?
+mellan,between,Han sitter mellan oss.
+men,but,Det är varmt inne men kallt ute.
+mening,meaning / sentence,Vad betyder sista ordet i denna mening?
+meny,menu,En servitör kommer med en meny.
+mer,more,Vi behöver mer jord till krukan.
+mest,most / the most,Vad gillar du mest?
+metall,metal,En skål av metall.
+meter,meters / meter / metres,Väggen är tre meter hög.
+metod,method,Vi testar en ny metod. / We are testing a new method.
+middag,dinner / supper,Vi vill bjuda dig på middag.
+midsommar,Midsummer,Vi äter sill och knäckebröd till midsommar.
+mig,me / myself,Kan du göra mig en tjänst?
+miljon,million,Nästan en miljon människor bor här.
+miljö,environment,En lugn miljö för barn.
+min,my / mine,Min cykel blev stulen i går.
+mina,my / mine,Alla mina blommor har dött.
+mindes,remembered,Jag mindes hur hans röst lät.
+mindre,smaller / less,Ett mindre antal platser är kvar.
+minnas,remember,Jag kan inte minnas hans namn.
+minne,memory,Ett fint minne fyller mig med glädje.
+minns,remember / remembers,Jag minns hans ansikte.
+minska,decrease,Vi måste minska kostnaderna. / We need to reduce the costs.
+minst,smallest,Vi behöver minst en timme.
+minut,minute,Det kostar en krona per minut.
+missa,miss,Jag vill inte missa mitt tåg.
+misslyckad,failed / unsuccessful,En misslyckad resa blev en rolig berättelse.
+misslyckande,failure,Ett misslyckande är inte slutet.
+misslyckas,fail / fails,Ibland lyckas vi och ibland kan vi misslyckas.
+misstag,mistake / mistakes,Tydlig kommunikation minskar risken för misstag.
+mitt,mine / my / middle,Jag har glömt mitt användarnamn.
+mitten,middle / the middle,I mitten av rummet står ett bord.
+mjuk,soft,Kudden är så mjuk / The pillow is so soft.
+mjölk,milk,Han ville ha mer mjölk.
+mobil,cell phone,Jag använder min mobil som kamera.
+mode,fashion,Den här färgen är på mode.
+modell,model,Vi bygger en modell av huset.
+modern,modern,Modern konst är inte min stil.
+moln,cloud,Inte ett enda moln på himlen.
+mor,mother,Hon liknade sin mor.
+morbror,maternal uncle,Min morbror är arkitekt.
+mord,murder / murders,Polisen utreder ett mord.
+morfar,grandfather,Min morfar var bagare.
+morgon,morning,En kall morgon i mars.
+mormor,maternal grandmother,Min mormor fyllde sjuttio i september.
+morot,carrot,Skala en morot och en lök.
+moské,mosque,En moské är en helig plats.
+moster,maternal aunt,Hon liknar sin moster.
+mot,against / toward / towards,En stor våg slog mot båten.
+motor,engine,En maskin med en stark motor.
+motorcykel,motorcycle,Han kör motorcykel.
+mums,yum,"Mums, vilken god pizza!"
+mun,mouth,Öppna din mun och säg ah.
+mus,mouse,Katten försöker fånga en mus.
+museum,museum,Finns det ett museum i närheten?
+musik,music,Vilken typ av musik gillar du?
+mycket,much / very,Tack så mycket för hjälpen!
+mygga,mosquito,En mygga är en insekt.
+myra,ant,En myra bär ett löv.
+mysig,cozy,Vi satt på en mysig restaurang.
+män,men / husbands,Både kvinnor och män arbetar här.
+mängd,amount,En stor mängd snö.
+männen,the men,Männen spelar kort.
+människa,person,Jag tror att du har skickat fel brev till fel människa / I think you sent the wrong letter to the wrong person.
+mäta,measure,Kan du mäta bordet? / Can you measure the table?
+må,feel / be doing,Jag hoppas att du ska må bättre.
+mål,goal / target,Vårt mål är att vinna.
+måla,paint,Vi ska måla om vårt kök.
+målar,is painting / paints / paint,Vi målar en vägg i taget.
+måltid,meal,En traditionell svensk måltid.
+måltiden,the meal,Tack för måltiden.
+månad,month,Nästa månad flyttar vi.
+måndag,Monday,Ring mig på måndag.
+måne,moon,En blek måne lyser på himlen.
+många,many,Hur många länder har du besökt?
+måste,have to / must,Du måste fatta ett beslut.
+mått,measurement / measure,Vilka mått har bordet?
+möbel,piece of furniture,Min favoritstol är en dyr möbel.
+möjlig,possible,Det är en möjlig lösning.
+möjlighet,possibility / opportunity,Du har en möjlighet att påverka.
+möjligtvis,possibly,Har du möjligtvis en laddare?
+mörk,dark,En mörk natt i januari.
+mörker,darkness,I totalt mörker syns ingenting.
+möt,meet,Möt mig vid stationen.
+möta,meet,Vem ska möta oss vid tåget?
+möte,meeting,Vi har möte klockan tio. / We have a meeting at ten.
+möter,meets,Svensk industri möter hård konkurrens.
+nackdel,drawback,Priset är en nackdel men storleken är en fördel.
+nagel,fingernail,Jag bröt en nagel.
+namn,name / names,Glöm inte att fylla i ditt namn.
+nationaldag,national day,Vi ska fira Sveriges nationaldag i juni.
+natt,night,Starka vindar väntas i natt.
+natur,natural scenery / nature,Vi vill skydda vår natur.
+ned,down,Solen går ned i väster.
+Nederländerna,the Netherlands / netherlands,Vi reser från Storbritannien till Nederländerna.
+nej,no,"Nej, inte nu. / No, not now."
+nere,down,Jag väntar nere vid bilen.
+nervös,nervous,Jag blir nervös inför varje prov.
+ni,you,Ska ni flyga till Polen?
+nio,nine,Från sex till nio på kvällen.
+nionde,ninth,Hon går i nionde klass.
+nittio,ninety,Mellan åttio och nittio per dag.
+nittiotalet,the nineties,Vi träffades på nittiotalet.
+nitton,nineteen,Min son är nitton år.
+nittonhundratalet,the twentieth century,Bilar blev vanliga under nittonhundratalet.
+nivå,level,Vi är på samma nivå.
+nog,probably / enough,Det är nog för sent.
+noga med,careful about,Var noga med stavningen.
+noll,zero,Det är noll grader ute.
+Norden,the Nordic countries,Finland hör till Norden.
+Norge,Norway,Vi såg ett vattenfall i Norge.
+norr,north / the north,Vi såg norrsken i norr.
+norrsken,northern lights,Vi såg norrsken i norr.
+norsk,Norwegian,En norsk artist och en finländsk skådespelare.
+norska,Norwegian,Det tar tid att lära sig norska.
+novell,short story,Min syster skriver en novell.
+november,November,Min farmor dog i november.
+nu,now,Jag gör det nu. / I am doing it now.
+nummer,number,En siffra saknas i ditt nummer.
+ny,new,Jag behöver en ny cykel.
+nyare,newer / more recent,Den här är nyare och billigare.
+nyckel,key,Har du hittat din nyckel?
+nyheter,news,Vilken kanal visar nyheter nu?
+nyligen,recently,Vi flyttade nyligen.
+nysa,sneeze,Min näsa kliar när jag ska nysa.
+nytt,new,Vi behöver ett nytt kylskåp.
+nyår,New Year,Vi firar nyår med vänner.
+när,when,Vi tittade på när de dansade.
+nära,close / close to / near,Ett lugnt område nära stan.
+närvarande,present,Alla var närvarande vid mötet.
+näsa,nose,Min näsa kliar när jag ska nysa.
+nästa,next,De hoppas vinna nästa match.
+nästan,almost,Den är nästan röd / It's almost red.
+nätet,the internet / online,Läs mer på nätet.
+nätverk,network,Vi har tillgång till samma nätverk.
+nå,reach,Jag kan inte nå översta hyllan.
+nåd,mercy,Han bad om nåd. / He asked for mercy.
+någon,someone / anyone,Är det någon hemma?
+någonsin,ever,Har du någonsin varit i Kina?
+någonting,something / anything,Vill du fråga någonting?
+något,something / anything / any,Vill du dricka något?
+några,some / any / a few,Har ni några lediga lägenheter?
+nödfall,emergency / emergencies,Ring 112 i nödfall.
+nödvändig,necessary,En nödvändig förändring.
+nödvändigtvis,necessarily,Det är inte nödvändigtvis fel.
+nöjd,satisfied,Varför blir hon aldrig nöjd? / Why she's never satisfied?
+nöje,pleasure,Det var ett nöje att träffa er.
+nöjesfält,amusement park,Vi åker till ett nöjesfält.
+nötkött,beef,Vi äter inte fläskkött eller nötkött.
+nötköttet,the beef,Nötköttet kommer från en lokal gård.
+och,and,Jag heter Sara och bor i Lund.
+också,also / too,Det är dyrare men också bättre.
+offer,victim,Ett offer för bedrägeri.
+officiell,official,En officiell förklaring.
+ofta,often,I min ungdom seglade jag ofta.
+oftare,more often,Vi borde ses oftare.
+oftast,usually / most often,Oftast går jag hem.
+okej,okay,Är det okej att leka här?
+oktober,October,Hon fyller år den sjunde oktober.
+olja,oil,Stek i lite olja.
+oljan,the oil,Häll oljan i pannan.
+olycka,accident,Man kan råka ut för en olycka.
+om,about / if,Vi pratar om vädret.
+omklädning,changing clothes,Vi har tio minuter för omklädning.
+omkring,around / about,Se dig omkring innan du går över gatan.
+område,area,Ett lugnt område nära stan.
+omöjlig,impossible,Det var en omöjlig uppgift.
+onsdag,Wednesday,Den åttonde maj är en onsdag.
+ont,pain / evil / ache,Det gör inte ont alls.
+orange,orange,En orange väska.
+ord,word / words,Skriv tre ord i varje ruta.
+ordbok,dictionary,Jag slog upp ordet i en ordbok.
+order,order / orders,Vi fick en order från vår kund.
+ordförande,chairperson,Välj en ny ordförande på nästa sammanträde.
+ordna sig,work out / be OK,Det kommer att ordna sig.
+organisation,organisation / organization,Hon jobbar i en internationell organisation. / She works in an international organization.
+orkar,has the energy,Hon orkar gå hem.
+orm,snake,En orm låg i gräset.
+oroa,worry someone,Det är lätt att oroa sig.
+oroa sig,worry,Det är lätt att oroa sig.
+oss,us,Han körde oss till flygplatsen.
+ost,cheese,De säljer bröd och ost.
+osten,the cheese,Jag skär osten med en osthyvel.
+osthyvel,cheese slicer,Jag skär osten med en osthyvel.
+osynlig,invisible,Gas kan vara osynlig. / Gas can be invisible.
+ovanlig,rare / unusual,En ovanlig men värdefull bok.
+palats,palace,En prins och en prinsessa bor i ett palats.
+pappa,dad / father,Barnet sprang till sin pappa.
+papper,paper,Jag behöver ett papper att skriva på.
+par,pairs / couple / pair,Jag köpte ett par nya byxor.
+paraply,umbrella,Behöver du ett paraply?
+park,park,En populär park för små barn.
+parti,party,Varje parti har en egen kandidat.
+pass,passport / passports,Jag glömde mitt pass hemma.
+passa,fit / pass / suit,Den borde passa dig.
+passande,suitable / appropriate,Det där är inte passande på ett möte. / That isn’t appropriate in a meeting.
+passar,fit / fits,En utbildning på deltid passar mig.
+passerar,passing / passes / pass,Ett flygplan passerar över huset.
+pasta,pasta,Pasta med kyckling och ost.
+pastan,the pasta,Vi serverar riset och pastan var för sig.
+pengar,money,Tid är viktigare än pengar.
+penna,pen / pencil,Får jag låna din penna?
+peppar,pepper,Smaka av med salt och peppar.
+per,per,Det kostar en krona per minut.
+perfekt,perfect / perfectly,En perfekt present.
+period,period,En kort period av lugn.
+perrong,platform,Vilken perrong går tåget från?
+person,person,Vi tar en person i taget.
+personal,staff,Vi söker mer personal.
+personlig,personal,Det är en personlig fråga.
+personlighet,personality / character,Hon har en stark personlighet.
+personnummer,personal identity number,Jag fyller i mitt personnummer.
+piano,piano,Han spelar piano.
+pilot,pilot,Jag vill bli pilot.
+pingvin,penguin,En pingvin kan inte flyga.
+pingvinen,the penguin,Pingvinen dyker efter fisk.
+pistol,pistol,Han hade en pistol i hölstret. / He had a pistol in the holster.
+pizza,pizza,Mums vilken god pizza!
+plan,plane / planes / plan,Har du en plan för helgen?
+planet,the plane / planet,Mars är en röd planet.
+plats,place / spot,Vill du byta plats med mig?
+plugga,study,Jag ska plugga svenska i kväll.
+pluggar,study / studies,Jag städar medan du pluggar.
+plus,plus,Tio plus elva är tjugoett.
+plånbok,wallet,En tjuv tog min plånbok.
+plötsligt,suddenly / sudden,Plötsligt blev det tyst.
+poesi,poetry,En samling poesi från Finland.
+pojkar,boys,Två flickor och tre pojkar spelar boll.
+pojke,boy,En pojke äter ett äpple.
+pojken,the boy,Pojken äter upp äpplet.
+pojkvän,boyfriend,Är det din pojkvän?
+Polen,Poland,Ska ni flyga till Polen?
+polis,police / police officer,Han blev stoppad av en polis.
+politik,politics,Vi brukar prata politik över en kopp kaffe.
+politiker,politicians / politician,En politiker med stor makt.
+pool,pool,Vi simmar i en pool.
+populär,popular,En populär park för små barn.
+potatis,potato / potatoes,Vi åt lax med kokt potatis.
+poäng,point / points,Ett spel där varje poäng räknas.
+prata,talk / speak,Vi brukar prata politik över en kopp kaffe.
+pratade,spoke / talked,Vi pratade om vädret.
+pratar,talks,Vi pratar ofta i telefon.
+pratat,spoken / talked,Vi har pratat om det.
+precis,just / exactly,Det är precis vad jag menar.
+present,present / gifts,Hon köpte en present till honom. / She bought him a present.
+presentation,presentation,Vi förbereder en presentation om svensk kultur.
+presentera,introduce,Får jag presentera vår nya medlem?
+presenterade,introduced,Jag presenterade min vän.
+presenterar,presents / introduces,Hon presenterar sig för klassen.
+presenterat,presented / introduced,Har ni presenterat ert förslag?
+president,president,Landet väljer en president i höst.
+press,press,Vi spelar bättre under press.
+prick,spot / dot / speck,Jag har en röd prick på armen. / I have a red spot on my arm.
+prins,prince,En prins och en prinsessa bor i ett palats.
+prinsessa,princess,En prins och en prinsessa bor i ett palats.
+privat,private,Det är privat egendom.
+problem,problem / problems,Våld löser inga problem.
+procent,percent,Räntan höjdes med två procent. / The interest rate was raised by two percent.
+produkt,product,Vårt varumärke syns på varje produkt.
+professionell,professional,Hon är professionell dansare.
+professor,professor,En professor från vår högskola höll en föreläsning.
+profil,profile,Jag har ändrat min profil.
+program,program,Jag laddade ner ett nytt program. / I downloaded a new program.
+projekt,project / projects,Vårt projekt börjar i mars.
+promenad,walk,Ska vi ta en promenad?
+prov,test / exam / exams,Jag blir nervös inför varje prov.
+präst,priest,Vår präst arbetar i en kyrka.
+publik,audience,De spelade en konsert inför publik.
+pulver,powder,Blanda lite pulver med vatten.
+på,on / at,Boken ligger på bordet.
+på väg,on the way,Hon är ständigt på väg.
+pågå,go on / last,Hur länge ska mötet pågå?
+påsk,Easter,Vi åker till familjen över påsk. / We visit the family over Easter.
+påträffa,come across,Här kan man påträffa flera arter av fåglar.
+påve,pope,De väljer en ny påve.
+påverka,affect,Du har en möjlighet att påverka.
+racket,racket,Jag behöver ett racket för att spela tennis.
+radio,radio,Jag hörde en sång på radio.
+rak,straight,Rita en rak linje.
+rakhyvel,razor,Jag behöver en ny rakhyvel.
+rapport,report,En rapport på tio sidor.
+rast,break,Vi tar rast efter lektionen.
+rea,sale,Butiken har rea i dag. / The store has a sale today.
+redan,already,Tolken är redan här / The interpreter is already herevarandra.
+redo,ready,Är du redo att gå?
+regering,government,Landets statsminister bildar en ny regering.
+region,region,En region med många sjöar.
+regn,rain,En regnbåge efter regn.
+regna,raining / rain / rains,Det har slutat regna.
+regnade,rained,Han lagade mat medan det regnade.
+regnar,rains / is raining / rain,Det regnar alltså stannar vi inne.
+regnat,rained,Det har regnat hela veckan.
+regnbåge,rainbow,En regnbåge efter regn.
+reklam,commercial / commercials,En nöjd kund är bra reklam.
+relation,relation / relationship,Vi har en god relation.
+religion,religion,Religion spelar stor roll. / Religion plays a big role.
+religiös,religious,En religiös högtid.
+ren,reindeer / clean,En ren betar på fjället.
+renen,the reindeer,Renen går i snön.
+repetera,rehearse / review,Bandet måste repetera före konserten.
+resa,trip,Jag har alltid velat resa till Japan.
+reser,travel / travelling / travels,Vi reser från Storbritannien till Nederländerna.
+respekt,respect,Vi har stor respekt för varandra.
+respektera,respect,Vi måste respektera deras val.
+respekterar,respect,Vi respekterar era beslut.
+restaurang,restaurant,Vi satt på en mysig restaurang.
+resultat,result / results,Jag fick ett bra resultat på mitt prov.
+resväska,suitcase,Min resväska är full.
+rik,rich,Han blev rik på sin idé.
+rikare,richer,Han blev rikare men sov sämre.
+riksdag,Riksdag / Swedish Parliament,Sveriges riksdag stiftar lagar.
+riktig,real,Hon fick en riktig överraskning.
+ring,call,Ring när du kommer fram.
+ringa,call / calling,Jag har försökt ringa dig.
+ringde,called / rang,Hon ringde så fort hon kunde.
+ringer,calls / ringing / call,I så fall ringer jag senare.
+ringt,called,Har någon ringt i dag?
+ris,rice,Köp lite ris och kött.
+riset,the rice,Vi serverar riset och pastan var för sig.
+risk,risk,Det finns alltid en risk. / There is always a risk.
+rita,draw,Kan du rita en häst?
+ritad,drawn,Kartan är ritad för hand. / The map is drawn by hand.
+ritar,draws,Hon ritar en katt.
+ro,peace / row,Jag behöver lite lugn och ro.
+rock,coat,En knapp saknas på min rock.
+rolig,fun / funny,Han berättar en rolig historia.
+roll,part / role,Det spelar ingen roll.
+Rom,Rome,Hon vill forska vid en akademi i Rom.
+roman,novel,Hon har skrivit en roman.
+ros,rose,Han gav mig en rosa ros.
+rosa,pink,Han gav mig en rosa ros.
+rum,room,Vi fick ett finare rum.
+rund,round,En rund scen mitt i salen.
+runt,around,Här svänger vägen runt en sjö.
+rygg,back,En tung väska kan skada din rygg.
+ryggsäck,backpack,Han tar med sig en ryggsäck.
+rysk,Russian,En rysk författare från Ryssland.
+Ryssland,Russia,En rysk författare från Ryssland.
+räcker,is enough / reaches,Det räcker för att täcka alla utgifter.
+räckte,was enough / sufficed,Pengarna räckte till en biljett.
+rädd,afraid,Var rädd om dig på resan.
+rädda,afraid (plural) / rescue,Barnen är rädda för hundar.
+räddar,saves / rescues / saving,Hjälmen räddar liv.
+rädsla,fear,Han darrade av rädsla.
+räkna,count,Kan du räkna till hundra?
+räknar,counting / counts / count,Han räknar sina pengar.
+ränta,interest,Vårt nya kontrakt ger oss lägre ränta.
+rätt,right / correct,Enligt min lärare är det rätt.
+rätta,correct,Kan du rätta min text?
+rättvis,fair,Domaren är rättvis.
+räv,fox,En räv jagar en kanin.
+råd,advice,Kan du ge mig ett råd?
+rådjur,roe deer,Vi såg ett rådjur vid vägen.
+rådjuret,the deer,Rådjuret står alldeles stilla.
+råka ut för,experience something unpleasant,Man kan råka ut för en olycka.
+rånad,robbed,Hon blev rånad på väg hem. / She was robbed on the way home.
+röd,red,Mars är en röd planet.
+rödvin,red wine,Ett glas rödvin till maten.
+rök,smoke,Jag känner lukten av rök.
+röst,voice,Jag känner igen din röst.
+rösta,vote,I en demokrati får vi rösta.
+sade,said / did say,Vad sade du?
+saga,fairytale / fairy tale,En häxa hjälper en trollkarl i min saga.
+sagt,said,Vad har han sagt till dig?
+sak,thing,Vi är överens om en sak.
+sakna,miss,Jag kommer att sakna dig.
+saknar,missing / lacks / lack,Hans historia saknar trovärdighet.
+saknat,missed,Jag har saknat dig.
+sallad,salad,Sköldpaddan äter sallad.
+salt,salt / salty,Smaka av med salt och peppar.
+saltet,the salt,Var är saltet?
+sambo,live-in partner,Har du träffat min sambo?
+same,Sámi person,Min farfar är same.
+sameting,Sámi parliament,Norge har ett sameting.
+samhälle,society,Ett öppet samhälle bygger på tillit.
+samisk,Sámi,Vi läser samisk litteratur.
+samling,collection,En samling poesi från Finland.
+samma,same / the same,Vi betalade samma summa.
+sammanlagt,a total of / in total,Det kostar sammanlagt 1000 kr. / It costs a total of 1000 SEK.
+sammanträde,meeting / session / assembly,Välj en ny ordförande på nästa sammanträde.
+samtal,conversation / call / calls,Vi hade ett långt samtal.
+samtidigt,at the same time / simultaneously,Vi kom fram samtidigt.
+sand,sand,Barnen leker i snö och sand.
+sann,true,En sann historia.
+sanning,truth,Är det sanning eller lögn?
+satt,was sitting / sat,Vi satt i skuggan av ett träd.
+sax,scissors,Har du en sax?
+scen,stage,En rund scen mitt i salen.
+schack,chess,Vem vinner i schack?
+se,see,För övrig information se vår hemsida.
+se upp,watch out / careful,Se upp för hunden!
+sedan,since,Vi bor ihop sedan i maj.
+seglar,go sailing / goes sailing,Vi seglar till Åland varje sommar.
+sekreterare,secretary / secretaries,Hon började sin karriär som sekreterare.
+sekund,second,Vänta en sekund.
+semester,vacation,De har åkt på semester.
+sen,late,Bussen är sen igen.
+senap,mustard,Vill du ha senap på din korv?
+senare,later,Sekreteraren kommer senare / The secretary will come later.
+sent,late,Nu är det för sent / Now it is too late.
+september,September,Min mormor fyllde sjuttio i september.
+ser,sees / looks,Jag ser dig.
+serverar,serves / serving,Vi serverar en vegetarisk lunch.
+service,service,Bra service är viktig för oss.
+servitör,waiter,En servitör kommer med en meny.
+ses,meet / be seen,Vi ses i morgon. / See you tomorrow.
+sett,seen,Har du sett den där filmen?
+sex,six / sex,Jag vaknar klockan sex.
+sextio,sixty,En timme har sextio minuter.
+sexton,sixteen,Festen börjar klockan sexton.
+sida,page / side,En sida fattas i boken.
+siffra,digit / figure,En siffra saknas i ditt nummer.
+sig,her / herself / himself,Hon presenterar sig för klassen.
+signal,signal,Vänta på min signal.
+sill,herring,Vi äter sill och knäckebröd till midsommar.
+simma,swim,Vem kan simma längst?
+simmade,was swimming / swam,Vi simmade i havet.
+simmande,swimming,En simmande säl dök upp nära stranden. / A swimming seal showed up near the beach.
+simmar,swims / swim,Han simmar varje lördag.
+simmat,swum,Har ni simmat över sjön?
+sin,his or her own (common gender),Hon letar efter sin telefon.
+sina,his or her own (plural objects),Hon tvättar sina händer.
+sist,last,När sågs vi sist?
+sista,last / final,Vad betyder sista ordet i denna mening?
+sitt,his or her own (neuter),Han läser sitt brev.
+sitta,sit,Du kan sitta var som helst.
+sittande,sitting,Jag har ett sittande jobb. / I have a sedentary job.
+sitter,sits,Det sitter en spindel i taket.
+situation,situation,Det var en svår situation.
+sju,seven,Kan du väcka mig klockan sju?
+sjuk,sick / ill,Jag stannar hemma när jag är sjuk.
+sjukdom,disease,Ett virus kan orsaka sjukdom.
+sjukhus,hospital,Hon åkte med ambulans till sjukhus.
+sjukskriven,on sick leave,Han är sjukskriven den här veckan.
+sjuksköterska,nurse,En sjuksköterska lade om mitt sår.
+sjunde,seventh,Hon fyller år den sjunde oktober.
+sjung,sing,Sjung en sång för oss.
+sjunga,sing,Du får gärna sjunga.
+sjunger,sings,Fågeln sjunger i ett träd.
+sjungit,sung,Har du sjungit i kör förut?
+sjuttio,seventy,Min mormor fyllde sjuttio i september.
+sjuttiotalet,the seventies,På sjuttiotalet bodde vi i Danmark.
+sjutton,seventeen / darn,Det är sjutton kilometer kvar.
+själ,soul,Musik för kropp och själ.
+själv,oneself / on one’s own,Jag kan göra det själv.
+självklar,obvious / natural,Det är en självklar rättighet.
+självklart,of course,Självklart får du följa med.
+självständig,independent,Hon är väldigt självständig.
+sjätte,sixth,Hon är gravid i sjätte månaden.
+sjö,lake,Vi tältar vid en sjö.
+sjöng,sang,Hon sjöng och jag hoppades att hon skulle fortsätta.
+ska,will / going to / should,Vi ska resa i morgon.
+skada,hurt / damage,En tung väska kan skada din rygg.
+skadad,injured / damaged,Bilen blev svårt skadad. / The car was badly damaged.
+skala,scale / peel,Skala potatisen först. / Peel the potatoes first.
+Skandinavien,Scandinavia,I Skandinavien ingår Sverige och Norge.
+skatt,tax / taxes,Hon betalar skatt i Sverige. / She pays taxes in Sweden.
+sked,spoon,Ät med en sked.
+skepp,ship,Ett skepp kom in i hamnen.
+skicka,send,Kan du skicka sockret?
+skickar,sends / send / sending,Jag skickar breven i dag.
+skickat,sent,Har du skickat ett brev?
+skjorta,shirt,Min skjorta är smutsig.
+sko,shoe,Hon tappade sin sko.
+skog,forest,En tät skog.
+skola,school,Vår skola vann en tävling i dans.
+skratt,laughter,Ett gott skratt förlänger livet.
+skratta,laugh / laughing,Hon har humor och vågar skratta åt sig själv.
+skrattar,laughs,Barnet gråter men pappan skrattar.
+skrev,wrote,Han skrev ett brev.
+skriv,write,Skriv en bokstav i varje ruta.
+skriva,write / writing,Kan du skriva ditt telefonnummer?
+skriva under,sign,Kan du skriva under här?
+skrivbord,desk,Vilka mått har ditt skrivbord?
+skriver,writes,Min syster skriver en novell.
+skriver under,signs / sign / signing,Jag skriver under kontraktet. / I am signing the contract.
+skrivit,written,Hon har skrivit en roman.
+skrämmande,scary,En skrämmande historia om en ande.
+skugga,shadow,Ett träd ger skugga åt bänken.
+skuld,debt,Jag har betalat min skuld.
+skulle,would / was going to,Jag trodde att det skulle regna i dag. / I thought it would rain today.
+skulle vilja,would like,Jag skulle vilja beställa en kaffe.
+skurit,cut,Jag har skurit mig på en kniv.
+skyndar sig,hurries / hurry / hurrying,Hon skyndar sig till jobbet.
+skär,cuts,Han skär en tomat i skivor.
+skära,cut / pink,Kan du skära brödet?
+skärm,screen,Min dator har en stor skärm.
+skärp,belt / belts,Ett skärp till mina byxor.
+skådespelare,actor,En norsk artist och en finländsk skådespelare.
+skådespelerska,actress,En berömd skådespelerska.
+skål,bowl / cheers,En skål av metall.
+skåp,cabinet / cupboard,Ett låst skåp.
+sköldpadda,turtle / tortoise,En sköldpadda kan leva länge.
+sköldpaddan,the turtle / the tortoise,Sköldpaddan äter sallad.
+sköldpaddor,turtles / tortoises,Jag räknar fyra ankor och två sköldpaddor.
+sköldpaddorna,the turtles / the tortoises,Sköldpaddorna och ankorna simmar i dammen.
+slips,tie,Han bär en röd slips.
+slott,castle,En allé leder fram till ett slott.
+slut,over / end / ending,Ett långt krig tog slut.
+sluta,stop / quit,Kan ni sluta prata en stund?
+slutade,stopped / quit,Jag slutade klockan fem.
+slutar,stops / finishes,När slutar du i dag?
+slutat,stopped / quit,Det har slutat regna.
+slutsats,conclusion,Min slutsats är att vi måste vänta. / My conclusion is that we have to wait.
+slå,beat / hit,Kan du slå på radion?
+smal,thin / slim / narrow,En smal väg genom skogen.
+smart,smart,Vilken smart lösning!
+smutsig,dirty,Min skjorta är smutsig.
+smärta,pain / ache,Jag kände en skarp smärta i min fot.
+små,small / little,En populär park för små barn.
+smör,butter,Kakan är bakad med smör.
+smörgås,sandwich,Varsågod och ta en smörgås.
+smörgåsar,sandwiches,Vi lägger smörgåsar på två tallrikar.
+smörgåsarna,the sandwiches,Smörgåsarna är redan klara.
+smörgåsbord,smorgasbord / smorgasbords,De serverade ett stort smörgåsbord. / They served a large smorgasbord.
+smörgåsen,the sandwich,Jag tar med smörgåsen.
+snabb,fast,Vi växlade en snabb blick.
+snaps,schnapps / snaps,Han tog en snaps till sillen. / He had a schnapps with the herring.
+snart,soon,Vi ses snart!
+snygg,good-looking,Vilken snygg skjorta!
+snäll,friendly / kind / nice,Du är så snäll.
+snälla,please / kind (plural),"Snälla, hjälp mig!"
+snö,snow,Barnen leker i snö och sand.
+snöa,to snow,Det börjar snöa igen.
+snöre,string,Knyt ett snöre runt paketet.
+socker,sugar,Börja med att blanda mjöl och socker.
+sockret,the sugar,Kan du skicka sockret?
+soffa,sofa / couch,En lampa bredvid en soffa.
+sol,sun,I juni har vi mycket sol.
+soldat,soldier,En soldat står på vakt.
+som,as / like / who,Hon arbetar som tolk.
+sommar,summer,Vi seglar till Åland varje sommar.
+son,son,Min son är nitton år.
+soppa,soup / broth,Ät upp din soppa.
+soppan,the soup,Smaka på soppan.
+sorg,sorrow,Hon känner både sorg och ilska.
+sorglig,sad,En sorglig film.
+sort,kind,Vilken sort vill du ha?
+sov,slept,Barnet sov på mitt bröst.
+sova,sleep,Jag kan inte sova.
+sovande,sleeping,Barnet låg sovande i vagnen. / The child was sleeping in the stroller.
+sover,sleeps,Ett spädbarn sover i vagnen.
+sovit,slept,Jag har sovit dåligt.
+sovrum,bedroom,Jag har en garderob i mitt sovrum.
+Spanien,Spain,Jag flög till Spanien.
+spara,save / keep,Vi måste spara pengar.
+sparka,kick,Kan du sparka bollen hit?
+spegel,mirror,En rund spegel på väggen.
+spel,play / game / gambling,Ett spel där varje poäng räknas.
+spela,play / playing,Vilket instrument vill du spela?
+spelar,plays,Vi spelar ishockey på sjön.
+spelare,player / players,Vårt lag har en ny spelare.
+spindel,spider,Det sitter en spindel i taket.
+spindeln,the spider,Spindeln har åtta ben.
+sport,sport / sports,Vilken sport tycker du om?
+sprang,ran,Barnet sprang till sin pappa.
+spring,run,Spring så fort du kan.
+springa,run,Han gillar att springa.
+springande,running,Han kom springande till bussen. / He came running to the bus.
+springer,runs,Hästarna springer över ängen.
+språk,language,Vilka språk talar du?
+spädbarn,baby,Ett spädbarn sover i vagnen.
+spåra,track,Kan vi spåra paketet?
+spöke,ghost,Det sägs att ett spöke finns här. / It is said that a ghost is here.
+stad,city / town,Stockholm är en vacker stad.
+stanna,stay / stop / remaining,Vi kan inte tvinga honom att stanna.
+stannade,stopped / stayed,Bussen stannade här i morse.
+stannar,stays / stops,Jag stannar eftersom jag är sjuk.
+stannat,stopped / stayed,Hade du stannat om jag hade frågat?
+stark,strong / spicy,En stark kopp kaffe.
+starka,strong (plural),Starka vindar väntas i natt.
+starta,begin / start,Kan du starta motorn?
+stat,state,Varje stat har sina egna lagar.
+station,station,Vi ses vid närmaste station.
+statsminister,Prime Minister,Landets statsminister bildar en ny regering.
+stavas,be spelled,Hur stavas ditt namn?
+steg,step,Jag tar ett steg i taget.
+sten,stone,Jag satt på en sten vid en äng.
+stil,style,Modern konst är inte min stil.
+stjäla,steal,Att stjäla är att begå ett brott.
+stjärna,star,En döende stjärna lyser starkt.
+stod,was / were / stood,Han stod på ett ben.
+stol,chair,Ställ en extra stol vid bordet.
+stoppa,stop,Vi måste stoppa bilen.
+stoppad,stopped,Han blev stoppad av en polis.
+stoppas,be stopped / is stopped,Projektet kan stoppas. / The project can be stopped.
+stor,big,Vi har stor respekt för varandra.
+Storbritannien,Great Britain,Vi reser från Storbritannien till Nederländerna.
+storlek,size,Har ni den i en annan storlek? / Do you have it in another size?
+stort,big (neuter),Hur stort är vårt universum?
+strand,beach,Vi går längs en strand.
+strategi,strategy,En global marknad kräver en tydlig strategi.
+strejk,strike,Tågen stod stilla på grund av en strejk. / The trains were stopped because of a strike.
+strumpa,sock,Var är min andra strumpa?
+stränder,beaches,En lång kust med fina stränder.
+student,student,Jag är student och vill bli advokat.
+studera,study,När började du studera?
+studerar,studies / study / studying,Jag studerar fransk litteratur.
+studie,study,Skolan genomför en studie.
+stugor,cottages,Vi hyr ut två stugor.
+stulen,stolen,Min cykel blev stulen utanför stationen. / My bike was stolen outside the station.
+stund,while,Vill du blunda en stund?
+styrelse,board,Vår styrelse har antagit en ny budget.
+styrka,strength,Det krävs styrka för att lyfta lådan.
+städar,cleans / clean / cleaning,Jag städar medan du pluggar.
+städer,towns / cities,Två stora städer i Europa.
+ställ,put / set,Ställ en extra stol vid bordet.
+ställa,put,Får jag ställa en fråga?
+ställde,put,Hon ställde en fråga.
+ställe,spot / place,Ett mysigt ställe vid havet.
+ställer,put / puts / sets,Hon ställer en fråga.
+stämma,be correct / match,Kan det verkligen stämma?
+stämmer,is correct / are correct,Det stämmer bra.
+ständigt,constantly / all the time / always,Hon är ständigt på väg.
+stänga,close,Vi behöver stänga dörren / We need to close the door.
+stängd,closed,Butiken är stängd på söndagar. / The store is closed on Sundays.
+stängde,closed,Butiken stängde tidigt.
+stänger,close / closes,När stänger ni i dag?
+stängt,closed,Har du stängt ditt fönster?
+stå,stand,Vi får stå på bussen.
+står,stands,Rådjuret står alldeles stilla.
+stått,stood,Vi har stått här länge.
+stöld,theft,Hon anmälde en stöld.
+större,bigger / larger,De vill ha en större lägenhet.
+störst,biggest,Vilken ö är störst?
+stötta,support,Hur kan jag stötta dig?
+stöttade,supported,Han stöttade oss när vi förlorade.
+stöttar,supports,Hon stöttar sin familj.
+summa,sum,Vi betalade samma summa.
+sur,mad / grumpy / sour,Citronen är sur.
+surströmming,fermented herring,Har du smakat surströmming?
+svag,weak,Jag känner mig svag.
+svans,tail,En tiger har lång svans.
+svar,answer / answers,De kommer att kräva ett svar.
+svara,answer / answering,Jag ska försöka svara senare.
+svarade,answered,Hon frågade och jag svarade.
+svarar,answer / answers / answering,Han svarar när jag frågar.
+svart,black,Ett hus med svart tak.
+svarta,black,Vita skor och svarta strumpor.
+svensk,Swedish / Swede,En svensk flagga i trädgården.
+svenska,Swedish,Han vill förbättra sin svenska.
+Sverige,Sweden,Sverige importerar kaffe.
+svettas,sweat / sweating,Man börjar svettas när man tränar.
+svängde,turned,Vi svängde till höger.
+svänger,turns / turning / turn,Här svänger vägen runt en sjö.
+svår,difficult / hard / bad,Det var en svår situation.
+svårare,more difficult / harder,Det är svårare än jag trodde.
+svårighet,difficulty,Du förstår utan svårighet / You understand without difficulty.
+syfte,purpose,Vad har ni för syfte?
+syftet,the purpose,Vad är syftet med resan?
+symbol,symbol,Duvan är en symbol för fred.
+syn,sight / vision,Min syn blir bättre med glasögon.
+syskon,sibling / siblings,Min farbror och min faster är syskon.
+system,system,Vi testar ett nytt system.
+syster,sister,Hon är lika lång som sin äldre syster.
+systrar,sisters,Jag har två systrar men inga bröder.
+säga,say,Vad vill du säga?
+säga upp,cancel / terminate,Jag vill säga upp mitt avtal.
+säger,say / says,Vad säger du?
+säker,sure / safe / certain,Är du säker på det?
+säkerhet,security / safety,För din egen säkerhet ska du sitta kvar.
+säkert,safely / surely,Kör säkert på vägen hem.
+sälj,sell,Sälj inte huset.
+sälja,sell,Vi bestämde oss för att sälja bilen.
+säljer,sells,De säljer bröd och ost.
+sällan,rarely / seldom,Laget förlorar sällan.
+sämre,worse,Han blev rikare men sov sämre.
+sämst,worst,Vem sjunger sämst?
+säng,bed,Jag ligger i min säng.
+särskild,special / particular,Har du en särskild anledning?
+särskilt,especially,Det var faktiskt inte särskilt dyrt.
+sätt,way / manner,Det finns flera sätt att lösa problemet.
+så,as / so / such,Så fungerar det i praktiken.
+så fungerar det,that's how it works,Så fungerar det i praktiken.
+sådan,such,Båda vill ha en sådan bil.
+såg,saw,Vi såg ett rådjur vid vägen.
+såklart,of course,Du får såklart följa med.
+sålde,sold,Hon sålde sitt hus.
+sålt,sold,Har de sålt sin bil?
+sång,song,En finsk sång om vintern.
+sår,wound,En sjuksköterska lade om mitt sår.
+sås,sauce,Vi gör en sås av hallon.
+söder,south,Vi bor söder om stan.
+sömn,sleep,Vår hjärna behöver sömn.
+söndag,Sunday,När stänger ni på söndag?
+sönder,broken / torn / in pieces,Min telefon gick sönder.
+söner,sons,Vi har två döttrar och tre söner.
+söt,sweet / cute,Jordgubben är söt.
+ta,take,Jag måste ta bussen i dag.
+ta av,take off,Du kan ta av dig jackan här.
+tack,thanks / thank you,Tack för hjälpen! / Thanks for your help!
+tack så mycket,thank you very much,Tack så mycket för presenten!
+tacka,thank,Jag vill tacka dig för hjälpen.
+tackade,thanked,Vi tackade för maten.
+tackar,thanks,Hon tackar för maten.
+tagit,taken,mina föräldrar har tagit min säng / my parents have taken my bed.
+tak,roofs / roof / ceiling,Ett hus med svart tak.
+tal,speech,Hon höll ett kort tal på festen. / She gave a short speech at the party.
+tala,speak,Kan du tala lite långsammare?
+talade,spoke,Vi talade engelska.
+talande,revealing / telling,En talande bild av vår tid.
+talar,speaks,Han talar fyra språk.
+tallrik,plate,En röd kräfta på min tallrik.
+tallrikar,plates,Vi lägger smörgåsar på två tallrikar.
+tallrikarna,the plates,Kockarna diskar tallrikarna.
+tand,tooth,Min son tappade sin första tand.
+tandborste,toothbrush,Ta med tandborste och tandkräm.
+tandkräm,toothpaste,Ta med tandborste och tandkräm.
+tankar,thoughts,Hon skriver ner sina tankar.
+tanke,thought,Vilken fin tanke!
+tappa,drop / lose,Var försiktig så att du inte råkar tappa glaset.
+tappade,dropped / lose / lost,Min son tappade sin första tand.
+tappar,loses / lose / drops,Tappar du ofta kontroll över tiden?
+tappat,lost,Jag har tappat min telefon.
+tar,takes,Vi tar tåget till Köpenhamn.
+tar med sig,brings / bring,Han tar med sig en ryggsäck.
+tar på sig,puts on,Han tar på sig en grå kostym.
+tavla,painting / board,En konstnär visar sin senaste tavla.
+taxi,taxi,Hon hoppade in i en taxi.
+te,tea,Vill du ha te eller kaffe? / Would you like tea or coffee?
+teater,theater,Vi går på teater i kväll.
+teckning,drawing,Jag fick en teckning av min dotter.
+teet,the tea,Jag brände min tunga på teet.
+teknik,technology / technique,Hon jobbar med teknik och innovation. / She works with technology and innovation.
+teknologi,technology,Modern teknologi gör jobbet enklare. / Modern technology makes the job easier.
+telefon,telephone / phone,Jag har tappat min telefon.
+telefonnummer,phone number,Kan du skriva ditt telefonnummer?
+temperatur,temperature,Vi ska mäta vattnets temperatur.
+tennis,tennis,Jag behöver ett racket för att spela tennis.
+teori,theory,Jag vill testa en teori.
+tid,time,Har du tid i morgon?
+tidig,early,Vi tog en tidig buss.
+tidigare,earlier,Jag gick hem tidigare i dag.
+tidigt,early,För att undvika kö åker vi tidigt.
+tidning,newspaper / magazine,Hon arbetar som journalist på en tidning.
+tidningar,newspapers / magazines / papers,Gamla tidningar kan återvinnas.
+tidningarna,the newspapers,Kvinnorna läser tidningarna.
+tidningen,the newspaper,Vad står det i tidningen?
+tiger,tiger,En tiger har lång svans.
+till,to / for / into,Är du inbjuden till festen?
+till exempel,for example,"Jag gillar bär, till exempel hallon."
+till höger,to the right / on the right,Vi svängde till höger.
+till och med,even,Han talar till och med svenska / He even speaks Swedish.
+till vänster,to the left / on the left,Åk till vänster efter bron.
+tillbaka,back,Jag kommer tillbaka snart. / I will come back soon.
+tillbringar,spend / spends,De tillbringar varje sommar i Grekland.
+tillgänglig,available,Är du tillgänglig i morgon?
+tillgång,access / asset,Vi har tillgång till samma nätverk.
+tillhör,belongs to / belong to,Vem tillhör den här väskan?
+tillräckligt,enough,Han har tillräckligt med böcker / He has enough books.
+tills,until,Vänta tills jag kommer.
+tillsammans,together,De levde tillsammans i många år.
+tillstånd,permit / permission,Du behöver tillstånd för att bygga här.
+tillverka,produce,De ska tillverka egna kläder.
+tillverkad,produced / manufactured / made,Den är tillverkad i Tyskland. / It is made in Germany.
+tillverkar,produces / produce,De tillverkar skor i Italien.
+tillämpa,apply,Kan du tillämpa regeln här?
+tillåta,allow,De vill tillåta hundar på tåget.
+tillåtelse,permission,Be om tillåtelse först.
+timme,hour,En timme har sextio minuter.
+tio,ten,Vi har känt varandra i tio år.
+tisdag,Tuesday,Vi fortsätter på tisdag.
+titta,look / watch,Vi kan titta på tv.
+tittade,looked / looked at / watched,Vi tittade på när de dansade.
+tittar,looks / watches,Vi tittar på tv.
+tittar på,looking / watches,Vi tittar på tv.
+tjej,girl / girlfriend,En kille och en tjej spelar fotboll.
+tjock,fat / thick,En tjock bok om djur.
+tjugo,twenty,Fyrtio minus tjugo är tjugo.
+tjugoett,twenty one,Tio plus elva är tjugoett.
+tjugofem,twenty-five,Jag fyller tjugofem på fredag.
+tjugofyra,twenty-four,Tretton plus elva är tjugofyra.
+tjuv,thief,En tjuv tog min plånbok.
+tjänst,favor / service / duty,Kan jag be dig om en tjänst?
+tog,took,Resan tog en dryg timme.
+tolk,interpreter,Vi behöver en tolk.
+tolv,twelve,Klockan är snart tolv.
+tom,empty / tom,Min kopp är tom.
+tomat,tomato,En mogen tomat.
+tomaten,the tomato,Skär tomaten i skivor.
+tomte,Christmas elf / Santa Claus,På julafton klär pappa ut sig till tomte.
+torg,square / squares,Det är mycket folk på vårt torg.
+torka,dry / wipe,En slät yta är lätt att torka av.
+torkade,dried,Han torkade bordet med en handduk.
+torkar,dry / is drying / dries,Hon tvättar och torkar håret.
+torn,tower / towers,En hög byggnad med två torn.
+torr,dry,Min hud är torr på vintern.
+torsdag,Thursday,Vi har idrott på torsdag.
+tradition,tradition,Det har blivit en tradition.
+traditionell,traditional,En traditionell svensk måltid.
+tre,three,Skriv tre ord i varje ruta.
+tredje,third,Jag kom på tredje plats.
+trend,trend,Är det här en ny trend?
+trettio,thirty,En halv timme är trettio minuter.
+tretton,thirteen,Tretton plus elva är tjugofyra.
+trevlig,pleasant / nice,Tack för en trevlig kväll.
+trivas,feel at home / thrive,Jag tror att du kommer att trivas.
+trivs,like / enjoy,Jag trivs i min nya klass.
+tro,faith / believe / belief,Jag kan knappast tro det.
+trodde,thought / believed,Det är svårare än jag trodde.
+troligtvis,probably,Vi kommer troligtvis i morgon.
+troll,troll / trolls,Hon ritade en ängel och ett troll.
+trollkarl,wizard,En häxa hjälper en trollkarl i min saga.
+tror,believe / believes / think,Jag tror du kommer att gilla den.
+trots,despite,Jag förstår trots din förklaring inte varför.
+trovärdighet,credibility,Hans historia saknar trovärdighet.
+trumma,drum,Han spelar trumma i ett band.
+tryckas,be printed,Affischerna ska tryckas i morgon. / The posters will be printed tomorrow.
+tryckt,printed,Boken är tryckt i Sverige. / The book is printed in Sweden.
+trygg,safe / secure,Här känner jag mig trygg.
+trä,wood,Huset är byggt av trä.
+träd,tree / trees,Vi satt i skuggan av ett träd.
+trädgård,garden / yard,En igelkott i vår trädgård.
+träffa,meet / see,Det var ett nöje att träffa er.
+träffas,meet / meeting,Vi träffas efter jobbet.
+träffat,met,Har du träffat min sambo?
+träna,train / exercise / work out,Vi ska träna i morgon.
+tränar,work out / works out / practice,Man börjar svettas när man tränar.
+tränare,coach / trainer,Vår tränare spelade basket i USA.
+tråkig,boring,Vilken tråkig lektion.
+tröja,sweater / sweatshirt,En lila kjol och en brun tröja.
+trött,tired,Min bror känner sig trött.
+trötta,tired (plural),Alla var trötta efter resan.
+tröttare,more tired,Min yngre bror är tröttare än jag.
+tung,heavy,En tung väska kan skada din rygg.
+tunga,tongue,Jag brände min tunga på teet.
+tunnelbana,subway,Vi åker tunnelbana till jobbet.
+tur,turn,Vi har haft tur.
+tur och retur,round trip,Vi bokade tur och retur till Kiruna.
+turist,tourist,En amerikansk turist på en internationell konferens.
+turnering,tournament,Nästa turnering är i december.
+tusen,thousand / a thousand,Flera tusen lärare gick ut i strejk.
+tusentals,thousands / thousands of,Tusentals fåglar flyger söderut.
+tv,television / TV,Vi kan titta på tv.
+tvilling,twin,Min kusin har en tvilling.
+tvinga,force / make,Vi kan inte tvinga honom att stanna.
+tvingat,forced,Ingen har tvingat mig.
+tvungen,obliged / forced,Jag var tvungen att gå.
+tvättar,washes,Hon tvättar och torkar håret.
+tvättat,washed,Jag har tvättat alla lakan.
+två,two,Vi har vunnit två gånger.
+tvål,soap,Tvätta händerna med tvål.
+tvåspråkig,bilingual,Min dotter är tvåspråkig.
+tycka,think / have an opinion,Hon verkar tycka om att laga mat.
+tycka om,like,Hon verkar tycka om att laga mat.
+tycker,think / thinks / do think,Vilken sport tycker du om?
+tycker om,like / likes,Hon tycker om att bada.
+tyckte om,liked,Hon tyckte om att dansa.
+tydligt,clearly / clear,Tala långsamt och tydligt.
+tyg,fabric / cloth,Hon klipper en bit tyg.
+typ,type,Vilken typ av musik gillar du?
+tysk,German,Jag såg en dansk film på en tysk kanal.
+Tyskland,Germany,En affärsresa till Tyskland.
+tyst,quiet,Plötsligt blev det tyst.
+täcka,cover,Det räcker för att täcka alla utgifter.
+täcke,blanket,Jag tänker köpa ett nytt täcke.
+tältar,go camping / goes camping,Vi tältar vid en sjö.
+tänk,think,Tänk på vad du säger.
+tänka,think,Låt mig tänka en stund.
+tänker,thinks / intends,Jag tänker köpa ett nytt täcke.
+tänkt,thought,Vad har du tänkt göra?
+tänkte,thought,Jag tänkte på dig.
+tävling,contest,Vår skola vann en tävling i dans.
+tå,toe,Jag slog min tå i en stol.
+tåg,train,Vi tar ett tåg till Göteborg.
+tåget,the train,När går tåget till Lund?
+tår,toes / tear,En tår föll på min kind.
+tårta,cake,Vi bakar en tårta.
+törstig,thirsty,Jag är törstig efter träningen.
+uggla,owl,En uggla sitter i trädet.
+undantag,exception / exceptions,Vi gör ett undantag i dag.
+under,under / during / underneath,Vi spelar bättre under press.
+underbar,wonderful,Vi hade en underbar kväll.
+underskrift,signature,Jag behöver din underskrift på blanketten. / I need your signature on the form.
+undervisa,teach,Hon vill undervisa i kemi.
+undervisar,teaches / teach,Hon undervisar i engelska.
+undervisning,education / training / teaching,Vårt mål är bättre undervisning.
+undrar,wonder / wonders,Jag undrar varför.
+undvika,avoid,För att undvika kö åker vi tidigt.
+ung,young,En ung forskare kan upptäcka något nytt.
+ungdom,youth,I min ungdom seglade jag ofta.
+ungefär,approximately / about,Det tar ungefär en timme.
+union,union,De bildade en union.
+universitet,university,Hon läser vid Lunds universitet.
+universum,the universe,Hur stort är vårt universum?
+upp,up,Vad gör vi om han inte dyker upp?
+uppe,up,Han är redan uppe.
+uppför,up / uphill,Bilen kör uppför en brant backe.
+uppgift,task / assignment,Jag har en uppgift till i morgon. / I have an assignment due tomorrow.
+upplevelse,experience / impression,Resan blev en fin upplevelse.
+uppmärksamhet,attention,Tack för er uppmärksamhet.
+uppnå,achieve,Vad vill du uppnå?
+upprepa,repeat,Kan du upprepa frågan?
+uppsats,essay / paper,En elev i min klass skrev en uppsats om kunskap.
+uppskatta,appreciate,Jag skulle uppskatta din hjälp.
+upptagen,busy / taken,Är du upptagen just nu?
+upptäcka,discover,En ung forskare kan upptäcka något nytt.
+upptäckt,discovered / discovery,Vad har ni upptäckt?
+uppäten,eaten,Kakan var redan uppäten när jag kom. / The cake was already eaten when I arrived.
+ur,from,Ta ut nyckeln ur låset.
+ursprung,origin,Ordet har latinskt ursprung.
+ursäkta,excuse me,"Ursäkta, var är stationen?"
+ursäkta mig,excuse me,"Ursäkta mig, är den här platsen ledig?"
+ut,out,Han klädde ut sig till viking.
+utan,without / but,Ingen kan leva utan vatten.
+utanför,outside,Vi ses utanför mataffären.
+utbildning,training / education,En utbildning på deltid passar mig.
+ute,outside / out,Barnen har lekt ute hela dagen.
+utflykter,outings,Vi gör ofta utflykter.
+utforska,explore,Vi ska utforska staden.
+utgång,exit,Var finns närmaste utgång?
+utifrån,from outside / based on,Vi hör röster utifrån.
+utmärkt,excellent,Fisken var däremot utmärkt.
+utom,except,Alla utom han vill gå till kyrkan / Everyone except him wants to go to church.
+utomlands,abroad,Har du bott utomlands?
+utrustning,equipment,Vi hyr all utrustning.
+utrymme,space,Vi behöver mer utrymme.
+utsikt,view,En överraskande vacker utsikt.
+uttal,pronunciation,Jag vill förbättra mitt uttal.
+utveckla,develop,Vi vill utveckla vår idé.
+utvecklat,developed,De har utvecklat en ny metod.
+vacker,beautiful,En överraskande vacker utsikt.
+vackrare,prettier / more beautiful,Utsikten är vackrare här.
+vackrast,most beautiful / prettiest,Här är det vackrast i augusti.
+vad,what,Vad heter din hund?
+vad heter du,what is your name?,Hej! Vad heter du?
+vad kostar det,how much does it cost?,Vad kostar det att hyra en cykel?
+vaken,awake,Ett irriterande ljud höll mig vaken.
+vakna,wake up,Jag vill vakna tidigt i morgon.
+vaknar,wakes up / wake up,Jag vaknar och duschar.
+vakt,guard,En soldat står på vakt.
+val,choice / election / whale,Det är ditt val.
+valde,chose,Jag valde att studera svenska / I chose to study Swedish.
+valt,chosen,Jag har valt en kurs i filosofi.
+valuta,currency,De använder en annan valuta där. / They use a different currency there.
+vanlig,common / usual,En vanlig vardag.
+vanligare,more common,Det blir allt vanligare.
+vanligt,usual / common / ordinary,Allt är som vanligt.
+vanligtvis,usually / normally,Jag går vanligtvis till jobbet.
+vann,won,Vår skola vann en tävling i dans.
+vapen,weapon,Polisen hittade ett vapen i bilen. / The police found a weapon in the car.
+var,where / was / were,Var ligger biblioteket?
+var rädd om dig,take care of yourself,Var rädd om dig på resan.
+var som helst,anywhere,Du kan sitta var som helst.
+vara,be,Jag vill vara hemma i kväll.
+varandra,each other,Vi hjälper varandra.
+vardag,working day / work day / workday,En vanlig vardag.
+varför,why,Han förklarade varför han var sen.
+varg,wolf,Vi såg en varg i skogen.
+varit,been,Har du någonsin varit i Kina?
+varje,every,Spara varje dokument för sig.
+varken,neither,Jag har varken tid eller pengar.
+varm,warm / hot,En varm kopp te.
+varmare,warmer,Det blir varmare på dagen och kallare på natten.
+varmast,warmest,När är det varmast här?
+varna,warn,Jag vill varna dig för trafiken.
+vars,whose,En vän vars far är läkare.
+varsågod,here you are / you’re welcome,"Varsågod, här är din biljett."
+vart,where / where to,Vart ska vi åka?
+varumärke,brand,Vårt varumärke syns på varje produkt.
+vass,sharp,En vass sax.
+vatten,water,Koka upp vatten i en kastrull.
+vattenfall,waterfall / waterfalls,Vi såg ett vattenfall i Norge.
+vattenflaska,water bottle,Hon har med sig en vattenflaska.
+vattnet,the water,Vattnet är lagom varmt.
+vecka,week,Vi ses inom en vecka.
+vegetarian,vegetarian,Jag är vegetarian.
+vegetarisk,vegetarian,Vi serverar en vegetarisk lunch.
+velat,wanted,Jag har alltid velat resa till Japan.
+vem,who / whom,Vem har tagit min cykel?
+vem som helst,anybody / anyone,Vem som helst kan vara med.
+vems,whose,Vems cykel är det?
+verkade,seemed,Det verkade som om ingen fanns där.
+verkar,seem / seems,Allt verkar annorlunda nu.
+verkligen,really,Jag tycker verkligen om min chef / I really like my boss.
+verklighet,reality,Min dröm blev verklighet.
+version,version,En ny version med enklare design.
+vet,know / knows,Du kan inte förutsätta att alla vet det.
+veta,know,Jag vill veta allt.
+vetat,known,Jag har alltid vetat det.
+vetenskap,science,"Det handlar om vetenskap, inte tyckande. / It’s about science, not opinions."
+vi,we,Vi ses på fredag.
+vi ses,see you,Vi ses vid Malmö station.
+vid,by / at / on,Alla var närvarande vid mötet.
+vidare,further / onward,Vi åker vidare efter lunch.
+viking,Viking,Han klädde ut sig till viking.
+vikt,weight,Kontrollera vikt och mått innan du skickar paketet. / Check the weight and dimensions before you ship the parcel.
+viktig,important,Bra service är viktig för oss.
+viktigare,more important,Tid är viktigare än pengar.
+viktigast,most important,Vad är viktigast för dig?
+vila,rest,Vi behöver vila lite.
+vilade,rested,Han vilade efter maten.
+vilar,resting / rest / rests,Vi vilar en stund.
+vilja,want,Jag skulle vilja beställa en kaffe.
+vilka,which / what / who,Vilka mått har ditt skrivbord?
+vilken,which / what,Vilken trevlig överraskning!
+vilket,which / what,Vilket material är stolen gjord av?
+vill,want / wants,Hon vill lära sig svenska.
+ville ha,wanted,Han ville ha mer mjölk.
+vin,wine,Varje gäst får ett glas vin.
+vind,wind,En kall vind blåser från havet.
+vinet,the wine,Vinet är från Frankrike.
+vinge,wing,En fjäril med en skadad vinge.
+vinna,win,De hoppas vinna nästa match.
+vinner,wins / win / winning,Vem vinner i schack?
+vinst,profit / gain,Företaget gjorde stor vinst. / The company made a big profit.
+vinter,winter,En vinter i Österrike.
+virus,virus,Ett virus kan orsaka sjukdom.
+visa,show,Kan du visa vägen?
+visade,showed,Han visade mig sin nya bil.
+visar,shows,Vilken kanal visar nyheter nu?
+visste,knew,Jag antog att du visste det.
+vit,white,En vit gardin framför fönstret.
+vita,white,Vita skor och svarta strumpor.
+vitlök,garlic,Såsen innehåller vitlök.
+vitt,white,En grön matta på ett vitt golv.
+volleyboll,volleyball,Vi såg en match i volleyboll.
+volym,volume,Högtalaren spelar på låg volym.
+vore,would be / were,Det vore bra om du kom. / It would be good if you came.
+vulkan,volcano,Island har mer än en vulkan.
+vunnit,won / gained,Vi har vunnit två gånger.
+vuxen,adult,Varje barn måste ha en vuxen med sig.
+vykort,postcard,Jag skickade ett vykort från Spanien. / I sent a postcard from Spain.
+väcka,wake (somebody) up,Kan du väcka mig klockan sju?
+väder,weather,Vilket fint väder!
+väg,way / road,En smal väg genom skogen.
+vägbeskrivning,directions,Kan du skicka en vägbeskrivning?
+vägg,wall,Vi målar en vägg i taget.
+väl,well,Du kommer väl på lördag?
+väldigt,very,Hon är väldigt självständig.
+välj,choose (imperative),Välj en aktivitet för varje grupp.
+välja,choose / elect,Det är svårt att välja.
+väljer,chooses,De väljer en ny påve.
+väljs,is elected / are elected,En ny ordförande väljs i dag. / A new chairperson is elected today.
+välkommen,welcome,Välkommen till Sverige!
+vän,friend,Min bästa vän bor i Lund.
+vänlig,friendly,En vänlig granne hjälpte mig.
+vänligen,kindly / please,Stäng vänligen dörren.
+vänster,left,Åk till vänster efter bron.
+vänta,wait,Vänta på mig!
+väntade,waited,Vi väntade en hel dag.
+väntar,waits / wait / am/are/is waiting,Vad kan hända om vi väntar?
+värd,worth,Vad är min cykel värd?
+värde,value,Mitt konto har ett visst värde.
+värdefull,valuable / precious,En ovanlig men värdefull bok.
+värdefullt,valuable,Tack för ett värdefullt tips.
+värld,world,En helt annan värld.
+värre,worse,I dag mår jag ännu värre.
+väska,bag,Var ska jag lägga min väska?
+väster,west,Frankrike ligger väster om Italien.
+västkust,west coast,Vi bor på Sveriges västkust.
+växa,grow,Ett varmt klimat gör att palmer kan växa här.
+växt,plant,En växt kan dö utan vatten.
+våg,scale / wave,En stor våg slog mot båten.
+våga,dare,Du måste våga fråga.
+våld,violence,Våld löser inga problem.
+våning,floor / storey,På vilken våning bor du?
+vår,our / spring,Vår son går i skolan.
+våra,our / ours,Vi vill besöka våra vänner.
+vård,care,Han behöver vård i hemmet.
+vårdcentral,primary care clinic,Jag vill boka en tid på min vårdcentral.
+vårdgivaren,the healthcare provider,Kontakta vårdgivaren direkt.
+vårt,our / ours,Vi kan avsluta vårt möte nu.
+yngre,younger,Min yngre bror är tröttare än jag.
+yngst,youngest,Hon är äldst och jag är yngst.
+yrke,profession,Vilket yrke har du?
+yta,surface / area,En slät yta är lätt att torka av.
+äga,own,Skulle du vilja äga en båt?
+ägare,owner,Huset har en ny ägare.
+äger,own,Vem äger huset?
+ägg,eggs / egg,Han blandar mjöl och ägg.
+ägget,the egg,Skala ägget och apelsinen.
+äldre,older,En äldre dam väntade utanför.
+äldst,oldest / eldest,Hon är äldst och jag är yngst.
+älg,moose,En älg är ett stort djur.
+älgen,the moose,Älgen står på vägen.
+älska,love / make love,Det är lätt att älska sitt jobb och hata resan dit.
+älskad,loved / beloved,Han var älskad av alla. / He was loved by everyone.
+älskade,loved,Jag älskade den låten.
+älskar,loves,Hon älskar hästar.
+älskas,is loved,Hunden älskas av barnen. / The dog is loved by the children.
+ämne,subject / topic,Svenska är mitt bästa ämne.
+än,than / yet,En majoritet är mer än hälften.
+ändrat,changed,Har du ändrat ditt lösenord?
+ändå,anyway / still,Vi går ändå.
+äng,meadow,Jag satt på en sten vid en äng.
+ängel,angel,Hon ritade en ängel och ett troll.
+ännu,even / yet,I dag mår jag ännu värre.
+äntligen,finally,Äntligen är det helg / Finally it's the weekend.
+äpple,apple,En pojke äter ett äpple.
+äpplen,apples,En korg full av äpplen.
+äpplena,the apples,Elefanterna äter äpplena.
+äpplet,the apple,Pojken äter upp äpplet.
+är,am / is / are,Butiken är redan stängd.
+ära,honor,Det är en ära att få vara här.
+ärende,errand / matter,Jag har ett ärende i stan.
+ät,eat,Ät upp din soppa.
+äta,eat,Vill du äta med oss?
+äter,eats,Jag äter frukt varje dag.
+äter upp,finish / eat / eats all of,Pojken äter upp äpplet.
+ätit,eaten,Har ni ätit frukost?
+även,even / also,Även min bror vill följa med.
+äventyr,adventure / adventures,Resan blev ett riktigt äventyr.
+å,stream / small river,En liten å rinner genom byn.
+åh,oh,"Åh, vad fint!"
+åk,go / travel,Åk till vänster efter bron.
+åka,go by vehicle,Jag brukar åka buss.
+åker,travels / goes by vehicle,Vi åker tunnelbana till jobbet.
+åkt,left / gone,De har åkt på semester.
+åkte,did go / went,Tåget åkte förbi vår hållplats.
+Åland,Åland Islands,Båten går från Helsingfors till Åland.
+ålder,age,Vi är i samma ålder.
+år,year / years,Han satt i fängelse i två år.
+århundrade,century,Ett århundrade är hundra år.
+årstid,season,Vilken årstid gillar du bäst?
+årtionde,decade,Ett årtionde har tio år.
+åsikt,opinion,Min åsikt är en del av svaret.
+åska,thunder,Hunden är rädd för åska.
+åt,ate / for,Ett träd ger skugga åt bänken.
+åter,again / back,Hon är åter i tjänst.
+återvinna,recycle,Vi kan återvinna glas.
+åtminstone,at least,Åtminstone tror jag det / At least I think so.
+åtta,eight,Bussen går klockan åtta.
+åttio,eighty,Mellan åttio och nittio per dag.
+åttonde,eighth,Den åttonde maj är en onsdag.
+ö,island,Vilken ö är störst?
+öde,destiny,Han trodde på sitt öde. / He believed in his destiny.
+ödla,lizard,En groda hoppade förbi en ödla.
+öga,eye,Jag fick sand i mitt öga.
+ögonblick,moment,Ett ögonblick till.
+öka,increase,Vi behöver öka takten.
+öl,beer,Vill du ha en öl?
+ölet,the beer,Ölet är kallt.
+önskan,wish,Jag har en enda önskan.
+önskar,wish / wishes,Jag önskar er framgång.
+öppen,open,Du kan låta dörren stå öppen.
+öppet,open,Hur länge har ni öppet i dag?
+öppna,open,Öppna din mun och säg ah.
+öppnad,opened,Flaskan var redan öppnad. / The bottle was already opened.
+öppnade,opened,Han öppnade dörren.
+öppnar,opens / opening / open,När öppnar ni på lördag?
+öppnat,opened,Har de öppnat sin nya affär?
+öra,ear,Han höll ett finger mot mitt öra.
+öre,öre (one hundredth of a krona),Det kostar femtio öre.
+öster,east,Solen går upp i öster.
+Österrike,Austria,En vinter i Österrike.
+Östersjön,Baltic Sea / the Baltic Sea,Östersjön är ett grunt hav.
+över,over / across / of,En ny generation tar över.
+överens,in agreement,Vi är överens om en sak.
+överenskommelse,agreement,Vi nådde en överenskommelse.
+överkörd,run over,Hunden blev överkörd. / The dog was run over.
+överraskad,surprised,Jag blev överraskad av hur snabbt det gick. / I was surprised by how fast it went.
+överraskande,surprising / surprisingly,Det var överraskande lätt att fixa. / It was surprisingly easy to fix.
+överraskar,surprises / surprise / is surprising,Hennes svar överraskar mig.
+överraskning,surprise,Vilken trevlig överraskning!
+överskrida,exceed,Vi får inte överskrida vår budget.
+översättning,translation,Finns det en svensk översättning?
+övning,exercise / practice,En övning i varje kapitel.
+övrig,remaining / other,För övrig information se vår hemsida.

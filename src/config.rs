@@ -1,6 +1,6 @@
 #[derive(Default)]
 pub struct Config {
-    pub language: String,
+    pub dictionaries: Vec<String>,
     pub action: String,
     pub query: Option<String>,
     pub limit: usize,
@@ -11,12 +11,27 @@ pub struct Config {
 
 impl Config {
     pub fn parse(mut args: impl Iterator<Item = String>) -> Result<Self, &'static str> {
-        let language = args.next().ok_or("Missing dictionary name")?;
-        if language.is_empty() || language.contains(['/', '\\']) || language.starts_with('-') {
-            return Err("Invalid dictionary name");
+        let mut dictionaries: Vec<String> = Vec::new();
+        let names = args.next().ok_or("Missing dictionary name")?;
+        for name in names.split(',').map(str::trim) {
+            if name.is_empty()
+                || name.starts_with('-')
+                || name == "."
+                || name == ".."
+                || name.contains(['/', '\\', ':'])
+                || name.chars().any(char::is_control)
+            {
+                return Err("Invalid dictionary name. Try sv or sv,sv_mine");
+            }
+            if !dictionaries
+                .iter()
+                .any(|existing| existing.eq_ignore_ascii_case(name))
+            {
+                dictionaries.push(name.to_owned());
+            }
         }
         let mut config = Self {
-            language,
+            dictionaries,
             limit: 20,
             ..Self::default()
         };
@@ -48,6 +63,9 @@ impl Config {
             && (config.new || config.hard || config.reverse || has_limit)
         {
             return Err("Practice options require get or the default action");
+        }
+        if config.action == "add" && config.dictionaries.len() != 1 {
+            return Err("Choose one dictionary to add to, e.g. words sv_mine add");
         }
         Ok(config)
     }
