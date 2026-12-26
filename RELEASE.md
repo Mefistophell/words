@@ -1,6 +1,8 @@
-Words now includes **2,330 Swedish → English entries** (`sv`) and **3,738 English → Russian entries** (`en`). Each entry has an example. Both dictionaries work offline.
+This maintenance release removes an obsolete development script from the source repository. The commands, dictionaries and progress format are unchanged from v0.2.0. If you already use v0.2.0, upgrading is optional.
 
 ## Try it
+
+Practice offline with **2,330 Swedish → English entries** (`sv`) or **3,738 English → Russian entries** (`en`). Each entry includes an example.
 
 Download the archive for your system and extract it. Open a terminal in the extracted folder and start with five words.
 
