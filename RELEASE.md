@@ -7,4 +7,4 @@ Download the archive for your system and extract it. Open a terminal in the extr
 
 Press **Space** to reveal, **1–4** to rate your recall, and **q** to quit. Run `words sv stats` to see your progress.
 
-The binaries are unsigned. The SHA256SUMS file lists checksums for all three archives. See the [README](https://github.com/Mefistophell/words#words) for installation from source, custom decks and backups.
+Verify an archive or executable with `gh attestation verify <file> --repo Mefistophell/words`. The release includes signed GitHub build provenance and SHA-256 checksums. Apple Developer ID and Windows Authenticode signatures are unavailable. See the [README](https://github.com/Mefistophell/words#words) for installation from source, custom decks and backups.

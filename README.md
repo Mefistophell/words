@@ -27,14 +27,24 @@ Download and extract the [latest release](https://github.com/Mefistophell/words/
 | Linux, x86-64 | `words-linux-x86_64.tar.gz` | `./words sv --limit 5` |
 | Windows, x86-64 | `words-windows-x86_64.zip` | `.\words.exe sv --limit 5` |
 
-The downloads are unsigned. If your system blocks the executable, you can build it from source below. To run `words` from anywhere, place the executable in a folder on your `PATH`.
+To run `words` from anywhere, place the executable in a folder on your `PATH`.
+
+### Verify a download
+
+Starting with v0.1.3, the release workflow signs a build attestation for each archive, the executable inside it and the checksum list. With [GitHub CLI](https://cli.github.com/) installed and signed in, run this command in the download folder. Substitute your archive name or the path to the extracted executable.
+
+```sh
+gh attestation verify words-macos-universal.tar.gz --repo Mefistophell/words
+```
+
+The [attestation](https://docs.github.com/en/actions/how-tos/secure-your-work/use-artifact-attestations/use-artifact-attestations) links the file to the GitHub workflow that built it. Each release includes the signed bundle in `provenance.jsonl` and archive checksums in `SHA256SUMS`. The binaries lack Apple Developer ID and Windows Authenticode signatures, so macOS or Windows may display a warning. You can also build from source.
 
 ### Install from source
 
 With [Rust](https://rustup.rs/) 1.89 or newer and Git installed, run
 
 ```sh
-cargo install --locked --git https://github.com/Mefistophell/words.git --tag v0.1.2 words
+cargo install --locked --git https://github.com/Mefistophell/words.git --tag v0.1.3 words
 words sv --limit 5
 ```
 
