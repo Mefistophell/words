@@ -1,0 +1,3 @@
+The MIT license for Words covers its source code and documentation.
+It excludes all dictionary data, including the Swedish deck embedded
+in the executable. No separate data license is granted here.

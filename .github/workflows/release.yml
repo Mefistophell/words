@@ -28,7 +28,7 @@ jobs:
       - run: cargo build --release --locked
       - name: Package Linux
         if: runner.os == 'Linux'
-        run: tar -czf words-linux-x86_64.tar.gz README.md -C target/release words
+        run: tar -czf words-linux-x86_64.tar.gz README.md LICENSE NOTICE.txt -C target/release words
       - name: Package Apple silicon and Intel
         if: runner.os == 'macOS'
         run: |
@@ -36,10 +36,10 @@ jobs:
           cargo build --locked --release --target x86_64-apple-darwin --target aarch64-apple-darwin
           mkdir dist
           lipo -create target/*-apple-darwin/release/words -output dist/words
-          tar -czf words-macos-universal.tar.gz README.md -C dist words
+          tar -czf words-macos-universal.tar.gz README.md LICENSE NOTICE.txt -C dist words
       - name: Package Windows
         if: runner.os == 'Windows'
-        run: Compress-Archive -Path target/release/words.exe, README.md -DestinationPath words-windows-x86_64.zip
+        run: Compress-Archive -Path target/release/words.exe, README.md, LICENSE, NOTICE.txt -DestinationPath words-windows-x86_64.zip
       - uses: actions/upload-artifact@v6
         with:
           name: words-${{ matrix.platform }}
@@ -65,9 +65,13 @@ jobs:
         run: |
           sha256sum words-* > SHA256SUMS
           mkdir linux macos windows
-          tar -xzf words-linux-x86_64.tar.gz -C linux words
-          tar -xzf words-macos-universal.tar.gz -C macos words
-          unzip -q words-windows-x86_64.zip words.exe -d windows
+          tar -xzf words-linux-x86_64.tar.gz -C linux words LICENSE NOTICE.txt
+          tar -xzf words-macos-universal.tar.gz -C macos words LICENSE NOTICE.txt
+          unzip -q words-windows-x86_64.zip words.exe LICENSE NOTICE.txt -d windows
+          for platform in linux macos windows; do
+            cmp ../LICENSE "$platform/LICENSE"
+            cmp ../NOTICE.txt "$platform/NOTICE.txt"
+          done
       - name: Sign release provenance
         uses: actions/attest@v4
         id: provenance

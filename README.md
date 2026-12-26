@@ -44,7 +44,7 @@ The [attestation](https://docs.github.com/en/actions/how-tos/secure-your-work/us
 With [Rust](https://rustup.rs/) 1.89 or newer and Git installed, run
 
 ```sh
-cargo install --locked --git https://github.com/Mefistophell/words.git --tag v0.1.3 words
+cargo install --locked --git https://github.com/Mefistophell/words.git --tag v0.1.4 words
 words sv --limit 5
 ```
 
@@ -105,3 +105,7 @@ Words identifies cards by word and translation. Editing an example or reordering
 ## Contribute
 
 Found a translation that could be better? [Open an issue](https://github.com/Mefistophell/words/issues/new) with the word, the current translation and your suggested correction. For code changes, run `cargo fmt --check` and `cargo test --locked` before submitting a pull request.
+
+## License
+
+The Words source code and documentation are available under the [MIT License](LICENSE). The dictionaries, including the Swedish deck bundled in the executable, are separate. See the [dictionary notice](NOTICE.txt) for scope.
